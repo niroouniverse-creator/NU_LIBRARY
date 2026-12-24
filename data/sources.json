@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Public allowlist only; never add private repositories.",
+  "public_indexes": [
+    {
+      "id": "nu-public-index",
+      "url": "https://raw.githubusercontent.com/niroouniverse-creator/N.U-Public-Index/main/index.json"
+    }
+  ],
+  "bulletins_index": "https://raw.githubusercontent.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/main/index.json",
+  "private_sources_included": false,
+  "nugs_sources_included": false
+}
