@@ -24,6 +24,10 @@ Browse public works; search/filter by recorded review state; open canonical sour
 9. No account/server sync initially; shelf stays in browser storage.
 10. Keep the application lightweight.
 
+## Public network integration
+
+The existing public-facing gateway from NU-PUBLIC-BULLETINS is available under `bulletins/`. Its HTML, CSS, and JavaScript are separated into `bulletins/index.html` and `bulletins/assets/`. The gateway reads its live index and public Markdown records from the canonical NU-PUBLIC-BULLETINS raw URLs; the source repository remains canonical and is not deleted. The main library catalog also reads the public bulletin index and exposes its public record links. This is read-only browser consumption: it does not write back to source repositories.
+
 ## Initial implementation boundary
 Implemented: visual landing page, public-index adapter, title search, review-status filters, local personal shelf, responsive layouts, locale foundations, RTL direction, shell caching.
 Not yet implemented: full-screen reader, smooth page turning, TOC, progress/bookmarks, DOCX/PDF viewer, authorized downloads, IndexedDB, complete translation coverage, verified production deployment.
