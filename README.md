@@ -7,6 +7,7 @@ Lightweight multilingual public reading space for Niroo Universe.
 - `assets/js/`: behavior and public-index adapter
 - `data/`: public source allowlist and catalog metadata
 - `locales/`: interface translations
+- `bulletins/`: migrated public network gateway page and its dedicated CSS/JS (live bulletin documents remain sourced from NU-PUBLIC-BULLETINS)
 - `docs/`: project and governance records
 
 Only explicitly configured public indexes are read at runtime. No other repository's HTML, styles, scripts, private data, or raw manuscripts are copied here. Private sources, credentials, and NUGS/game material are excluded.
