@@ -1,4 +1,4 @@
-# N.U · The Glass Library
+# N.U Library
 
 Lightweight multilingual public reading space for Niroo Universe.
 
