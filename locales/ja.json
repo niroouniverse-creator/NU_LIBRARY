@@ -1,0 +1,15 @@
+{
+  "nav_collection": "コレクション",
+  "nav_about": "ライブラリー",
+  "nav_shelf": "マイシェルフ",
+  "hero_line1": "ページの間に広がる",
+  "hero_line2": "ひとつの宇宙。",
+  "explore_collection": "コレクションを見る",
+  "filter_all": "すべての作品",
+  "filter_reviewed": "レビュー済み",
+  "filter_pending": "追加レビューが必要",
+  "search_placeholder": "タイトルやテーマを検索…",
+  "my_shelf": "マイシェルフ",
+  "read_original": "元の公開先で読む",
+  "save_to_shelf": "シェルフに保存"
+}
