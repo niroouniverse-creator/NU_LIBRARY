@@ -1,0 +1,3 @@
+# Content and rights policy
+
+Preserve original title, source URL, language, attribution, and recorded review state. Public index listing does not imply Canon status, blanket endorsement, ownership transfer, reproduction rights, or adaptation permission. Link to original sources unless an authorized local edition is explicitly supplied. Do not scrape or mirror external pages. DOCX/PDF downloads require verified rights, reviewed edition, and stable metadata. UI translation does not mean a book translation exists. Keep independent classifications intact. No unapproved drafts, internal notes, private character files, archive records, or management data belong in the public catalog.
