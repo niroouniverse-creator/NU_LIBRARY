@@ -28,3 +28,6 @@ The repository is the implementation source; the website is its published public
 - Do not add a second translation engine, app bootstrap, HTML shell, or service worker.
 
 See [the architecture and ownership notes](docs/ARCHITECTURE.md) for the canonical boundaries
+
+
+For bounded cross-workstream technical references, see [NUGS Reference Route](docs/NUGS-REFERENCE-ROUTE.md). This page contains public source links only; internal work packages remain in the private N.U Master Gateway.
