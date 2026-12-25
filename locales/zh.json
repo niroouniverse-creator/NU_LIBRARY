@@ -52,5 +52,20 @@
   "status_partial": "部分审核",
   "count_books": "本书在书架上",
   "count_book": "本书在书架上",
-  "language_error": "此语言文件不完整；不会用英语替代。"
+  "language_error": "此语言文件不完整；不会用英语替代。",
+  "network_eyebrow": "同一个世界 · 一个公共入口",
+  "network_title": "探索 N.U 世界",
+  "network_description": "在同一座图书馆中探索地图集、公共公告、作品、公告板和创作者资源。",
+  "featured_notices": "精选公告",
+  "public_bulletins": "公共公告",
+  "announcements": "公告",
+  "noticeboard": "公告栏",
+  "public_works": "公共作品与参考资料",
+  "public_index": "公共索引",
+  "explore_boards": "探索公告板",
+  "discovery_paths": "探索路径",
+  "creator_standards": "创作者标准",
+  "public_protocols": "公共协议",
+  "atlas_title": "N.U 探索地图集",
+  "atlas_description": "沿着路径探索尼鲁宇宙。"
 }
