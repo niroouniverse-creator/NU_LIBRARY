@@ -52,5 +52,20 @@
   "status_partial": "부분 검토",
   "count_books": "권의 책이 서가에 있습니다",
   "count_book": "권의 책이 서가에 있습니다",
-  "language_error": "이 언어 파일이 완전하지 않습니다. 영어로 대체하지 않습니다."
+  "language_error": "이 언어 파일이 완전하지 않습니다. 영어로 대체하지 않습니다.",
+  "network_eyebrow": "하나의 세계 · 하나의 공개 입구",
+  "network_title": "N.U 세계 탐험하기",
+  "network_description": "하나의 도서관에서 아틀라스, 공개 공지, 작품, 게시판 및 창작자 자료를 만나보세요.",
+  "featured_notices": "주요 공지",
+  "public_bulletins": "공개 게시물",
+  "announcements": "공지사항",
+  "noticeboard": "공지 게시판",
+  "public_works": "공개 작품 및 참고 자료",
+  "public_index": "공개 색인",
+  "explore_boards": "게시판 둘러보기",
+  "discovery_paths": "탐색 경로",
+  "creator_standards": "창작자 표준",
+  "public_protocols": "공개 프로토콜",
+  "atlas_title": "N.U 디스커버리 아틀라스",
+  "atlas_description": "니루 유니버스의 길을 따라가 보세요."
 }
