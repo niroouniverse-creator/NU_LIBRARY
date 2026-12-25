@@ -52,5 +52,20 @@
   "status_partial": "一部レビュー済み",
   "count_books": "冊が書棚にあります",
   "count_book": "冊が書棚にあります",
-  "language_error": "この言語ファイルは不完全です。英語で代替しません。"
+  "language_error": "この言語ファイルは不完全です。英語で代替しません。",
+  "network_eyebrow": "ひとつの世界 · ひとつの公開窓口",
+  "network_title": "N.Uの世界を探索",
+  "network_description": "ひとつのライブラリで、アトラス、公開告知、作品、掲示板、クリエイター向け資料を見つけましょう。",
+  "featured_notices": "注目のお知らせ",
+  "public_bulletins": "公開速報",
+  "announcements": "お知らせ",
+  "noticeboard": "告知ボード",
+  "public_works": "公開作品・参考資料",
+  "public_index": "公開インデックス",
+  "explore_boards": "ボードを探索",
+  "discovery_paths": "発見への道",
+  "creator_standards": "クリエイター基準",
+  "public_protocols": "公開プロトコル",
+  "atlas_title": "N.Uディスカバリー・アトラス",
+  "atlas_description": "ニルー・ユニバースの道をたどりましょう。"
 }
