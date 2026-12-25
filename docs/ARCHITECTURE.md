@@ -13,3 +13,12 @@ A fetch cache stores previously retrieved public text/JSON resources from the si
 The personal shelf remains local to the visitor's browser. The public runtime contains no private records, internal repository routes, unpublished material or unrelated project assets. The bulletin gateway remains a read-only public-source integration.
 
 Translation is performed by Google Translate's public web endpoint. The visitor is informed and must opt in before page text is sent to that service. The translation provider is external and may impose availability or rate limits.
+
+
+## Consolidation decision — 2026-12-25
+- Canonical public entry point: `NU_LIBRARY/` root. It owns the single visitor experience, physical library metaphor, search, book detail, preferences and accessibility.
+- `NU-PUBLIC-BULLETINS` remains a read-only public content source, not a second visitor-facing product or a competing homepage. Its notices, boards and approved guides are to be rendered as a content layer inside the root experience using the existing source adapter; do not create a second app shell, duplicate settings, duplicate navigation or parallel translation runtime.
+- The old `/bulletins/` route is a compatibility route only. Once the network sections are integrated and verified at root, it must redirect to the corresponding root section; it must not maintain an independent homepage.
+- The Medium article by Black Fox writes (https://medium.com/@Black.Fox.writes/niroo-univere-n-u-99081528028d) is a curated N.U content directory / Discovery Atlas, not an ordinary book buried in the general catalogue. Surface it as the first featured entry and preserve its canonical Medium URL. Its linked works remain individually discoverable through the official public index where registered; do not scrape or mirror Medium content into the site.
+- `N.U-Public-Index` remains the canonical allowlisted catalogue for individual public works. No private, unpublished, NUGS, or internal operational sources may be introduced.
+- Merge means one front-end experience and navigation, not merging repositories or copying source data. Keep `NU-PUBLIC-BULLETINS` as the separate public content repository and consume it read-only.

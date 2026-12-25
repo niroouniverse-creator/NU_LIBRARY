@@ -58,3 +58,12 @@ This dossier describes implementation scope and outstanding release gates. It do
 - Runtime translation is an opt-in fallback only for uncovered public text; curated dictionaries remain authoritative and page geometry/navigation must not change.
 - Accessibility includes keyboard operation, visible focus, screen-reader status, reduced-motion, forced-colors, scalable text and speech synthesis where supported.
 - Source-code, repository structure, private operations and internal archives must never be exposed in the visitor experience.
+
+
+## Correction — public content sources and duplicate-experience prevention — 2026-12-25
+- User explicitly supplied the Black Fox writes Medium N.U directory and the existing public bulletin page as required public content inputs. Previous implementation failed to surface the Medium directory as a primary discovery entry and retained two separate visitor page experiences. This is a requirements miss.
+- Decision: root `NU_LIBRARY/` is the only public website and homepage. The physical library remains the visual/reading experience; the richer public-network content (featured notices, announcements, boards, approved references and guides) is integrated as sections within that same page.
+- Bulletin repository remains a data source, not a second site. `/bulletins/` becomes a compatibility redirect only after root integration is validated.
+- Medium N.U directory is pinned as the featured Discovery Atlas, with its original link. It is not scraped or copied; linked publications continue to resolve to their canonical sources.
+- No parallel app shells, duplicate preference systems, duplicate translation engines, extra repositories, or data mirrors are permitted.
+- Acceptance gate: a visitor must be able to enter once, discover the Atlas, browse books and network notices, and open public documents within one consistent navigation and reader experience. The compatibility route must not expose a second homepage.
