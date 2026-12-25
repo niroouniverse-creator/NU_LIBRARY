@@ -52,5 +52,20 @@
   "status_partial": "Partiellement relue",
   "count_books": "livres sur les rayonnages",
   "count_book": "livre sur les rayonnages",
-  "language_error": "Ce fichier de langue est incomplet ; l’anglais ne le remplacera pas."
+  "language_error": "Ce fichier de langue est incomplet ; l’anglais ne le remplacera pas.",
+  "network_eyebrow": "UN MONDE · UNE ENTRÉE PUBLIQUE",
+  "network_title": "Explorer l’univers N.U",
+  "network_description": "Découvrez l’atlas, les annonces publiques, les œuvres, les panneaux et les ressources des créateurs dans une seule bibliothèque.",
+  "featured_notices": "Avis à la une",
+  "public_bulletins": "BULLETINS PUBLICS",
+  "announcements": "Annonces",
+  "noticeboard": "TABLEAU D’ANNONCES",
+  "public_works": "Œuvres et références publiques",
+  "public_index": "INDEX PUBLIC",
+  "explore_boards": "Explorer les panneaux",
+  "discovery_paths": "PARCOURS DE DÉCOUVERTE",
+  "creator_standards": "Normes des créateurs",
+  "public_protocols": "PROTOCOLES PUBLICS",
+  "atlas_title": "Atlas de découverte N.U",
+  "atlas_description": "Suivez les chemins à travers l’univers de Niroo."
 }
