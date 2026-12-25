@@ -25,7 +25,7 @@
   <nav class="main-nav" id="main-navigation" data-i18n-aria="nav_about">
     <a href="#collection" data-i18n="nav_collection">Collection</a>
     <a href="#about" data-i18n="nav_about">The library</a>
-    <a href="bulletins/" data-i18n="nav_network">Public notices</a>
+    <a href="#public-network" data-i18n="nav_network">Explore N.U</a>
     <button id="shelf-open" class="nav-shelf" type="button"><span data-i18n="nav_shelf">My shelf</span><span id="shelf-count">0</span></button>
   </nav>
   <div class="top-actions">
@@ -53,6 +53,17 @@
   <p id="empty-state" class="empty-state" hidden data-i18n="empty_state">No books match this search yet.</p>
   <p id="load-error" class="load-error" role="status" hidden data-i18n="load_error">The public catalogue could not be reached. Please try again.</p>
 </section>
+
+<section id="public-network" class="network-section" aria-labelledby="network-title">
+ <div class="section-heading"><div><p class="eyebrow">ONE WORLD · ONE PUBLIC DOORWAY</p><h2 id="network-title">Explore the N.U world</h2></div><p class="section-note">Discover the Atlas, public announcements, works, boards and creator resources — all in this library.</p></div>
+ <a class="network-atlas" href="https://medium.com/@Black.Fox.writes/niroo-univere-n-u-99081528028d" target="_blank" rel="noopener noreferrer"><span class="atlas-mark">N·U / DISCOVERY ATLAS</span><strong>N.U Discovery Atlas</strong><span>Follow the paths through Niroo Universe ↗</span></a>
+ <div class="network-group"><div class="network-heading"><h3>Featured notices</h3><span>PUBLIC BULLETINS</span></div><div id="network-featured" class="network-cards"></div></div>
+ <div class="network-group"><div class="network-heading"><h3>Announcements</h3><span>NOTICEBOARD</span></div><div id="network-announcements" class="network-cards"></div></div>
+ <div class="network-group"><div class="network-heading"><h3>Public works & references</h3><span>PUBLIC INDEX</span></div><div id="network-works" class="network-cards"></div></div>
+ <div class="network-group"><div class="network-heading"><h3>Explore the boards</h3><span>DISCOVERY PATHS</span></div><div id="network-boards" class="network-cards"></div></div>
+ <div class="network-group"><div class="network-heading"><h3>Creator standards</h3><span>PUBLIC PROTOCOLS</span></div><div id="network-protocols" class="network-cards"></div></div>
+ <p id="network-status" class="network-status" role="status">Connecting to N.U public sources…</p>
+</section>
 <section id="about" class="library-note"><div class="note-symbol" aria-hidden="true">✳</div><div><p class="eyebrow" data-i18n="about_eyebrow">A QUIETER KIND OF DISCOVERY</p><h2 data-i18n="about_title">Not a feed. A place to stay.</h2><p data-i18n="about_text">Save books to your personal shelf on this device. The complete work always remains with its original publisher.</p></div><button id="shelf-open-bottom" class="outline-button" type="button" data-i18n="open_my_shelf">Open my shelf ↗</button></section>
 </main>
 <footer class="footer"><a class="footer-brand" href="./">N.U LIBRARY</a><span data-i18n="footer_note">A public doorway to Niroo Universe works.</span></footer>
@@ -62,6 +73,7 @@
   <div class="detail-copy"><p class="eyebrow" id="dialog-status">PUBLIC WORK</p><h2 id="dialog-title"></h2><p id="dialog-review" class="dialog-review"></p><p class="dialog-hint" data-i18n="book_path">This book opens at its original public source.</p><a id="dialog-source" class="primary-link" target="_blank" rel="noopener"><span data-i18n="read_original">Read at original source</span><span aria-hidden="true">↗</span></a><button id="dialog-save" class="outline-button" type="button" data-i18n="save_to_shelf">Save to my shelf</button></div></div>
 </dialog>
 <dialog id="shelf-dialog" class="shelf-dialog" aria-labelledby="shelf-title"><button class="dialog-close" data-close="shelf-dialog" type="button" aria-label="Close">×</button><p class="eyebrow" data-i18n="personal_space">YOUR PERSONAL SPACE</p><h2 id="shelf-title" data-i18n="my_shelf">My shelf</h2><p class="shelf-intro" data-i18n="shelf_intro">Saved on this device and in this browser only.</p><div id="shelf-list" class="shelf-list"></div></dialog>
-<script src="assets/js/translation.js" defer></script><script src="assets/js/experience.js" defer></script>
+<script src="assets/js/translation.js" defer></script><dialog id="network-reader" class="detail-dialog network-reader" aria-labelledby="network-reader-title"><button class="dialog-close" data-close="network-reader" type="button" aria-label="Close">×</button><div class="network-reader-inner"><p class="eyebrow">N.U PUBLIC LIBRARY</p><h2 id="network-reader-title"></h2><article id="network-reader-content"></article></div></dialog>
+<script src="assets/js/experience.js" defer></script>
 <script src="assets/js/app.js" defer></script>
 </body></html>

@@ -1,17 +1,13 @@
 # N.U Library
 
-Lightweight multilingual public reading space for Niroo Universe.
+The single public entrance and visitor experience for Niroo Universe.
 
-- `index.html`: semantic shell only
-- `assets/css/`: presentation
-- `assets/js/`: behavior and public-index adapter
-- `data/`: public source allowlist and catalog metadata
-- `locales/`: interface translations
-- `bulletins/`: compatibility route during consolidation; the public bulletin repository is a read-only content source, not a second visitor-facing app
-- `docs/`: project and governance records
+- One HTML application shell: index.html
+- One runtime: assets/js/app.js
+- One translation engine and one global preference/accessibility runtime.
+- One physical-library collection, Atlas discovery, public bulletins, boards, notices and public standards, all within the same page and reader.
+- Public data sources are consumed read-only; private and unpublished sources are excluded.
 
-Only explicitly configured public indexes are read at runtime. Unpublished, restricted, private, or unrelated materials are not part of the public site.
+The former separate bulletin website is retired. NU-PUBLIC-BULLETINS is a content-only source repository (JSON/Markdown/media), not a second visitor experience.
 
-Local preview: `python -m http.server 8000`; open `http://localhost:8000`.
-
-See [Project Dossier](docs/PROJECT-DOSSIER.md), [Architecture](docs/ARCHITECTURE.md), [Content Policy](docs/CONTENT-POLICY.md), [Security](docs/SECURITY.md), [Deployment](docs/DEPLOYMENT.md).
+See [Unified Site Master Dossier](docs/SITE-MASTER-DOSSIER.md), [Architecture](docs/ARCHITECTURE.md), [Security](docs/SECURITY.md), [Deployment](docs/DEPLOYMENT.md).

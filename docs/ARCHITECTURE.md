@@ -22,3 +22,12 @@ Translation is performed by Google Translate's public web endpoint. The visitor 
 - The Medium article by Black Fox writes (https://medium.com/@Black.Fox.writes/niroo-univere-n-u-99081528028d) is a curated N.U content directory / Discovery Atlas, not an ordinary book buried in the general catalogue. Surface it as the first featured entry and preserve its canonical Medium URL. Its linked works remain individually discoverable through the official public index where registered; do not scrape or mirror Medium content into the site.
 - `N.U-Public-Index` remains the canonical allowlisted catalogue for individual public works. No private, unpublished, NUGS, or internal operational sources may be introduced.
 - Merge means one front-end experience and navigation, not merging repositories or copying source data. Keep `NU-PUBLIC-BULLETINS` as the separate public content repository and consume it read-only.
+
+
+## Canonical single-site architecture — 2026-12-25
+- Exactly one public website, one entry point, one navigation, one visitor profile/settings system, one translation engine, one app runtime and one reader: NU_LIBRARY/index.html + assets/js/app.js.
+- N.U Discovery Atlas and Public Bulletins are content destinations inside this site, never separate sites, apps or parallel page experiences. The Medium Atlas is a featured canonical external map; bulletin notices, boards, guides and public protocol references are rendered natively inside the same page and reader.
+- NU-PUBLIC-BULLETINS remains a content-only repository: machine-readable index.json and approved Markdown/media records. It must not contain a competing index.html, CSS app shell or JavaScript runtime. Its GitHub Pages product surface is retired after root deployment.
+- N.U-Public-Index and N.U-Protocol-Registry remain read-only data sources, presented in the same root experience. No private, NUGS, internal or unapproved data sources.
+- /bulletins/ is only a temporary compatibility redirect to /#public-network; it is not an alternate page or experience.
+- All operational decisions, source mappings, change records, deletion ledger, acceptance tests and rollback instructions are consolidated in docs/SITE-MASTER-DOSSIER.md.
