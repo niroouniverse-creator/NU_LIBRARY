@@ -88,7 +88,15 @@ Please review and return recommendations or a focused patch proposal for:
 - No website HTML, CSS, or JavaScript is added to `NU-PUBLIC-BULLETINS` or NUGS.
 - Changes are tested in the library repository and documented with exact paths and commit references.
 
-## 8. Current permission and execution boundary
+## 8. Change record in NU_LIBRARY
+
+- [Consolidated application runtime](https://github.com/niroouniverse-creator/NU_LIBRARY/commit/ca1527f35e1a843f4540475437a68eac84b527a0) — reading preferences merged into `assets/js/app.js`.
+- [Single page script entry](https://github.com/niroouniverse-creator/NU_LIBRARY/commit/dec0b9575202d05be280b9f711dd5ca550252d5d) — removed the separate reading-preferences script tag.
+- [Removed duplicate translation script](https://github.com/niroouniverse-creator/NU_LIBRARY/commit/171357dfd1971a0e8710bfef3ceab61a5dd0a310).
+- [Removed obsolete translation stylesheet](https://github.com/niroouniverse-creator/NU_LIBRARY/commit/cf2dad6311436a0e5143a3dc630bd47850899db4).
+- [Architecture documentation](https://github.com/niroouniverse-creator/NU_LIBRARY/blob/main/docs/ARCHITECTURE.md).
+
+## 9. Current permission and execution boundary
 
 The connected GitHub session can read the NUGS repository but currently reports no push/admin permission there. This handoff is therefore stored in NU_LIBRARY and links directly to the NUGS team's source references. No NUGS issue, pull request, branch, or file modification is claimed.
 
