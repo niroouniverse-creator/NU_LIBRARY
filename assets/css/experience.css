@@ -32,8 +32,9 @@ main,.topbar,.footer,.detail-dialog,.shelf-dialog{color:var(--nu-ink)}
 .reader-page h1,.reader-page h2,.reader-page h3{line-height:1.35}
 .reader-page p,.reader-page li{line-height:var(--nu-line)}
 html[data-nu-focus=yes] .reader-page p,html[data-nu-focus=yes] .reader-page li{outline:1px solid var(--nu-accent);outline-offset:3px}
-html[dir=rtl] .reader-drawer{inset:0 auto 0 0!important;transform:translateX(-102%)}
-html[dir=rtl] .reader-drawer[open]{transform:none}
+/* Reader placement is independent of interface direction: keep the reading room anchored to the same viewport edge. */
+.reader-drawer{inset:0 0 0 auto!important;transform:translateX(102%)}
+.reader-drawer[open]{transform:none}
 @media(prefers-reduced-motion:reduce){#nu-panel,.reader-drawer,.reader-sheet{transition:none!important;animation:none!important}}
 @media(forced-colors:active){#nu-settings,#nu-panel button{border:2px solid ButtonText}}
 
@@ -51,3 +52,7 @@ html[dir=rtl] .book-title,html[dir=rtl] .book-author{writing-mode:vertical-lr}
 .reader-drawer .dialog-close{position:sticky;float:inline-end;top:0;z-index:5}
 
 .reader-cover-image{display:block;width:min(100%,520px);max-height:42vh;object-fit:cover;margin:0 auto 24px;border:1px solid var(--nu-accent);box-shadow:0 16px 36px #0005}.reader-soundscape{display:block;width:100%;margin:12px 0 20px;accent-color:var(--nu-accent)}.reader-soundscape[hidden]{display:none}
+
+/* Bidi-safe reading: let each content block resolve mixed-script direction without moving the reader shell. */
+.reader-page{direction:inherit;unicode-bidi:plaintext;text-align:start;overflow-wrap:anywhere}
+.reader-page :is(h1,h2,h3,h4,p,li,blockquote,td,th){unicode-bidi:plaintext}
