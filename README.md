@@ -17,6 +17,10 @@ Public content is read from approved N.U indexes and content sources. This repos
 - sw.js is the browser service worker.
 - Do not add a second app bootstrap, translation engine, HTML shell, or service worker.
 
+## Reading experience
+
+See [Reading Experience Contract](docs/READING-EXPERIENCE-CONTRACT.md) for the side reader, page navigation, translation/speech behavior, accessibility preferences and per-work atmosphere metadata.
+
 ## Cross-workstream references
 
 For public NUGS technical references relevant to browser-reader and localization review, see [NUGS Reference Route](docs/NUGS-REFERENCE-ROUTE.md).
