@@ -1,15 +1,1 @@
-{
-  "name": "N.U · The Glass Library",
-  "short_name": "N.U Library",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#11100f",
-  "theme_color": "#11100f",
-  "icons": [
-    {
-      "src": "assets/media/library-mark.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"name":"N.U Library","short_name":"N.U Library","start_url":"./","display":"standalone","background_color":"#11100f","theme_color":"#11100f","icons":[{"src":"assets/media/library-mark.svg","sizes":"any","type":"image/svg+xml"}]}
