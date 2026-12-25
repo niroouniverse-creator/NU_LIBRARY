@@ -44,13 +44,13 @@ jobs:
           walk('.');
           if (htmlFiles.length !== 1 || htmlFiles[0] !== 'index.html') fail('The repository must have exactly one HTML entrypoint: /index.html.');
 
-          const scripts = [...html.matchAll(/<script\\b([^>]*)>/gi)];
-          if (scripts.length !== 1 || !/\\bsrc=["']assets\\/js\\/app\\.js["']/.test(scripts[0]?.[1] || '')) fail('index.html must load only the single shared external app runtime; inline scripts are not allowed.');
+          const scripts = [...html.matchAll(/<script\b([^>]*)>/gi)];
+          if (scripts.length !== 1 || !/\bsrc=["']assets\/js\/app\.js["']/.test(scripts[0]?.[1] || '')) fail('index.html must load only the single shared external app runtime; inline scripts are not allowed.');
 
-          const refs = [...html.matchAll(/(?:src|href)=["'](assets\\/[^"'#?]+)["']/g)].map(x => x[1]);
+          const refs = [...html.matchAll(/(?:src|href)=["'](assets\/[^"'#?]+)["']/g)].map(x => x[1]);
           for (const file of refs) if (!fs.existsSync(file)) fail('Missing site asset: ' + file);
 
-          const keyMatch = app.match(/const KEYS=(\\[[\\s\\S]*?\\]);/);
+          const keyMatch = app.match(/const KEYS=(\[[\s\S]*?\]);/);
           if (!keyMatch) fail('Could not read the app locale contract.');
           const keys = JSON.parse(keyMatch[1]);
           const locales = ['en','fa','ar','zh','hi','es','ru','pt','ko','fr','ja'];
@@ -66,7 +66,7 @@ jobs:
             JSON.parse(fs.readFileSync(file, 'utf8'));
           }
 
-          const shellMatch = sw.match(/const SHELL=(\\[[\\s\\S]*?\\]);/);
+          const shellMatch = sw.match(/const SHELL=(\[[\s\S]*?\]);/);
           if (!shellMatch) fail('Could not read the service-worker shell.');
           else for (const file of JSON.parse(shellMatch[1])) {
             if (file !== './' && !fs.existsSync(file)) fail('Service-worker cache entry does not exist: ' + file);
