@@ -49,3 +49,5 @@ html[dir=rtl] .topbar,html[dir=rtl] .main-nav,html[dir=rtl] .top-actions,html[di
 html[dir=rtl] .network-reader-inner,html[dir=rtl] .reader-page{text-align:start}
 html[dir=rtl] .book-title,html[dir=rtl] .book-author{writing-mode:vertical-lr}
 .reader-drawer .dialog-close{position:sticky;float:inline-end;top:0;z-index:5}
+
+.reader-cover-image{display:block;width:min(100%,520px);max-height:42vh;object-fit:cover;margin:0 auto 24px;border:1px solid var(--nu-accent);box-shadow:0 16px 36px #0005}.reader-soundscape{display:block;width:100%;margin:12px 0 20px;accent-color:var(--nu-accent)}.reader-soundscape[hidden]{display:none}
