@@ -1,4 +1,4 @@
-const CACHE="nu-library-v16";
+const CACHE="nu-library-v17";
 const SHELL=["./","index.html","assets/css/core.css","assets/css/library.css","assets/css/responsive.css","assets/css/entry.css","assets/css/experience.css","assets/js/app.js","data/catalog.json","data/sources.json","manifest.webmanifest","locales/en.json","locales/zh.json","locales/hi.json","locales/es.json","locales/ru.json","locales/pt.json","locales/ko.json","locales/fr.json","locales/ja.json","locales/fa.json","locales/ar.json","assets/media/library-mark.svg"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith("nu-library-")&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
