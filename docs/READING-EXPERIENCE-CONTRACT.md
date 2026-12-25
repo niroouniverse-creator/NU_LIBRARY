@@ -26,7 +26,7 @@ A public catalogue record may provide:
   "reading_experience": {
     "accent": "#8f6f9d",
     "surface": "#17131d",
-    "text": "#f0eaf4"
+    "text": "#f4e9d8"
   },
   "content_language": "en",
   "translations": {
@@ -39,7 +39,10 @@ A public catalogue record may provide:
 - No work should inherit a named character, creator, or unrelated work's personal theme.
 - Reader preferences override the metadata and are saved per work on the current device.
 - When metadata is absent, use the reader's own neutral/default palette; do not invent a canonical mood or claim that one has been approved.
-- The user can set accent, page, and text colours, plus text size, contrast, brightness, saturation, line spacing, and focus mode.
+- Reading text uses the fixed N.U warm-ivory signature (`#f4e9d8`) and cannot be recoloured by users or work metadata.
+- Users can personalize eligible surfaces, shelf colours, accent, glow/shadow, brightness, saturation, warmth, sharpness, text size, contrast, line spacing, and focus mode.
+- Quick profiles operate the canonical preference controls; they do not create a second runtime or preference store.
+- High-contrast profiles retain warm-ivory text on a dark surface. Forced-colour mode remains controlled by the operating system/browser.
 
 ## Accessibility
 - All controls are keyboard reachable and visibly focused.
