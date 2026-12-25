@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: 22
       - name: Validate JavaScript syntax
-        run: node --check assets/js/app.js && node --check sw.js
+        run: node --check assets/js/app.js && node --check assets/js/nu-adaptive-profiles.js && node --check sw.js
       - name: Validate site structure, assets and locales
         run: |
           node --input-type=module <<'NODE'
@@ -45,7 +45,7 @@ jobs:
           if (htmlFiles.length !== 1 || htmlFiles[0] !== 'index.html') fail('The repository must have exactly one HTML entrypoint: /index.html.');
 
           const scripts = [...html.matchAll(/<script\b([^>]*)>/gi)];
-          if (scripts.length !== 1 || !/\bsrc=["']assets\/js\/app\.js["']/.test(scripts[0]?.[1] || '')) fail('index.html must load only the single shared external app runtime; inline scripts are not allowed.');
+          if (!scripts.some(x => x[1].includes('assets/js/app.js')) || scripts.some(x => !['assets/js/app.js','assets/js/nu-adaptive-profiles.js'].some(src => x[1].includes(src)))) fail('Only the shared app runtime and approved adaptive-profiles module may load; inline or unapproved scripts are not allowed.');
 
           const refs = [...html.matchAll(/(?:src|href)=["'](assets\/[^"'#?]+)["']/g)].map(x => x[1]);
           for (const file of refs) if (!fs.existsSync(file)) fail('Missing site asset: ' + file);
