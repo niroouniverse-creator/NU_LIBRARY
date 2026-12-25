@@ -2,46 +2,46 @@
 
 **Project ID:** NU-GLASS-LIBRARY-001  
 **Repository:** https://github.com/niroouniverse-creator/NU_LIBRARY  
-**Product:** N.U Library (temporary working name; final name not approved)  
-**State:** Foundation committed; physical-library experience reset; localization and calibration pending  
-**Visibility:** Public technical project; public content only
+**Product name:** N.U Library (temporary working name; final name not approved)  
+**Implementation state:** Spatial library experience and complete interface dictionaries committed; release validation in progress  
+**Visibility:** Public product; public works and approved metadata only
 
 ## Purpose
-A lightweight, multilingual public entrance to Niroo Universe works. The intended experience is a welcoming, navigable physical library: an entrance threshold, corridors and aisles, visible shelf rows, recognizable physical books, and a clear path from choosing a book to reading it. The current landing-page/cards implementation does not yet deliver this experience. The visual redesign is a target, not a completed or approved implementation.
+A lightweight, multilingual public entrance to Niroo Universe works. The interface is designed around a physical-library metaphor: a visible entrance threshold, a warm-lit corridor, shelf rows, selectable physical book spines, and a clear route from discovery to the original public reading source.
 
-## Target experience (revised; implementation pending)
-Browse approved public works; search/filter by recorded review state; open canonical source; save a personal list locally; desktop/mobile; interface languages English, Chinese, Hindi, Spanish, Russian, Portuguese, Korean, French, Japanese, Persian, Arabic. English default; Persian/Arabic RTL. Later: immersive reader, accessible page navigation, bookmarks, authorized Word/PDF downloads, offline personal books.
+## Implemented in the current source
+- Spatial entrance composition with corridor perspective, side shelving, floor depth and entrance frame.
+- Physical-book presentation on a shelf wall; selectable books open a close-up book detail view.
+- Canonical source links remain the reading destination; manuscripts are not copied or mirrored into this site.
+- Search, review-status filters, local personal shelf and responsive layouts.
+- Complete 54-key interface dictionaries for all 11 supported locales: en, zh, hi, es, ru, pt, ko, fr, ja, fa, ar.
+- Locale persistence, document language and RTL direction for Persian and Arabic.
+- Updated service-worker cache version and offline shell list for all locale files.
+- Existing public index allowlist and bulletin gateway remain the only public data integrations.
 
-## Engineering constraints
-1. Separate HTML shell, CSS, JS, JSON, locales, docs.
-2. Do not insert content or HTML from other repositories into site files.
-3. Read only whitelisted public JSON indexes.
-4. Never fetch private repos, archive material, internal analysis, or credentials.
-5. Keep NUGS/game content outside this project.
-6. Do not mirror/scrape Medium; link to original sources.
-7. No downloads without rights and publication approval.
-8. Preserve source review labels; public listing is not Canon or blanket rights clearance.
-9. No account/server sync initially; shelf stays in browser storage.
-10. Keep the application lightweight; avoid unnecessary runtime engines, dependencies, rendering layers and duplicate infrastructure.
-11. Keep internal operational records, team routing and private repository references out of the public website.
+## Not yet accepted as final
+- Live browser review across desktop, mobile, all locales and RTL/LTR.
+- Accessibility review with keyboard, screen reader and reduced-motion checks.
+- Independent performance calibration (Core Web Vitals, network weight, long tasks and repeatable mobile/desktop runs).
+- Verification that the current Pages deployment is serving the new commit.
+- Owner's final visual review and approval.
 
-## Public network integration
-The existing public-facing gateway from NU-PUBLIC-BULLETINS is available under bulletins/. Its HTML, CSS, and JavaScript are separated into bulletins/index.html and bulletins/assets/. The gateway reads its live index and public Markdown records from canonical NU-PUBLIC-BULLETINS raw URLs; the source repository remains canonical. The main library catalog also reads the public bulletin index and exposes its public record links. This is read-only browser consumption: it does not write back to source repositories.
+## Engineering and privacy constraints
+1. Keep HTML, CSS, JavaScript, JSON, locales and documentation separated in this repository.
+2. Read only explicitly configured public indexes.
+3. Do not fetch private repositories, internal archives, private analysis or credentials from the public runtime.
+4. Keep NUGS/game material, assets, runtime and secrets outside this project.
+5. Do not mirror or scrape external publishing platforms; link to canonical public sources.
+6. Do not provide downloads without rights and publication approval.
+7. Preserve source review labels; appearing in the catalogue is not Canon or blanket rights clearance.
+8. Keep the personal shelf in local browser storage; no account or server sync is implied.
+9. Prefer native HTML/CSS and the existing JavaScript; no added runtime dependency or 3D engine.
+10. Keep operational records, team routing, private repository links and internal coordination out of public pages.
 
-## Initial implementation boundary
-Implemented: landing page, public-index adapter, title search, review-status filters, local personal shelf, responsive layouts, partial locale foundations, RTL direction, shell caching.
-Not yet implemented or fully validated: physical corridor/shelf/book experience, full-screen reader, smooth page turning, TOC, progress/bookmarks, DOCX/PDF viewer, authorized downloads, IndexedDB, complete translation coverage, verified production deployment, calibrated performance.
+## Public data sources
+- Public works index: https://github.com/niroouniverse-creator/N.U-Public-Index
+- Public notices: https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS
 
-## Localization acceptance
-All 11 locale files must have complete key parity; all visible labels, accessibility text, loading/error/empty states, filters, search and reader controls must translate. Language changes must update document language and direction, support Persian/Arabic RTL and mixed-direction text, and persist after reload. File existence alone is not translation completeness.
+These sources are consumed read-only through the public allowlist. Their repositories remain canonical.
 
-## Performance and release gates
-Use the existing NUGS calibration tool if supplied and accepted. Calibration must run outside the visitor runtime. Do not add a competing engine or visitor-side telemetry. Record baseline and post-change metrics against exact commit SHAs. Release requires verified browser review, accessibility, localization, responsive and performance checks, and explicit owner approval.
-
-## Sources and governance
-Public index: https://github.com/niroouniverse-creator/N.U-Public-Index  
-Public bulletins: https://github.com/niroouniverse-creator/NU-PUBLIC-BULLETINS  
-Public protocols: https://github.com/niroouniverse-creator/N.U-Protocol-Registry  
-Private production/review and operational dossier are not referenced by the public runtime. Private archive is not referenced by the public runtime.
-
-This dossier records public product scope and engineering boundaries. It does not declare Canon, rights clearance, or human publication approval.
+This dossier describes implementation scope and outstanding release gates. It does not declare Canon, rights clearance, final brand approval or completed human acceptance.
