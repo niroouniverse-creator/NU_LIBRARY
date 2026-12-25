@@ -14,3 +14,7 @@
 .hero-minimal .hero-description{max-width:620px;margin:0 auto 30px;color:#e3d4c1c9;font:400 clamp(14px,1.35vw,18px)/1.9 var(--sans);letter-spacing:.015em}
 @media(max-width:700px){.corridor-wall{width:53%;top:14%;opacity:.65}.corridor-left{left:-27%}.corridor-right{right:-27%}.corridor-arch{inset:14% 12% 0}.corridor-floor{left:5%;right:5%;height:34%}.glass-volume-one{left:7%;top:23%;opacity:.48}.glass-volume-two{right:7%;top:28%;opacity:.38}.hero-minimal .hero-description{max-width:35ch}}
 @media(prefers-reduced-motion:reduce){.library-corridor,.glass-volume{transition:none;animation:none}}
+
+/* Persian and other long translated headings must wrap inside the hero instead of overflowing. */
+.hero-minimal h1 span{white-space:normal;unicode-bidi:plaintext;overflow-wrap:anywhere}
+.hero-minimal h1{text-align:center;max-width:100%;overflow-wrap:anywhere}
