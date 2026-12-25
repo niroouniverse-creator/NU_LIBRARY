@@ -3,7 +3,7 @@
 **Canonical product:** N.U Library  
 **Canonical repository/runtime:** https://github.com/niroouniverse-creator/NU_LIBRARY  
 **Canonical visitor URL:** https://niroouniverse-creator.github.io/NU_LIBRARY/  
-**Status:** IMPLEMENTATION COMMITTED; deployment and live acceptance pending  
+**Status:** UNIFIED RUNTIME COMMITTED; Pages deployment pending; live acceptance pending  
 **Last updated:** 2026-12-25
 
 ## Non-negotiable product rule
@@ -72,3 +72,16 @@ One website. One public profile/entry. One visitor journey. One navigation, sear
 
 ## Rollback
 Use Git revert of the exact integration commit if runtime smoke tests fail. Restore removed HTML/CSS/JS only from the repository's normal Git history and only as a temporary rollback; never restore a second live visitor experience. Do not force-push.
+
+
+## Executed change record — 2026-12-25
+- NU_LIBRARY unified site implementation commit: 43597da306d159a475595d9a2d82d7d2910f478a (root page sections, shared runtime, scoped visual system, service-worker shell, architecture and dossier).
+- Shared reader and protocol/document routing commit: 17e6efa987b37c0ccc4e2df8de61fcd4151be7cf.
+- Removed bulletin records from the book catalogue to prevent double listings: 2787b57737ebf3617ac117f2c57497725c160d10.
+- Reduced startup network load by fetching bulletin Markdown on demand: a580569f2848745cea4ca33b26f4094a957f607d. The index files and announcement board are fetched at startup; other public documents load only when opened and remain in session memory.
+- Compatibility route commit: 5395171d7449fce2866cf3282f79322f9c068c36; /bulletins/ redirects to the root public-network section.
+- NU-PUBLIC-BULLETINS content-only conversion: README commit a97343923001b732a13ec7f95dae1433b6bbbd9d; CHANGELOG commit 67ece856414a78f35879a40e875017f8666fb13c; removed index.html (e9d4c730d8937865fba324543d62218e3e432bd7), assets/site.css (55917671e7ba420fdbc533188ce869ad2b81177f) and assets/site.js (d02d9c7ee7b8a945a2df37d00ea6592ab67235c7). Markdown, index.json, schemas, policies and media remain.
+- JavaScript syntax validation passed using the JavaScript parser. This is not a browser or functional test.
+- GitHub Actions run 51706611680 targets the latest commit a580569f2848745cea4ca33b26f4094a957f607d and was pending at last read. Deployment is not yet verified.
+- Automated 15-day maintenance already existed as N.U Repository Watch and was updated rather than duplicated. It now includes explicit single-site, data-only bulletin repository and duplicate-runtime checks. Automation ID: 6b2da84dd0d081919c032ce2a808bf00; active; Europe/Berlin; next scheduled run returned as 2026-12-25 08:00 local.
+- NOT TESTED: browser visual QA, all 11 locale layouts, screen-reader/keyboard behavior, reader routes, mobile performance, live Pages deployment and human acceptance.
