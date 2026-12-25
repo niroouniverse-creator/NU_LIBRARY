@@ -83,6 +83,22 @@
   <div class="detail-copy"><p class="eyebrow" id="dialog-status">PUBLIC WORK</p><h2 id="dialog-title"></h2><p id="dialog-review" class="dialog-review"></p><p class="dialog-hint" data-i18n="book_path">This book opens at its original public source.</p><a id="dialog-source" class="primary-link" href="#"><span data-i18n="read_original">Read at original source</span><span aria-hidden="true">↗</span></a><button id="dialog-save" class="outline-button" type="button" data-i18n="save_to_shelf">Save to my shelf</button></div></div>
 </dialog>
 <dialog id="shelf-dialog" class="shelf-dialog" aria-labelledby="shelf-title"><button class="dialog-close" data-close="shelf-dialog" type="button" aria-label="Close">×</button><p class="eyebrow" data-i18n="personal_space">YOUR PERSONAL SPACE</p><h2 id="shelf-title" data-i18n="my_shelf">My shelf</h2><p class="shelf-intro" data-i18n="shelf_intro">Saved on this device and in this browser only.</p><div id="shelf-list" class="shelf-list"></div></dialog>
-<dialog id="network-reader" class="detail-dialog network-reader" aria-labelledby="network-reader-title"><button class="dialog-close" data-close="network-reader" type="button" aria-label="Close">×</button><div class="network-reader-inner"><p class="eyebrow">N.U PUBLIC LIBRARY</p><button id="network-reader-back" class="outline-button" type="button" hidden>← Back</button><h2 id="network-reader-title"></h2><p id="network-reader-source" class="dialog-hint"></p><article id="network-reader-content"></article></div></dialog>
+<dialog id="network-reader" class="detail-dialog network-reader reader-drawer" aria-labelledby="network-reader-title">
+ <button class="dialog-close" data-close="network-reader" type="button" aria-label="Close">×</button>
+ <div class="network-reader-inner">
+  <p class="eyebrow">N.U READING ROOM</p>
+  <div class="reader-topline"><button id="network-reader-back" class="outline-button" type="button" hidden>← Back</button><span id="reader-page-counter" aria-live="polite"></span></div>
+  <h2 id="network-reader-title"></h2><p id="network-reader-source" class="dialog-hint"></p>
+  <div class="reader-controls" role="group" aria-label="Reading controls">
+   <button id="reader-prev" class="outline-button" type="button" disabled aria-label="Previous page">←</button>
+   <button id="reader-next" class="outline-button" type="button" aria-label="Next page">→</button>
+   <button id="reader-speak" class="outline-button" type="button">Read this page</button>
+   <button id="reader-stop" class="outline-button" type="button">Stop</button>
+   <button id="reader-save" class="outline-button" type="button" hidden>Save to my shelf</button>
+  </div>
+  <article id="network-reader-content" class="reader-page" aria-live="polite"></article>
+  <p id="reader-status" class="dialog-hint" aria-live="polite"></p>
+ </div>
+</dialog>
 <script src="assets/js/app.js" defer></script>
 </body></html>
