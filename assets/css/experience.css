@@ -1,4 +1,4 @@
-:root{--nu-font:1;--nu-contrast:1;--nu-brightness:1;--nu-saturation:.9;--nu-line:1.8;--nu-surface:#191714;--nu-ink:#f2eadf;--nu-accent:#b98a5d}
+:root{--nu-font:1;--nu-contrast:1;--nu-brightness:1;--nu-saturation:.9;--nu-line:1.8;--nu-surface:#191714;--nu-ink:#f4e9d8;--nu-accent:#b98a5d}
 body{font-size:calc(1rem * var(--nu-font));color:var(--nu-ink)}
 p,li,#document-view{line-height:var(--nu-line)}
 main,.topbar,.footer,.detail-dialog,.shelf-dialog{color:var(--nu-ink)}
