@@ -24,7 +24,7 @@ The repository is the implementation source; the website is its published public
 - Website HTML, CSS, JavaScript, localization, shared navigation, and deployment files belong in this repository.
 - `NU-PUBLIC-BULLETINS`, `N.U-Public-Index`, and `N.U-Protocol-Registry` are content/index sources only. They must not host a competing website shell or parallel site runtime.
 - `assets/js/app.js` owns the main library experience, source reader, and primary locale selection.
-- `assets/js/experience.js` is a focused reading-preferences module. It is not a second application entry point.
+- Reading preferences are part of the single `assets/js/app.js` runtime; `sw.js` remains the required service worker.
 - Do not add a second translation engine, app bootstrap, HTML shell, or service worker.
 
 See [the architecture and ownership notes](docs/ARCHITECTURE.md) for the canonical boundaries and [the NUGS collaboration handoff](docs/NUGS-COLLABORATION-HANDOFF.md) for the requested technical review and cross-project references.
