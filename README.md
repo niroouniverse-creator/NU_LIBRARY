@@ -21,8 +21,6 @@ Public content is read from approved N.U indexes and content sources. This repos
 
 See [Reading Experience Contract](docs/READING-EXPERIENCE-CONTRACT.md) for the side reader, page navigation, translation/speech behavior, accessibility preferences and per-work atmosphere metadata.
 
-## Cross-workstream references
+## Internal coordination boundary
 
-For public NUGS technical references relevant to browser-reader and localization review, see [NUGS Reference Route](docs/NUGS-REFERENCE-ROUTE.md).
-
-Internal architecture, work packages, team routing, and implementation records are not published in this repository.
+NUGS collaboration, internal handoffs, review requests and cross-team coordination are maintained in the private N.U internal communications repository, not in this public website repository.
