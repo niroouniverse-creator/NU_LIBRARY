@@ -45,3 +45,16 @@ A lightweight, multilingual public entrance to Niroo Universe works. The interfa
 These sources are consumed read-only through the public allowlist. Their repositories remain canonical.
 
 This dossier describes implementation scope and outstanding release gates. It does not declare Canon, rights clearance, final brand approval or completed human acceptance.
+
+
+## Product requirements — 2026-12-25
+- Public destination: an N.U entrance to discover public works, reading and approved products/resources. Public catalogue records must come from the official public index and bulletin index; never fabricate works or products.
+- Repository/source-code links are not visitor navigation destinations. Visitors should encounter published works, notices, products and approved resources.
+- No cloud account or server-side personal library. Show a visible notice that essential app files and explicit preferences use this device's browser.
+- Persist only essential static app-shell assets, approved calibration/runtime configuration, and explicit visitor preferences. Do not persist fetched article bodies, translated page text, search/reading history, form content or arbitrary documents.
+- Personalization: day/night and content atmosphere presets, text scale, contrast, brightness, saturation, reading spacing, and speech synthesis controls.
+- Speech is user-initiated and depends on browser/OS voices; no autoplay or unsupported claims about therapeutic frequencies.
+- Dark Apple is a content-specific ink-blue atmosphere with restrained saturation and readable text contrast.
+- Runtime translation is an opt-in fallback only for uncovered public text; curated dictionaries remain authoritative and page geometry/navigation must not change.
+- Accessibility includes keyboard operation, visible focus, screen-reader status, reduced-motion, forced-colors, scalable text and speech synthesis where supported.
+- Source-code, repository structure, private operations and internal archives must never be exposed in the visitor experience.
