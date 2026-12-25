@@ -19,8 +19,8 @@
 <a class="skip-link" href="#collection" data-i18n="skip_collection">Skip to the collection</a>
 <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
 <header class="topbar">
-  <a class="brand" href="./" aria-label="N.U Library home"><span class="brand-mark">N·U</span><span class="brand-name">N.U LIBRARY</span></a>
-  <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+  <a class="brand" href="./" data-i18n-aria="nav_about"><span class="brand-mark">N·U</span><span class="brand-name">N.U LIBRARY</span></a>
+  <nav class="main-nav" id="main-navigation" data-i18n-aria="nav_about">
     <a href="#collection" data-i18n="nav_collection">Collection</a>
     <a href="#about" data-i18n="nav_about">The library</a>
     <a href="bulletins/" data-i18n="nav_network">Public notices</a>
@@ -28,7 +28,7 @@
   </nav>
   <div class="top-actions">
     <label class="sr-only" for="language-select" data-i18n="language_label">Language</label>
-    <select id="language-select" aria-label="Language"><option value="en">EN</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">ES</option><option value="ru">RU</option><option value="pt">PT</option><option value="ko">한국어</option><option value="fr">FR</option><option value="ja">日本語</option><option value="fa">فا</option><option value="ar">عر</option></select>
+    <select id="language-select" data-i18n-aria="language_label"><option value="en">EN</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">ES</option><option value="ru">RU</option><option value="pt">PT</option><option value="ko">한국어</option><option value="fr">FR</option><option value="ja">日本語</option><option value="fa">فا</option><option value="ar">عر</option></select>
     <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-navigation"><span aria-hidden="true">☰</span></button>
   </div>
 </header>
@@ -41,7 +41,7 @@
     <a class="primary-link" href="#collection"><span data-i18n="enter_library">Enter the library</span><span aria-hidden="true">↗</span></a>
     <p class="hero-caption" data-i18n="hero_caption">The doors are open to the public collection.</p>
   </div>
-  <div class="entry-view" role="img" aria-label="A warm-lit library corridor with tall bookshelves on both sides">
+  <div class="entry-view" aria-hidden="true">
     <div class="corridor-ceiling"></div><div class="corridor-glow"></div>
     <div class="corridor-wall wall-left"></div><div class="corridor-wall wall-right"></div>
     <div class="corridor-shelf shelf-left">
@@ -62,8 +62,8 @@
 <section id="collection" class="collection-section" aria-labelledby="collection-title">
   <div class="section-heading"><div><p class="eyebrow" data-i18n="collection_eyebrow">THE OPEN SHELVES</p><h2 id="collection-title" data-i18n="collection_title">Choose a book. Find a world.</h2></div><p class="section-note" data-i18n="collection_note">Browse public works. Every book keeps its original source and review context.</p></div>
   <div class="collection-tools">
-    <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" data-i18n-placeholder="search_placeholder" placeholder="Search titles and topics…" autocomplete="off"></label>
-    <div class="filter-row" role="group" aria-label="Collection filters"><button class="filter-chip active" data-filter="all" type="button" data-i18n="filter_all">All works</button><button class="filter-chip" data-filter="reviewed" type="button" data-i18n="filter_reviewed">Reviewed</button><button class="filter-chip" data-filter="pending" type="button" data-i18n="filter_pending">Further review</button></div>
+    <label class="search-box"><span class="sr-only" data-i18n="search_placeholder">Search titles and topics…</span><span aria-hidden="true">⌕</span><input id="search-input" type="search" data-i18n-placeholder="search_placeholder" placeholder="Search titles and topics…" autocomplete="off"></label>
+    <div class="filter-row" role="group" aria-labelledby="collection-title"><button class="filter-chip active" data-filter="all" type="button" data-i18n="filter_all">All works</button><button class="filter-chip" data-filter="reviewed" type="button" data-i18n="filter_reviewed">Reviewed</button><button class="filter-chip" data-filter="pending" type="button" data-i18n="filter_pending">Further review</button></div>
   </div>
   <div class="collection-meta"><span id="result-count" aria-live="polite" data-i18n="loading_collection">Opening the shelves…</span><span data-i18n="source_note">PUBLIC SOURCES · LIVE INDEX</span></div>
   <div class="shelf-room"><div class="shelf-header"><span data-i18n="shelf_label">THE READING WALL</span><span aria-hidden="true">✦</span></div><div id="book-grid" class="book-grid" aria-live="polite"></div><div class="shelf-base" aria-hidden="true"></div></div>
