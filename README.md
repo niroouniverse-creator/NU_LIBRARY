@@ -27,4 +27,4 @@ The repository is the implementation source; the website is its published public
 - Reading preferences are part of the single `assets/js/app.js` runtime; `sw.js` remains the required service worker.
 - Do not add a second translation engine, app bootstrap, HTML shell, or service worker.
 
-See [the architecture and ownership notes](docs/ARCHITECTURE.md) for the canonical boundaries and [the NUGS collaboration handoff](docs/NUGS-COLLABORATION-HANDOFF.md) for the requested technical review and cross-project references.
+See [the architecture and ownership notes](docs/ARCHITECTURE.md) for the canonical boundaries
