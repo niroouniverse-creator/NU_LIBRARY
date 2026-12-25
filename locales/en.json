@@ -52,5 +52,20 @@
   "status_partial": "Partially reviewed",
   "count_books": "books on the shelves",
   "count_book": "book on the shelves",
-  "language_error": "This language file is incomplete. English has not been substituted."
+  "language_error": "This language file is incomplete. English has not been substituted.",
+  "network_eyebrow": "ONE WORLD · ONE PUBLIC DOORWAY",
+  "network_title": "Explore the N.U world",
+  "network_description": "Discover the Atlas, public announcements, works, boards and creator resources — all in one library.",
+  "featured_notices": "Featured notices",
+  "public_bulletins": "PUBLIC BULLETINS",
+  "announcements": "Announcements",
+  "noticeboard": "NOTICEBOARD",
+  "public_works": "Public works & references",
+  "public_index": "PUBLIC INDEX",
+  "explore_boards": "Explore the boards",
+  "discovery_paths": "DISCOVERY PATHS",
+  "creator_standards": "Creator standards",
+  "public_protocols": "PUBLIC PROTOCOLS",
+  "atlas_title": "N.U Discovery Atlas",
+  "atlas_description": "Follow the paths through Niroo Universe."
 }
