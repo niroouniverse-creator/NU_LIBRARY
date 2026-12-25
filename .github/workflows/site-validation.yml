@@ -73,6 +73,11 @@ jobs:
           }
 
           if (app.includes('allorigins.win')) fail('External content must not be fetched through an untrusted proxy.');
+          if (app.includes('dark-apple') || app.includes('Dark Apple')) fail('Dark Apple must not be implemented as a global library theme.');
+          if (app.includes('body{font-size:calc(1rem * var(--nu-font));filter:')) fail('Global body filters can break fixed dialogs and reader layout.');
+          for (const id of ['reader-prev','reader-next','reader-speak','reader-stop','reader-page-counter','nu-panel','nu-settings']) {
+            if (!html.includes('id="'+id+'"') && !app.includes('id="'+id+'"')) fail('Missing reading/accessibility control: '+id);
+          }
           if (process.exitCode) process.exit(process.exitCode);
           console.log('N.U Library validation passed.');
           NODE
