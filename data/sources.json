@@ -7,13 +7,6 @@
       "url": "https://raw.githubusercontent.com/niroouniverse-creator/N.U-Public-Index/main/index.json"
     }
   ],
-  "bulletins_index": "https://raw.githubusercontent.com/niroouniverse-creator/NU-PUBLIC-BULLETINS/main/index.json",
   "private_sources_included": false,
-  "nugs_sources_included": false,
-  "discovery_atlas": {
-    "title": "N.U Discovery Atlas — Complete public content directory",
-    "url": "https://medium.com/@Black.Fox.writes/niroo-univere-n-u-99081528028d",
-    "role": "curated_public_content_map",
-    "canonical": true
-  }
+  "nugs_sources_included": false
 }
