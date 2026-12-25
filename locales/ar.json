@@ -52,5 +52,20 @@
   "status_partial": "مراجعة جزئية",
   "count_books": "كتب على الرفوف",
   "count_book": "كتاب على الرفوف",
-  "language_error": "ملف هذه اللغة غير مكتمل؛ لن يُستبدل بالإنجليزية."
+  "language_error": "ملف هذه اللغة غير مكتمل؛ لن يُستبدل بالإنجليزية.",
+  "network_eyebrow": "عالم واحد · بوابة عامة واحدة",
+  "network_title": "استكشف عالم N.U",
+  "network_description": "اكتشف الأطلس والإعلانات العامة والأعمال واللوحات وموارد المبدعين في مكتبة واحدة.",
+  "featured_notices": "إشعارات مميزة",
+  "public_bulletins": "النشرات العامة",
+  "announcements": "الإعلانات",
+  "noticeboard": "لوحة الإعلانات",
+  "public_works": "الأعمال والمراجع العامة",
+  "public_index": "الفهرس العام",
+  "explore_boards": "استكشف اللوحات",
+  "discovery_paths": "مسارات الاكتشاف",
+  "creator_standards": "معايير المبدعين",
+  "public_protocols": "البروتوكولات العامة",
+  "atlas_title": "أطلس اكتشاف N.U",
+  "atlas_description": "اتبع المسارات عبر عالم نيرو."
 }
