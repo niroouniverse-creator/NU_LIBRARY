@@ -68,5 +68,6 @@
   "public_protocols": "ПУБЛИЧНЫЕ ПРОТОКОЛЫ",
   "atlas_title": "Атлас открытий N.U",
   "atlas_description": "Следуйте путями по миру Ниру.",
-  "read_in_library": "Читать в библиотеке"
+  "read_in_library": "Читать в библиотеке",
+  "close_dialog": "Закрыть окно"
 }
