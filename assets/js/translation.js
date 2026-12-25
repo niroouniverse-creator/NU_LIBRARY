@@ -1,6 +1,8 @@
 (()=>{"use strict";
 const LANGS={fa:"فارسی",en:"English",zh:"中文",hi:"हिन्दी",es:"Español",ru:"Русский",pt:"Português",ko:"한국어",fr:"Français",ja:"日本語",ar:"العربية"};
 const $=s=>document.querySelector(s),select=$("#language-select");
+const getPref=k=>{try{return localStorage.getItem(k)}catch{return null}};
+const setPref=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 if(!select)return;
 const DB="nu-library-local-v1",STORE_DOCS="documents",STORE_TRANS="translations";
 let dbPromise;
@@ -10,9 +12,9 @@ async function write(store,key,value){const d=await db();if(!d)return;return new
 const nativeFetch=window.fetch.bind(window);
 window.fetch=async(input,init)=>{const req=new Request(input,init),url=new URL(req.url);const eligible=req.method==="GET"&&!/translate\.googleapis\.com/.test(url.hostname)&&(/raw\.githubusercontent\.com$/.test(url.hostname)||url.origin===location.origin)&&!url.pathname.match(/\.(png|jpe?g|gif|webp|svg|woff2?|ttf|ico)$/i);if(!eligible)return nativeFetch(req);try{const response=await nativeFetch(req.clone());if(response.ok){const type=response.headers.get("content-type")||"";if(/text|json|javascript|xml/i.test(type)){const body=await response.clone().text();if(body.length<1800000)write(STORE_DOCS,req.url,body)}}return response}catch(error){const body=await read(STORE_DOCS,req.url);if(body!==null){const type=url.pathname.endsWith(".json")?"application/json; charset=utf-8":"text/plain; charset=utf-8";return new Response(body,{status:200,headers:{"Content-Type":type,"X-NU-Offline":"1"}})}throw error}};
 const sourceLanguage=document.documentElement.lang||"en";
-let target=localStorage.getItem("nu-library-locale")||localStorage.getItem("nu-bulletins-locale")||select.value||sourceLanguage;
+let target=getPref("nu-library-locale")||getPref("nu-bulletins-locale")||select.value||sourceLanguage;
 if(!LANGS[target])target="en";select.value=target;document.documentElement.lang=target;document.documentElement.dir=["fa","ar"].includes(target)?"rtl":"ltr";
-let consent=localStorage.getItem("nu-translation-consent")==="yes";
+let consent=getPref("nu-translation-consent")==="yes";
 const originals=new WeakMap(),attrOriginals=new WeakMap(),tracked=new Set(),attrTracked=new Set();let pending=new Set(),running=false,observer;
 function isSkipped(node){const p=node.parentElement;if(!p)return true;return !!p.closest('script,style,noscript,textarea,input,select,option,code,pre,svg,[data-no-translate],[translate="no"],.brand-mark,.brand-name,#nu-translation-consent')}
 function collect(root=document.body){const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=walker.nextNode())){if(isSkipped(n)||!n.nodeValue.trim()||n.nodeValue.trim().length<2)continue;if(n.parentElement.closest("[data-i18n]")&&document.documentElement.dataset.autoTranslate!=="yes")continue;if(!originals.has(n)){originals.set(n,n.nodeValue);tracked.add(n)}if(n.__nuTranslatedTarget!==target)pending.add(n)}const els=[...(root.querySelectorAll?root.querySelectorAll("*"):[])];if(root.nodeType===1)els.unshift(root);for(const el of els){if(el.matches?.("[data-no-translate],script,style,svg,select,input,textarea"))continue;for(const attr of ["placeholder","aria-label","title","alt","content"]){if(!el.hasAttribute(attr))continue;if(attr==="content"&&!(el.tagName==="META"&&el.name==="description"))continue;let map=attrOriginals.get(el);if(!map){map={};attrOriginals.set(el,map);attrTracked.add(el)}if(!(attr in map))map[attr]=el.getAttribute(attr);if(map[attr]?.trim().length>2&&el.getAttribute(attr)!==map[attr])continue;if(map[attr]?.trim().length>2)translateAttribute(el,attr,map[attr])}}}
@@ -38,12 +40,12 @@ ja:["自動翻訳","ページのテキストは Google 翻訳に送信され、�
 }[target]||["Automatic translation","Page text is sent to Google Translate and translations are stored on this device.","Enable & translate"];
 const box=document.createElement("aside");box.id="nu-translation-consent";box.dataset.noTranslate="";
 box.innerHTML="<p><strong>"+copy[0]+"</strong><small>"+copy[1]+"</small></p><button type=\"button\">"+copy[2]+"</button>";
-box.querySelector("button").addEventListener("click",()=>{consent=true;localStorage.setItem("nu-translation-consent","yes");box.remove();collect();drain()});
+box.querySelector("button").addEventListener("click",()=>{consent=true;setPref("nu-translation-consent","yes");box.remove();collect();drain()});
 document.body.append(box)
 }
-function setLanguage(code){if(!LANGS[code])return;target=code;localStorage.setItem("nu-library-locale",code);localStorage.setItem("nu-bulletins-locale",code);document.documentElement.lang=code;document.documentElement.dir=["fa","ar"].includes(code)?"rtl":"ltr";restore();if(consent){collect(document.head);collect();drain()}else if(code!==sourceLanguage)banner()}
+function setLanguage(code){if(!LANGS[code])return;target=code;setPref("nu-library-locale",code);setPref("nu-bulletins-locale",code);document.documentElement.lang=code;document.documentElement.dir=["fa","ar"].includes(code)?"rtl":"ltr";restore();if(consent){collect(document.head);collect();drain()}else if(code!==sourceLanguage)banner()}
 select.addEventListener("change",()=>setLanguage(select.value));
 if(observer){observer.disconnect()}observer=new MutationObserver(records=>{for(const r of records){if(r.type==="childList")r.addedNodes.forEach(n=>{if(n.nodeType===1)collect(n);else if(n.nodeType===3){if(!isSkipped(n)&&n.nodeValue.trim().length>1){if(!originals.has(n)){originals.set(n,n.nodeValue);tracked.add(n)}pending.add(n)}}})}});observer.observe(document.body,{childList:true,subtree:true});
 if(consent){collect(document.head);collect();drain()}else if(target!==sourceLanguage)banner();
-window.NUTranslation={setLanguage,translate:()=>{consent=true;localStorage.setItem("nu-translation-consent","yes");collect();return drain()},offlineReady:()=>db()};
+window.NUTranslation={setLanguage,translate:()=>{consent=true;setPref("nu-translation-consent","yes");collect();return drain()},offlineReady:()=>db()};
 })();
