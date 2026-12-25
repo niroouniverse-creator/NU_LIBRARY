@@ -23,7 +23,7 @@ The inspected main branch contains one primary website entry point, `index.html`
 
 - `assets/css/` — shared visual system, responsive layout, translation and experience styles.
 - `assets/js/app.js` — primary application bootstrap, catalogue, public-network reader, navigation, and primary locale selection.
-- `assets/js/experience.js` — focused reading-preferences panel (appearance, text, focus, speech). It is a feature module, not a second application.
+- `assets/js/app.js` — the single application runtime, including reading preferences (appearance, text, focus, speech) and the main locale selector.
 - `locales/` — local language dictionaries used by the main application.
 - `data/` — source and catalogue configuration.
 - `manifest.webmanifest` and `sw.js` — installability metadata and the site's service worker.
