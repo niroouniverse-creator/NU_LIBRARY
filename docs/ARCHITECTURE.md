@@ -21,7 +21,7 @@ The project is referred to as the **N.U organization** in its own operating lang
 
 The inspected main branch contains one primary website entry point, `index.html`, with shared runtime assets:
 
-- `assets/css/` — shared visual system, responsive layout, translation and experience styles.
+- `assets/css/` — shared visual system, responsive layout, and reading-preferences styles.
 - `assets/js/app.js` — primary application bootstrap, catalogue, public-network reader, navigation, and primary locale selection.
 - `assets/js/app.js` — the single application runtime, including reading preferences (appearance, text, focus, speech) and the main locale selector.
 - `locales/` — local language dictionaries used by the main application.
@@ -31,7 +31,7 @@ The inspected main branch contains one primary website entry point, `index.html`
 
 The former `assets/js/translation.js` and `assets/css/translation.css` were removed because the script installed a second language-selection/translation path alongside the locale loader in `app.js`. The app's local dictionary loader is now the sole owner of the primary language selector. Remote automatic translation is not part of the active site runtime.
 
-The two remaining JavaScript files have separate responsibilities: one application runtime and one reading-preferences feature module. Do not create another app bootstrap, competing locale selector, translation engine, HTML shell, or service worker.
+The website page loads one JavaScript application file: `assets/js/app.js`. The separate `sw.js` is the browser-required service worker, not a second page application. Do not create another app bootstrap, competing locale selector, translation engine, HTML shell, or service worker.
 
 ## 3. Content-source boundary
 
