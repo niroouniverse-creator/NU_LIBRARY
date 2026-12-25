@@ -44,7 +44,7 @@ The first two scripts competed over language state and DOM text. This was a real
 - Removed both references from `index.html`.
 - Moved the language selector width rule into the site's existing `assets/css/entry.css`.
 - Kept `assets/js/app.js` as the sole owner of the primary language selector and local dictionary loading.
-- Kept `assets/js/experience.js` as a separate feature module; it is not a second application bootstrap.
+- Merged the reading-preferences module into `assets/js/app.js` and removed `assets/js/experience.js`.
 - No files were moved into NUGS, and no NUGS source files were changed.
 
 The remaining review item is to ensure the reading-preferences module consumes the same localization contract as the main app and does not become an independent localization authority.
