@@ -13,10 +13,18 @@ Public content is read from approved N.U indexes and content sources. This repos
 
 N.U's public access chain is:
 
-1. **Central N.U account** — [niroouniverse-creator](https://github.com/niroouniverse-creator), the GitHub account that owns and maintains the public repository. GitHub currently identifies this account as a personal User account; “N.U organization” is the project's organizational identity, not the account's GitHub API type.
+1. **N.U central organization/account** — [niroouniverse-creator](https://github.com/niroouniverse-creator), the central N.U-owned GitHub account and repository owner.
 2. **Website/runtime repository** — [NU_LIBRARY](https://github.com/niroouniverse-creator/NU_LIBRARY), the canonical source for the public website shell, shared interface, styles, scripts, localization, and deployment configuration.
 3. **Public website** — [N.U Library](https://niroouniverse-creator.github.io/NU_LIBRARY/), the visitor-facing entry point published from this repository through GitHub Pages.
 
 The repository is the implementation source; the website is its published public experience. They are connected, but they are not separate competing websites.
 
-See [the architecture and ownership notes](docs/ARCHITECTURE.md) for the repository boundaries, content-source relationships, and maintenance rules.
+## Repository boundaries
+
+- Website HTML, CSS, JavaScript, localization, shared navigation, and deployment files belong in this repository.
+- `NU-PUBLIC-BULLETINS`, `N.U-Public-Index`, and `N.U-Protocol-Registry` are content/index sources only. They must not host a competing website shell or parallel site runtime.
+- `assets/js/app.js` owns the main library experience, source reader, and primary locale selection.
+- `assets/js/experience.js` is a focused reading-preferences module. It is not a second application entry point.
+- Do not add a second translation engine, app bootstrap, HTML shell, or service worker.
+
+See [the architecture and ownership notes](docs/ARCHITECTURE.md) for the canonical boundaries and [the NUGS collaboration handoff](docs/NUGS-COLLABORATION-HANDOFF.md) for the requested technical review and cross-project references.
