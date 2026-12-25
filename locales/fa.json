@@ -52,5 +52,20 @@
   "status_partial": "بررسی‌شده به‌صورت ناقص",
   "count_books": "کتاب در قفسه",
   "count_book": "کتاب در قفسه",
-  "language_error": "پروندهٔ این زبان کامل نیست؛ متن انگلیسی جایگزین نمی‌شود."
+  "language_error": "پروندهٔ این زبان کامل نیست؛ متن انگلیسی جایگزین نمی‌شود.",
+  "network_eyebrow": "یک جهان · یک درگاه عمومی",
+  "network_title": "جهان N.U را کاوش کن",
+  "network_description": "اطلس، اطلاعیه‌های عمومی، آثار، تابلوها و منابع سازندگان را در یک کتابخانه کشف کن.",
+  "featured_notices": "اطلاعیه‌های برگزیده",
+  "public_bulletins": "اطلاعیه‌های عمومی",
+  "announcements": "اعلان‌ها",
+  "noticeboard": "تابلوی اعلان‌ها",
+  "public_works": "آثار و منابع عمومی",
+  "public_index": "نمایهٔ عمومی",
+  "explore_boards": "کاوش در تابلوها",
+  "discovery_paths": "مسیرهای کشف",
+  "creator_standards": "استانداردهای سازندگان",
+  "public_protocols": "پروتکل‌های عمومی",
+  "atlas_title": "اطلس اکتشاف N.U",
+  "atlas_description": "مسیرهای جهان نیرو را دنبال کن."
 }
