@@ -36,3 +36,16 @@ html[dir=rtl] .reader-drawer{inset:0 auto 0 0!important;transform:translateX(-10
 html[dir=rtl] .reader-drawer[open]{transform:none}
 @media(prefers-reduced-motion:reduce){#nu-panel,.reader-drawer,.reader-sheet{transition:none!important;animation:none!important}}
 @media(forced-colors:active){#nu-settings,#nu-panel button{border:2px solid ButtonText}}
+
+/* User-selected palette applies to the whole visitor surface; each reader can override it per work. */
+body{background:var(--nu-surface)!important;color:var(--nu-ink)!important}
+body:before{background:radial-gradient(ellipse at 75% 13%,color-mix(in srgb,var(--nu-accent) 18%,transparent),transparent 40%),linear-gradient(115deg,var(--nu-surface),color-mix(in srgb,var(--nu-surface) 86%,var(--nu-accent)) 50%,var(--nu-surface))!important}
+.topbar,.main-nav,.network-section,.shelf-room,.library-note,.network-card,.network-notice,.footer{background-color:color-mix(in srgb,var(--nu-surface) 92%,var(--nu-accent) 8%)}
+.topbar,.main-nav,.footer,.collection-section,.network-section,.library-note{border-color:color-mix(in srgb,var(--nu-accent) 25%,transparent)}
+.eyebrow,.section-note,.dialog-hint,.network-status{color:color-mix(in srgb,var(--nu-ink) 72%,var(--nu-accent))}
+.primary-link{background:linear-gradient(110deg,color-mix(in srgb,var(--nu-accent) 85%,#fff),color-mix(in srgb,var(--nu-accent) 65%,#000));}
+:focus-visible{outline-color:var(--nu-accent)}
+html[dir=rtl] .topbar,html[dir=rtl] .main-nav,html[dir=rtl] .top-actions,html[dir=rtl] .section-heading,html[dir=rtl] .collection-tools,html[dir=rtl] .filter-row,html[dir=rtl] .collection-meta,html[dir=rtl] .network-heading,html[dir=rtl] .footer,html[dir=rtl] .reader-controls{direction:rtl}
+html[dir=rtl] .network-reader-inner,html[dir=rtl] .reader-page{text-align:start}
+html[dir=rtl] .book-title,html[dir=rtl] .book-author{writing-mode:vertical-lr}
+.reader-drawer .dialog-close{position:sticky;float:inline-end;top:0;z-index:5}
