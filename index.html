@@ -14,6 +14,8 @@
 <link rel="stylesheet" href="assets/css/core.css">
 <link rel="stylesheet" href="assets/css/library.css">
 <link rel="stylesheet" href="assets/css/responsive.css">
+<link rel="stylesheet" href="assets/css/entry.css">
+<link rel="stylesheet" href="assets/css/translation.css">
 </head>
 <body>
 <a class="skip-link" href="#collection" data-i18n="skip_collection">Skip to the collection</a>
@@ -33,31 +35,12 @@
   </div>
 </header>
 <main>
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero hero-minimal" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <p class="eyebrow"><i aria-hidden="true"></i><span data-i18n="eyebrow">A living archive of stories and ideas</span></p>
-    <h1 id="hero-title"><span data-i18n="hero_line1">A universe</span><br><em data-i18n="hero_line2">between pages.</em></h1>
-    <p class="hero-description" data-i18n="hero_description">Pass through the entrance. Follow the shelves, choose a book, and continue into its world.</p>
-    <a class="primary-link" href="#collection"><span data-i18n="enter_library">Enter the library</span><span aria-hidden="true">↗</span></a>
-    <p class="hero-caption" data-i18n="hero_caption">The doors are open to the public collection.</p>
+    <p class="eyebrow hero-mark">N·U LIBRARY</p>
+    <h1 id="hero-title"><span>جهان نیرو را</span><br><em>کشف کن.</em></h1>
+    <a class="primary-link" href="#collection"><span data-i18n="enter_library">Enter the library</span><span aria-hidden="true">↘</span></a>
   </div>
-  <div class="entry-view" aria-hidden="true">
-    <div class="corridor-ceiling"></div><div class="corridor-glow"></div>
-    <div class="corridor-wall wall-left"></div><div class="corridor-wall wall-right"></div>
-    <div class="corridor-shelf shelf-left">
-      <div class="shelf-tier"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="shelf-tier"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="shelf-tier"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    </div>
-    <div class="corridor-shelf shelf-right">
-      <div class="shelf-tier"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="shelf-tier"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="shelf-tier"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    </div>
-    <div class="corridor-floor"></div><div class="entrance-frame"><span>N·U</span><small data-i18n="threshold">THE OPEN COLLECTION</small></div>
-    <div class="entry-sign" data-i18n="entry_sign">READ · DISCOVER · RETURN</div>
-  </div>
-  <div class="hero-foot"><span>01 — 11</span><span data-i18n="hero_footer">A public reading space · Niroo Universe</span></div>
 </section>
 <section id="collection" class="collection-section" aria-labelledby="collection-title">
   <div class="section-heading"><div><p class="eyebrow" data-i18n="collection_eyebrow">THE OPEN SHELVES</p><h2 id="collection-title" data-i18n="collection_title">Choose a book. Find a world.</h2></div><p class="section-note" data-i18n="collection_note">Browse public works. Every book keeps its original source and review context.</p></div>
@@ -79,5 +62,6 @@
   <div class="detail-copy"><p class="eyebrow" id="dialog-status">PUBLIC WORK</p><h2 id="dialog-title"></h2><p id="dialog-review" class="dialog-review"></p><p class="dialog-hint" data-i18n="book_path">This book opens at its original public source.</p><a id="dialog-source" class="primary-link" target="_blank" rel="noopener"><span data-i18n="read_original">Read at original source</span><span aria-hidden="true">↗</span></a><button id="dialog-save" class="outline-button" type="button" data-i18n="save_to_shelf">Save to my shelf</button></div></div>
 </dialog>
 <dialog id="shelf-dialog" class="shelf-dialog" aria-labelledby="shelf-title"><button class="dialog-close" data-close="shelf-dialog" type="button" aria-label="Close">×</button><p class="eyebrow" data-i18n="personal_space">YOUR PERSONAL SPACE</p><h2 id="shelf-title" data-i18n="my_shelf">My shelf</h2><p class="shelf-intro" data-i18n="shelf_intro">Saved on this device and in this browser only.</p><div id="shelf-list" class="shelf-list"></div></dialog>
+<script src="assets/js/translation.js" defer></script>
 <script src="assets/js/app.js" defer></script>
 </body></html>
