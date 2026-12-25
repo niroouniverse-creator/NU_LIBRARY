@@ -64,7 +64,7 @@ $("#reader-pause").addEventListener("click",()=>{if(!window.speechSynthesis)retu
 $("#reader-stop").addEventListener("click",()=>{window.speechSynthesis?.cancel();$("#reader-pause").textContent="Pause"});
 $("#reader-offline").addEventListener("click",nuOfflineSaveCurrent);
 $("#offline-clear").addEventListener("click",async()=>{for(const b of await nuOfflineAll())await nuOfflineDelete(b.key);nuOfflineRender();$("#reader-offline-status").textContent="All offline copies removed from this device."});
-window.addEventListener("nu:locale-changed",()=>{window.speechSynthesis?.cancel();if($("#network-reader").open)$("#reader-status").textContent=""});
+window.addEventListener("nu:locale-changed",()=>{window.speechSynthesis?.cancel();if($("#network-reader").open)$("#reader-status").textContent="";if($("#network-reader").open&&state.selected&&NU_READER_OFFLINE_KEY.startsWith("work:")){const options=Object.keys(state.selected.translations||{});const choice=options.includes(state.locale)?state.locale:(state.selected.content_url?"original":"");if(choice){$("#reader-edition-select").value=choice;nuSwitchWorkEdition(state.selected,choice).catch(error=>{$("#reader-status").textContent=error.message})}}});
 
 (async()=>{shelfRead();let preferred="en";try{const saved=localStorage.getItem("nu-library-locale");if(["en","zh","hi","es","ru","pt","ko","fr","ja","fa","ar"].includes(saved))preferred=saved}catch{}try{await locale(preferred)}catch(error){console.error(error);state.locale="en";state.strings=fallback;applyStrings()}await load();await nuInit();if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{})})();
 
