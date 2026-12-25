@@ -21,17 +21,17 @@ main,.topbar,.footer,.detail-dialog,.shelf-dialog{color:var(--nu-ink)}
 .reader-topline,.reader-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .reader-topline{justify-content:space-between;margin-bottom:12px}
 #reader-page-counter{font-variant-numeric:tabular-nums;color:var(--nu-accent);font-size:12px}
-.reader-controls{padding:12px 0;border-block:1px solid color-mix(in srgb,var(--nu-accent) 30%,transparent);margin:12px 0 22px}
-.reader-page{min-height:45vh;padding:clamp(18px,4vw,40px);background:color-mix(in srgb,var(--nu-surface) 85%,var(--nu-accent) 15%);border:1px solid color-mix(in srgb,var(--nu-accent) 35%,transparent);box-shadow:0 18px 45px #0003;font-size:calc(1rem * var(--nu-font));line-height:var(--nu-line);transform-origin:center}
+.reader-controls{padding:12px 0;border-block:1px solid var(--nu-accent);margin:12px 0 22px}
+.reader-page{min-height:45vh;padding:clamp(18px,4vw,40px);background:var(--nu-surface);border:1px solid var(--nu-accent);box-shadow:0 18px 45px #0003;font-size:calc(1rem * var(--nu-font));line-height:var(--nu-line);transform-origin:center}
 .reader-sheet{animation:reader-turn .25s ease both}
 @keyframes reader-turn{from{opacity:.55;transform:translateX(12px) rotateY(-2deg)}to{opacity:1;transform:none}}
 .reader-page img{max-width:100%;height:auto}
 .reader-page table{display:block;max-width:100%;overflow:auto}
 .reader-page a{color:var(--nu-accent);text-decoration:underline;text-underline-offset:3px}
-.reader-page blockquote{border-inline-start:3px solid var(--nu-accent);padding:10px 18px;background:color-mix(in srgb,var(--nu-accent) 10%,transparent)}
+.reader-page blockquote{border-inline-start:3px solid var(--nu-accent);padding:10px 18px;background:var(--nu-accent)}
 .reader-page h1,.reader-page h2,.reader-page h3{line-height:1.35}
 .reader-page p,.reader-page li{line-height:var(--nu-line)}
-html[data-nu-focus=yes] .reader-page p,html[data-nu-focus=yes] .reader-page li{outline:1px solid color-mix(in srgb,var(--nu-accent) 35%,transparent);outline-offset:3px}
+html[data-nu-focus=yes] .reader-page p,html[data-nu-focus=yes] .reader-page li{outline:1px solid var(--nu-accent);outline-offset:3px}
 html[dir=rtl] .reader-drawer{inset:0 auto 0 0!important;transform:translateX(-102%)}
 html[dir=rtl] .reader-drawer[open]{transform:none}
 @media(prefers-reduced-motion:reduce){#nu-panel,.reader-drawer,.reader-sheet{transition:none!important;animation:none!important}}
@@ -39,11 +39,11 @@ html[dir=rtl] .reader-drawer[open]{transform:none}
 
 /* User-selected palette applies to the whole visitor surface; each reader can override it per work. */
 body{background:var(--nu-surface)!important;color:var(--nu-ink)!important}
-body:before{background:radial-gradient(ellipse at 75% 13%,color-mix(in srgb,var(--nu-accent) 18%,transparent),transparent 40%),linear-gradient(115deg,var(--nu-surface),color-mix(in srgb,var(--nu-surface) 86%,var(--nu-accent)) 50%,var(--nu-surface))!important}
-.topbar,.main-nav,.network-section,.shelf-room,.library-note,.network-card,.network-notice,.footer{background-color:color-mix(in srgb,var(--nu-surface) 92%,var(--nu-accent) 8%)}
-.topbar,.main-nav,.footer,.collection-section,.network-section,.library-note{border-color:color-mix(in srgb,var(--nu-accent) 25%,transparent)}
-.eyebrow,.section-note,.dialog-hint,.network-status{color:color-mix(in srgb,var(--nu-ink) 72%,var(--nu-accent))}
-.primary-link{background:linear-gradient(110deg,color-mix(in srgb,var(--nu-accent) 85%,#fff),color-mix(in srgb,var(--nu-accent) 65%,#000));}
+body:before{background:linear-gradient(115deg,var(--nu-surface),var(--nu-surface) 50%,var(--nu-surface))!important}
+.topbar,.main-nav,.network-section,.shelf-room,.library-note,.network-card,.network-notice,.footer{background-color:var(--nu-surface)}
+.topbar,.main-nav,.footer,.collection-section,.network-section,.library-note{border-color:var(--nu-accent)}
+.eyebrow,.section-note,.dialog-hint,.network-status{color:var(--nu-ink)}
+.primary-link{background:linear-gradient(110deg,var(--nu-accent),var(--nu-accent));}
 :focus-visible{outline-color:var(--nu-accent)}
 html[dir=rtl] .topbar,html[dir=rtl] .main-nav,html[dir=rtl] .top-actions,html[dir=rtl] .section-heading,html[dir=rtl] .collection-tools,html[dir=rtl] .filter-row,html[dir=rtl] .collection-meta,html[dir=rtl] .network-heading,html[dir=rtl] .footer,html[dir=rtl] .reader-controls{direction:rtl}
 html[dir=rtl] .network-reader-inner,html[dir=rtl] .reader-page{text-align:start}
