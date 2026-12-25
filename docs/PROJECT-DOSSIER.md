@@ -30,7 +30,7 @@ A lightweight, multilingual public entrance to Niroo Universe works. The interfa
 1. Keep HTML, CSS, JavaScript, JSON, locales and documentation separated in this repository.
 2. Read only explicitly configured public indexes.
 3. Do not fetch private repositories, internal archives, private analysis or credentials from the public runtime.
-4. Keep NUGS/game material, assets, runtime and secrets outside this project.
+4. Exclude unpublished, restricted, private, or unrelated content from this public project.
 5. Do not mirror or scrape external publishing platforms; link to canonical public sources.
 6. Do not provide downloads without rights and publication approval.
 7. Preserve source review labels; appearing in the catalogue is not Canon or blanket rights clearance.
