@@ -6,7 +6,7 @@
 
 The reading engine is the **Reading Experience Director**. Its job is not to decorate a page with a fixed theme. It reads the available work metadata and the current passage, estimates the emotional and sensory character of the material, and composes a restrained reading atmosphere around the text.
 
-The engine must never rewrite, censor, summarize, or change the meaning of the work. The text remains primary; atmosphere is a supporting layer. The reader always keeps control and can disable every sensory channel independently.
+The engine must never rewrite, censor, summarize, or change the meaning of the work. The text remains primary; atmosphere is a supporting layer. The reader always keeps control and can disable every sensory channel independently. N.U reading text is fixed warm ivory (`#f4e9d8`): adaptive profiles may adjust surrounding surfaces, contrast, and brightness, but never recolour the reading text.
 
 ## 2. Analysis pipeline
 
@@ -77,7 +77,7 @@ The references to pastoral games and Nordic/Scottish music are mood references o
   "palette": {
     "light": "#8299ad",
     "surface": "#18232d",
-    "ink": "#e0e6eb",
+    "ink": "#f4e9d8",
     "accent": "#91aabd",
     "glass": "#8bbbd0",
     "glow": "#9abed0"
@@ -103,7 +103,7 @@ Each channel is independently switchable:
 - soundscape
 - automatic scene adaptation
 
-Also provide a master **Immersion** switch. Turning it off restores the reader's chosen base appearance and stops sound immediately. Accessibility preferences (reduced motion, forced colours, browser contrast, and reader overrides) always win over the engine.
+Provide quick low-vision profiles that only call existing N.U preference controls; they must not create another runtime or preference store. High-contrast retains fixed warm-ivory text on a sufficiently dark surface. Also provide a master **Immersion** switch. Turning it off restores the reader's chosen base appearance and stops sound immediately. Accessibility preferences (reduced motion, forced colours, browser contrast, and reader overrides) always win over the engine.
 
 ## 8. Offline model
 
@@ -135,7 +135,7 @@ When offline, use only successfully cached assets and cached text. If a soundsca
 
 ## 10. Current implementation boundary
 
-The current site already has a reader settings panel, per-work preference storage, CSS variables for brightness/saturation/contrast, a service worker shell cache, and optional catalogue soundscape metadata. These are foundations, not a completed adaptive engine.
+The current site already has a reader settings panel, per-work preference storage, CSS variables for brightness/saturation/contrast, a service worker shell cache, and optional catalogue soundscape metadata. Three additive quick reading profiles are now installed alongside these foundations; this is not yet a completed content-driven adaptive engine.
 
 Still required before claiming this specification is implemented:
 - content classifier and scene-level profiles;
