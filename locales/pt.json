@@ -52,5 +52,20 @@
   "status_partial": "Revisão parcial",
   "count_books": "livros nas estantes",
   "count_book": "livro nas estantes",
-  "language_error": "Este arquivo de idioma está incompleto; o inglês não será usado como substituto."
+  "language_error": "Este arquivo de idioma está incompleto; o inglês não será usado como substituto.",
+  "network_eyebrow": "UM MUNDO · UMA ENTRADA PÚBLICA",
+  "network_title": "Explore o mundo N.U",
+  "network_description": "Descubra o Atlas, anúncios públicos, obras, painéis e recursos para criadores em uma única biblioteca.",
+  "featured_notices": "Avisos em destaque",
+  "public_bulletins": "BOLETINS PÚBLICOS",
+  "announcements": "Anúncios",
+  "noticeboard": "QUADRO DE AVISOS",
+  "public_works": "Obras e referências públicas",
+  "public_index": "ÍNDICE PÚBLICO",
+  "explore_boards": "Explore os painéis",
+  "discovery_paths": "CAMINHOS DE DESCOBERTA",
+  "creator_standards": "Padrões para criadores",
+  "public_protocols": "PROTOCOLOS PÚBLICOS",
+  "atlas_title": "Atlas de descoberta N.U",
+  "atlas_description": "Siga os caminhos pelo Universo Niroo."
 }
