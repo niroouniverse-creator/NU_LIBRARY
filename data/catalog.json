@@ -3,5 +3,12 @@
   "catalog_id": "NU-GLASS-LIBRARY-CATALOG",
   "mode": "remote-public-index",
   "curated_local_entries": [],
-  "note": "Empty until approved editions, metadata and rights are verified."
+  "note": "Empty until approved editions, metadata and rights are verified.",
+  "edition_contract": {
+    "content_url": "HTTPS raw.githubusercontent.com URL for an approved Markdown full-text edition",
+    "rights_status": "Set to approved only after documented permission for the original full-text edition",
+    "translation_rights_status": "Set to approved only after documented permission for translated editions; alternatively set rights_status=approved on an individual translation entry",
+    "translations": "Object keyed by locale; each value is either full Markdown text or an object containing content_url, content, and rights_status",
+    "provenance": "Keep original publication URL, creator, edition language, attribution, and permission reference with every entry"
+  }
 }
