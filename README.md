@@ -1,13 +1,11 @@
 # N.U Library
 
-The single public entrance and visitor experience for Niroo Universe.
+**Discover the world of Niroo.**
 
-- One HTML application shell: index.html
-- One runtime: assets/js/app.js
-- One translation engine and one global preference/accessibility runtime.
-- One physical-library collection, Atlas discovery, public bulletins, boards, notices and public standards, all within the same page and reader.
-- Public data sources are consumed read-only; private and unpublished sources are excluded.
+The single public entrance to Niroo Universe:
+https://niroouniverse-creator.github.io/NU_LIBRARY/
 
-The former separate bulletin website is retired. NU-PUBLIC-BULLETINS is a content-only source repository (JSON/Markdown/media), not a second visitor experience.
+The library brings public works, the N.U Discovery Atlas, announcements, public boards, creator resources and standards into one continuous visitor experience.
 
-See [Unified Site Master Dossier](docs/SITE-MASTER-DOSSIER.md), [Architecture](docs/ARCHITECTURE.md), [Security](docs/SECURITY.md), [Deployment](docs/DEPLOYMENT.md).
+Public content is read from approved N.U indexes and content sources. This repository is the only public website runtime. Related repositories are content-only sources, not alternate websites.
+
