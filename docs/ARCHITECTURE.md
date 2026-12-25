@@ -68,7 +68,7 @@ The inspected `NU-PUBLIC-BULLETINS` tree contains Markdown, JSON and repository 
 
 NUGS is a separate N.U game/runtime workstream. Its architecture and language-engine work are useful references for review, but its application code, game assets, and runtime must not be copied into NU_LIBRARY or mixed into the public library repository.
 
-See [NUGS collaboration handoff](NUGS-COLLABORATION-HANDOFF.md) for the copied site brief, exact source references, review questions, and repository boundaries.
+NUGS technical consultation, if approved, is routed through the private N.U Master Gateway. No internal handoff or project work package is published from this repository.
 
 ## 7. Verification snapshot
 
