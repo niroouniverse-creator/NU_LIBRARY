@@ -68,5 +68,6 @@
   "public_protocols": "PUBLIC PROTOCOLS",
   "atlas_title": "N.U Discovery Atlas",
   "atlas_description": "Follow the paths through Niroo Universe.",
-  "read_in_library": "Read in the library"
+  "read_in_library": "Read in the library",
+  "close_dialog": "Close dialog"
 }
