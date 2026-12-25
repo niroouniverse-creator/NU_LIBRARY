@@ -1,0 +1,78 @@
+name: N.U Library validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate JavaScript syntax
+        run: node --check assets/js/app.js && node --check sw.js
+      - name: Validate site structure, assets and locales
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import path from 'node:path';
+
+          const fail = (message) => { console.error(message); process.exitCode = 1; };
+          const html = fs.readFileSync('index.html', 'utf8');
+          const app = fs.readFileSync('assets/js/app.js', 'utf8');
+          const sw = fs.readFileSync('sw.js', 'utf8');
+
+          const htmlFiles = [];
+          const walk = (dir) => {
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+              if (entry.name === '.git' || entry.name === 'node_modules') continue;
+              const full = path.join(dir, entry.name);
+              if (entry.isDirectory()) walk(full);
+              else if (full.endsWith('.html')) htmlFiles.push(full.replaceAll(path.sep, '/'));
+            }
+          };
+          walk('.');
+          if (htmlFiles.length !== 1 || htmlFiles[0] !== 'index.html') fail('The repository must have exactly one HTML entrypoint: /index.html.');
+
+          const scripts = [...html.matchAll(/<script\\b([^>]*)>/gi)];
+          if (scripts.length !== 1 || !/\\bsrc=["']assets\\/js\\/app\\.js["']/.test(scripts[0]?.[1] || '')) fail('index.html must load only the single shared external app runtime; inline scripts are not allowed.');
+
+          const refs = [...html.matchAll(/(?:src|href)=["'](assets\\/[^"'#?]+)["']/g)].map(x => x[1]);
+          for (const file of refs) if (!fs.existsSync(file)) fail('Missing site asset: ' + file);
+
+          const keyMatch = app.match(/const KEYS=(\\[[\\s\\S]*?\\]);/);
+          if (!keyMatch) fail('Could not read the app locale contract.');
+          const keys = JSON.parse(keyMatch[1]);
+          const locales = ['en','fa','ar','zh','hi','es','ru','pt','ko','fr','ja'];
+          for (const locale of locales) {
+            const file = 'locales/' + locale + '.json';
+            if (!fs.existsSync(file)) { fail('Missing locale: ' + file); continue; }
+            const dict = JSON.parse(fs.readFileSync(file, 'utf8'));
+            const missing = keys.filter(key => typeof dict[key] !== 'string' || !dict[key].trim());
+            if (missing.length) fail(locale + ' is missing locale keys: ' + missing.join(', '));
+          }
+
+          for (const file of ['data/catalog.json','data/sources.json','manifest.webmanifest']) {
+            JSON.parse(fs.readFileSync(file, 'utf8'));
+          }
+
+          const shellMatch = sw.match(/const SHELL=(\\[[\\s\\S]*?\\]);/);
+          if (!shellMatch) fail('Could not read the service-worker shell.');
+          else for (const file of JSON.parse(shellMatch[1])) {
+            if (file !== './' && !fs.existsSync(file)) fail('Service-worker cache entry does not exist: ' + file);
+          }
+
+          if (app.includes('allorigins.win')) fail('External content must not be fetched through an untrusted proxy.');
+          if (process.exitCode) process.exit(process.exitCode);
+          console.log('N.U Library validation passed.');
+          NODE
