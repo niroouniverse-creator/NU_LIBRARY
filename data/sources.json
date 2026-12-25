@@ -1,12 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "description": "Public allowlist only; never add private repositories.",
+  "description": "Allowlisted public catalogue sources.",
   "public_indexes": [
     {
       "id": "nu-public-index",
       "url": "https://raw.githubusercontent.com/niroouniverse-creator/N.U-Public-Index/main/index.json"
     }
-  ],
-  "private_sources_included": false,
-  "nugs_sources_included": false
+  ]
 }
