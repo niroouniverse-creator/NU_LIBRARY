@@ -10,7 +10,7 @@ Lightweight multilingual public reading space for Niroo Universe.
 - `bulletins/`: migrated public network gateway page and its dedicated CSS/JS (live bulletin documents remain sourced from NU-PUBLIC-BULLETINS)
 - `docs/`: project and governance records
 
-Only explicitly configured public indexes are read at runtime. No other repository's HTML, styles, scripts, private data, or raw manuscripts are copied here. Private sources, credentials, and NUGS/game material are excluded.
+Only explicitly configured public indexes are read at runtime. Unpublished, restricted, private, or unrelated materials are not part of the public site.
 
 Local preview: `python -m http.server 8000`; open `http://localhost:8000`.
 
