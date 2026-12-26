@@ -292,3 +292,37 @@ The shared library occasion layer is intentionally celebratory and restorative:
 5. Implement positive-only occasion visuals for international, Iranian and selected regional celebrations.
 6. Integrate the requested stable multilingual synthetic androgynous voice behind the existing speech controller only after a real provider/model and language QA are available.
 7. Validate the entire experience and only then clean superseded duplicate notes.
+
+
+---
+
+## 14. Implementation log — 2026-12-26
+This is an evidence log, not a claim that the full specification is complete.
+
+### Executed in the canonical NU_LIBRARY repository
+- Consolidated the owner's latest product direction into this specification and `docs/READING-EXPERIENCE-CONTRACT.md`.
+- Reconnected the existing centered book-preview dialog to the real catalogue click path. The existing book-shaped leather-cover treatment and cover title are now used for the preview; an approved local edition exposes the localized continue-reading action, while an external work retains its original-source action.
+- Reworked the existing bookshelf renderer to group books into responsive shelf rows. Row count adapts to viewport width and each CSS grid row takes its natural height from its tallest book item. Added warmer shelf-room surfaces and a more tactile leather-cover treatment.
+- Added the continue-reading label to all 11 existing locale dictionaries: en, fa, ar, es, fr, hi, ja, ko, pt, ru, zh.
+- Changed the existing reader speech button to delegate to the shared accessibility narration controller, avoiding the previous separate single-utterance path. Page-turn stop also delegates to the shared stop control.
+- Added approved localized title/summary/description/metadata-field resolution to shelf search and book preview when such reviewed translation fields actually exist.
+- Bumped the existing service-worker cache namespace from v19 to v20 so the changed shell is not held behind the previous cache.
+- Opened NUGS engineering issue #39, linked to the detailed private handoff in Box-Internal_Fund-.
+
+### Validation evidence
+- GitHub Actions run 119, `N.U Library validation`, completed successfully on commit `7d40f1d4dbd35262f27376847311233de910fe8f`.
+- JavaScript syntax validation passed.
+- Site structure, required assets, locale-key completeness and service-worker shell validation passed.
+- This automated validation does not test the rendered visual result in a real browser, verify the live Pages deployment, or certify translation fidelity/content completeness.
+
+### Still open — do not mark complete
+- The public index currently supplies titles, source URLs and review statuses for its works, but does not supply complete summaries, keywords, tags, category/author/language metadata and reviewed translations for every work. The local curated catalogue is empty. Do not invent missing metadata; enrich the authoritative source records after source review and rights checks.
+- Full translations of the 11 locale UI surfaces and authorized book texts have not been audited or completed. Some reader, accessibility, offline and news controls remain hard-coded or not fully localized.
+- The book preview summary is only as complete as the metadata supplied for that work; missing summaries remain a content-ingestion task.
+- N.U-owned source/support consent sequence is not yet fully implemented.
+- Calendar/occasion and verified weather adapter remain pending NUGS response. Only positive celebrations are eligible for global occasion theming; mourning/sad events are excluded.
+- Custom multilingual androgynous synthetic TTS persona is not implemented. Browser voices remain OS/browser supplied; only one existing narration queue is used by the current UI controls.
+- Full sensory adaptation, occasion assets, sound bridge, offline per-work download management, screen-reader/low-vision QA, Chrome 109 manual testing and live Pages verification remain open.
+
+### Documentation retention
+Keep this canonical specification, the Reading Experience Contract and the linked NUGS handoff while implementation is open. Do not delete consumed requirements yet. After every applicable requirement passes functional and live validation, remove only superseded duplicate working notes; preserve this contract and the audit trail.
