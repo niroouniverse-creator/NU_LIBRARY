@@ -237,3 +237,58 @@ For a verified N.U occasion, public observance or relevant calendar event, the e
 **Stage E — validation:** test one queue/no overlap; same edition on screen and in speech; long passages; Persian/Arabic/RTL and mixed scripts; locale switching; timezone boundaries; calendar dates; weather source/freshness and denied location; audio user gesture/mute; keyboard/screen-reader; reduced motion/forced colours; Chrome 109 fallback; cache update and rollback.
 
 **Release rule:** documentation or a GitHub commit is not deployment or QA. Mark each stage PROPOSED, EXECUTED, or VALIDATED only with evidence. The 15-day site watch must monitor this single canonical implementation and report missing evidence without creating duplicate tasks or runtimes.
+
+
+---
+
+## 13. Consolidated owner direction — bookshelf, book-opening, complete translation and positive occasions
+**Recorded:** 2026-12-26  
+**Authority:** latest explicit owner direction; this section resolves any older conflicting presentation notes.  
+**Canonical implementation contract:** `docs/READING-EXPERIENCE-CONTRACT.md`.
+
+### 13.1 Resolve prior UI conflict
+Older implementation notes described a right-side reader drawer. The owner's latest explicit preference supersedes that presentation: selecting a book opens a centered modal/dialog showing one elegant book object with a refined leather cover and the title visibly printed on the cover. The summary follows the cover and the reader is asked whether to continue. Keep one reader/runtime and one stateful dialog; do not build a parallel reader. RTL, Persian/Arabic, mixed-script, narrow-screen and zoom layouts must keep the book and its title centered and legible.
+
+### 13.2 Shelf and room design
+The catalogue must look and behave like a real, carefully arranged library rather than overlapping book-spine cards:
+- Books stand on a common baseline within each shelf row.
+- Each row's height is calculated from the tallest book in that row.
+- Use consistent scale, spine thickness, cover visibility, depth, spacing and stable perspective.
+- Prevent collisions, clipping, overlap, floating, excessive gaps and arbitrary decorative rotation.
+- Reflow intentionally at desktop/tablet/mobile widths.
+- The room and shelf background is warm, intimate, welcoming and quietly futuristic, recognizably N.U. Use coffee, caramel, copper, gold and warm ivory, with the established restrained soft-blue holographic glass. It should feel like a comfortable place to remain and read, not a cold dashboard or a news feed.
+- The shared room atmosphere may be subtly content-aware through the existing Reading Experience Director. Book-specific treatment must not damage the shared library identity, cover legibility or shelf geometry.
+
+### 13.3 Translation coverage is an implementation defect until audited
+The owner's report that content remains incompletely translated is an unresolved user-facing defect, not a request for another translation subsystem.
+- Audit the existing locale dictionaries and catalogue/source records against every visible UI string and every metadata field.
+- Audit work editions separately: titles, section/chapter headings, summaries, author/source metadata, keywords, tags and complete authorized text.
+- The one existing locale/edition resolver must return one approved display edition. The same resolved edition and content language feed the one existing speech controller.
+- Missing or unreviewed translation must be identified honestly and the original source retained; never display a source-language passage as if it were translated.
+- Translation completeness is not established by UI dictionaries passing key validation. It requires a source-to-target content coverage report and human review of literary/semantic fidelity.
+- Do not claim completion until every published locale has a measured coverage result and the supported edition has been validated.
+
+### 13.4 Positive global occasion layer only
+The shared library occasion layer is intentionally celebratory and restorative:
+- Eligible: joyful international celebrations, Iranian cultural/national celebrations, and one relevant local/regional positive celebration based on a user-selected location and reputable current internet sources.
+- Ineligible: mourning, memorials, tragedies, disasters, conflicts, grief-related and other sad observances. Do not apply a sad or mourning theme to the shared library for these events.
+- Use the approved time/calendar/world-context adapter. Verify event date, locale, timezone, recurrence, source, freshness and location relevance. No inferred identity, religion or belief.
+- On eligible dates, use attractive but calm coordinated visuals in the existing shelf/room background, lighting, small illustrations and event details. Optional sound remains user-initiated. Never autoplay, flash, strobe or interrupt reading.
+- If source data, weather or location is missing or stale, fall back to the neutral warm library atmosphere. Do not invent a local event or weather condition.
+- This rule applies to public/global occasion decoration. It does not erase the separate ability of an individual book passage to request a quiet, restrained content-aware reading profile.
+
+### 13.5 Responsibility split and operational order
+- The owner communicates product intent and team feedback; the assistant is responsible for translating that intent into site implementation, maintaining one coherent requirement set, verifying actual behavior, and keeping progress visible in the canonical repository.
+- NUGS is the technical engineering partner: send it concise implementation questions and source/API requests where specialist engine work is needed. Do not burden the owner with implementation jargon or ask them to design technical interfaces.
+- NU_LIBRARY remains the sole owner of its website and integrates reviewed NUGS deliverables into its existing runtime.
+- The assistant must not report a requirement as complete merely because it was documented, handed to NUGS, committed, or deployed. Completion requires functional evidence.
+- The owner has explicitly instructed that consumed documentation must not be deleted early. Keep the canonical contract/spec and handoff records while implementation is in progress. Only after every relevant requirement has been implemented and validated may obsolete duplicate working documents be removed; preserve the canonical contract and audit/history links.
+
+### 13.6 Immediate unresolved work
+1. Inspect and repair the current bookshelf layout and its responsive row-height algorithm.
+2. Replace the current reader-drawer presentation with the centered leather-book cover dialog, preserving the existing single reader flow and rights rules.
+3. Audit and complete translation coverage across UI, metadata and authorized full-text editions.
+4. Obtain NUGS' reviewed shared world-context/occasion adapter; calendar and weather remain unverified until implementation evidence is supplied.
+5. Implement positive-only occasion visuals for international, Iranian and selected regional celebrations.
+6. Integrate the requested stable multilingual synthetic androgynous voice behind the existing speech controller only after a real provider/model and language QA are available.
+7. Validate the entire experience and only then clean superseded duplicate notes.
