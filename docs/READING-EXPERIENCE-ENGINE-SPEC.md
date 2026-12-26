@@ -157,3 +157,83 @@ Still required before claiming this specification is implemented:
 - Missing audio never prevents reading.
 - Persian text stays in the intended reading column; the drawer does not jump to the opposite edge when locale changes.
 - No external full text or unlicensed audio is cached.
+
+
+---
+
+## 12. Canonical integration addendum — one runtime, no parallel engines
+**Recorded:** 2026-12-26  
+**Status:** OWNER REQUIREMENT / implementation staged; NUGS interface review requested.
+
+### 12.1 Non-duplication rule (mandatory)
+This document extends the existing Reading Experience Director. It does not authorize a second reader, translator, speech engine, accessibility runtime, locale store, calendar runtime, weather runtime, audio engine, service worker, bootstrap, or independent preference store.
+
+- Translation and speech are one reader pipeline: resolve the displayed edition first; the speech layer reads that exact resolved edition and its content language.
+- Translation must not create a parallel speech copy, separate text tree, hidden translated DOM, or second narration queue.
+- One active speech queue only. Page changes, locale/edition changes, closing the reader, or stopping narration cancel the current queue before the next starts.
+- Existing app.js reader, locale dictionaries, speech controls, reader settings, and service worker remain canonical. Enhance them in place.
+- NUGS remains the owner of its own engine implementations. NU_LIBRARY consumes only a reviewed, documented adapter/event contract; it must not copy the NUGS launcher, game kernel, Engine Hub, native runtime, or a second boot sequence into the public site.
+- Any proposed new capability must first be mapped to an existing owner. If an equivalent exists, extend it; do not create another path.
+- Before any code change, record the existing canonical file/API to be extended and the duplicate being explicitly avoided. Reject PRs that introduce a second implementation.
+
+### 12.2 Unified language → translation → speech pipeline
+1. Determine the actual source language of the work/section.
+2. Resolve one display edition: approved translation for the selected locale, otherwise the original edition with its real language clearly identified.
+3. Render that edition in the existing reader. Keep original and translation provenance; never label an unreviewed machine translation as approved.
+4. Send the exact rendered reader text, content language, paragraph boundaries, and stable work/page identity to the existing speech controller.
+5. The same speech controller selects the best supported voice for that language and queues bounded text chunks. It must not speak a different edition from the one on screen.
+6. Locale/edition/page changes invalidate the old queue; no overlapping voices or stale callbacks.
+7. Accessibility labels, headings, titles, metadata, summaries, controls, and reader content must be exposed through semantic markup and the same read-aloud controls. No autoplay.
+
+### 12.3 Voice identity and expressive direction
+The requested voice identity is one consistent, synthetic, androgynous / gender-neutral machine persona (not a rotating set of gendered voices). Its identity remains recognizable across all supported languages.
+
+- The voice is language-capable, not language-agnostic: use a verified voice/model for each displayed content locale. Never claim support for a language until its pronunciation, script, punctuation, and long-text behavior pass QA.
+- Preserve one persona across languages where a single multilingual voice model supports it. If a language requires a different provider voice, disclose the fallback and retain the same neutral persona/prosody policy; do not silently substitute an unrelated voice.
+- Prosody may adapt to the current passage's authored or confidently inferred reading profile: restrained pace, phrasing, pauses, emphasis, and a bounded pitch/energy envelope. It must not alter words, add emotional interpretation to factual text, exaggerate distress, or stereotype gender/emotion.
+- Text emotion and narration are separate channels. A reader can disable expressive adaptation and choose neutral delivery, rate, volume, and pitch where supported.
+- The current browser SpeechSynthesis implementation uses voices supplied by the operating system/browser; it does not create or own a bespoke N.U voice. NUGS Audio Engine is environmental/spatial audio, not a TTS engine. A bespoke multilingual persona therefore requires a separately reviewed TTS provider/model or a verified local model, integrated as a provider adapter behind the existing reader speech controller—not a second reader or speech runtime.
+- No voice cloning or imitation of a real person. Use an original N.U synthetic voice identity with documented language coverage, rights, privacy, latency, offline behavior, and fallback policy.
+
+### 12.4 Shared world context: clock, calendar, weather, atmosphere
+The library should respond to the reader's actual local context and curated N.U dates without inventing environmental facts.
+
+**NUGS source inspection (2026-12-26):**
+- `src/world/nu-time-engine.js` v1.1.0 exists. It emits device-local time and IANA timezone; it is not a network-synchronized clock.
+- `src/world/nu-earth-engine.js` v1.2.0 exists. It derives a simple local-clock dawn/day/dusk/night presentation proxy; it explicitly does not provide latitude/season-aware solar ephemeris or weather.
+- `src/engines/nu-audio-engine.js` v2.0.0 exists. It consumes environment descriptors including weather and day phase and produces spatial/ambient playback policy. It does not itself fetch weather or provide TTS.
+- NUGS `ENGINE-REGISTRY.md` and `NU-SPEC-008-spatial-audio-and-environmental-soundscape.md` document these boundaries.
+- No calendar observance/event engine or weather-provider/feed implementation was found in the inspected NUGS paths/search. Treat those capabilities as REQUESTED / UNVERIFIED until NUGS supplies a source, code path, API and tests.
+
+**Required shared adapter contract:**
+- NUGS to propose one versioned, browser-safe World Context adapter over its existing time/earth/audio owners, plus calendar and weather capability status. No game runtime import.
+- Context fields should include timestamp, IANA timezone, locale/calendar preference, day phase, weather condition, temperature/precipitation/wind when actually sourced, source timestamp, freshness, location precision, event IDs, and confidence/provenance.
+- Clock defaults to device-local time and timezone. User-selected timezone override may be offered. Never represent the device clock as a trusted network time source.
+- Calendar events are selected from a maintained, rights-safe N.U/site event registry and locale-aware public observances. Do not infer religion, identity, or personal beliefs from language or location. Let users choose calendar/observance display preferences.
+- Weather requires an explicit location permission or a user-selected city. If no permission/provider is available, show a neutral/local-time-only state; do not infer weather from clock, IP, or the NUGS Earth day-phase proxy.
+- Weather and event records must carry source, timestamp, expiry/freshness, locale and fallback metadata. Stale or missing feeds must preserve the last valid display with a clear stale label, or omit the widget safely.
+- The existing Reading Experience Director consumes the context and selects restrained visual motifs for time of day, verified weather and relevant dates. It must not add another global atmosphere controller.
+- NUGS Audio Engine may supply ambient sound descriptors/assets only through a reviewed bridge. Audio is opt-in, starts only after user gesture, yields to work-specific sound, and obeys mute, volume, reduced-motion/data-saving and accessibility settings. Speech narration and ambience remain separately controllable channels.
+
+### 12.5 Event and occasion presentation
+For a verified N.U occasion, public observance or relevant calendar event, the existing page may show a coordinated visual accent and optional soundscape: header/shelf illustration, subtle background motif, event card, and accessible text description. These are content assets, not a new theme engine.
+
+- Use the event's verified date, locale and timezone; define all-day and timed-event behavior explicitly.
+- Respect the user's local date and timezone. Avoid a global event being displayed as locally current when date boundaries differ.
+- Use original, licensed, public-domain or authorized N.U media only. Every decorative image has meaningful alt text when informative; purely decorative imagery is hidden from assistive technology.
+- Provide text-first equivalent and accessible names for every visual/audio cue. Never communicate an event using sound or colour alone.
+- No autoplay sound, flashing, strobing, forced animation, or disruptive overlays. Respect reduced motion, contrast and reader focus.
+- Event treatment must not displace book covers, shelf geometry, title placement, or reading controls.
+
+### 12.6 Staged implementation and acceptance gates
+**Stage A — documented / current:** preserve the existing reader, locale and speech controller; record this non-duplication contract; request NUGS source/API handoff for shared clock, world phase, calendar, weather and ambient audio. No parallel runtime is authorized.
+
+**Stage B — NUGS response and adapter review:** inspect exact source, license/ownership, browser compatibility, lifecycle, APIs, data freshness, location/privacy, and tests. Accept only the smallest adapter over existing NUGS owners. Calendar/weather are not considered delivered until code, source and test evidence exist.
+
+**Stage C — integrate into existing NU_LIBRARY runtime:** connect the approved context adapter to the current Reading Experience Director and existing speech controller. Add one event registry/manifest and locale-aware event rendering within the current page. Update the existing service-worker cache version only when canonical assets change.
+
+**Stage D — voice/provider qualification:** evaluate one original multilingual androgynous synthetic persona through a provider adapter behind the current speech controller. Test all published translation locales; maintain an honest per-language support matrix and safe browser-voice fallback. Do not claim a custom voice until a real model/provider and sample QA are available.
+
+**Stage E — validation:** test one queue/no overlap; same edition on screen and in speech; long passages; Persian/Arabic/RTL and mixed scripts; locale switching; timezone boundaries; calendar dates; weather source/freshness and denied location; audio user gesture/mute; keyboard/screen-reader; reduced motion/forced colours; Chrome 109 fallback; cache update and rollback.
+
+**Release rule:** documentation or a GitHub commit is not deployment or QA. Mark each stage PROPOSED, EXECUTED, or VALIDATED only with evidence. The 15-day site watch must monitor this single canonical implementation and report missing evidence without creating duplicate tasks or runtimes.
