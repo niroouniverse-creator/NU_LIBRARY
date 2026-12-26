@@ -9,3 +9,18 @@
 @media(min-width:520px){.nu-adaptive-profiles__actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.nu-adaptive-profiles__button{transition:none}}
 @media(forced-colors:active){.nu-adaptive-profiles__button{border:2px solid ButtonText;color:ButtonText;background:ButtonFace}}
+
+/* Accessible controls and reading profiles */
+#nu-a11y-toggle{min-height:42px;padding:9px 12px;font-size:11px}
+.nu-a11y-panel{position:fixed;z-index:100;inset-block-start:84px;inset-inline-end:18px;width:min(390px,calc(100vw - 36px));max-height:calc(100vh - 105px);overflow:auto;padding:20px;border:2px solid var(--nu-accent,#b98a5d);background:#171411;color:#f4e9d8;box-shadow:0 16px 55px #000b}
+.nu-a11y-panel h2{font-size:1.2rem;margin:0 0 8px}
+.nu-a11y-panel p,.nu-a11y-panel label{display:block;line-height:1.6;margin:10px 0}
+.nu-a11y-panel label{font-size:.95rem}
+.nu-a11y-panel select,.nu-a11y-panel input{display:block;width:100%;min-height:42px;margin-top:5px}
+.nu-a11y-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.nu-a11y-actions button{min-height:46px;padding:10px;border:2px solid #c69a68;background:#211b15;color:#fff4e5;font:inherit;cursor:pointer}
+.nu-a11y-actions button:focus-visible,.nu-a11y-panel :focus-visible{outline:3px solid #ffe08a;outline-offset:3px}
+[data-a11y-profile="low-vision"]{scroll-behavior:auto}
+[data-a11y-profile="low-vision"] :is(p,li,a,button,input,select,label){line-height:1.8}
+@media(prefers-reduced-motion:reduce){.nu-a11y-panel *{scroll-behavior:auto;transition:none!important}}
+@media(forced-colors:active){.nu-a11y-panel,.nu-a11y-actions button{border:2px solid ButtonText;color:CanvasText;background:Canvas}}
