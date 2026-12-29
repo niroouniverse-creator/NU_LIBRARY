@@ -1,49 +1,756 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T13:04:07.489094+00:00",
+  "generated_at": "2026-12-29T12:31:05.237462+00:00",
   "window_days": 15,
   "items": [
     {
-      "title": "US strikes Cuba: What we know so far",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
-      "summary": "US strikes Cuba: What we know so far",
+      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "source": "NPR",
+      "published_at": "2026-12-29T12:28:58+00:00"
+    },
+    {
+      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "summary": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners     US attack on Cuba – live updates     Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US president’s actions.  A day after the American operation on Havana began, the prime minister said Britain did not back the US intervention,",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T12:12:57+00:00"
+    },
+    {
+      "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "summary": "British foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’     Explainer: what next for Cuba’s government?      Podcast: how far will Trump go?      Are you Cuban? Tell us about the impact of the attacks     Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T12:12:12+00:00"
+    },
+    {
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations  Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country.  The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a  Russian cruise missile had entered Finnish ai",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T12:08:45+00:00"
+    },
+    {
+      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+      "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
       "source": "Al Jazeera",
-      "published_at": "2026-12-28T12:30:11+00:00"
+      "published_at": "2026-12-29T12:07:57+00:00"
+    },
+    {
+      "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+      "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+      "summary": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities  Do people read Poirot for the puzzle of whodunnit? Are they drawn to action thrillers by bone-crunching violence or deranged killers? For some the answer is yes, but the real reason we love crime fiction, new research shows, is far more profound: we want to understand life.  “People often assume readers are at",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T12:04:52+00:00"
+    },
+    {
+      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+      "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T11:55:12+00:00"
+    },
+    {
+      "title": "In Miami, US strikes on Cuba draw mixed emotions",
+      "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+      "summary": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T11:36:38+00:00"
+    },
+    {
+      "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
+      "summary": "Cristiano Ronaldo made an appeal for world peace at the Global Soccer Awards in Dubai.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T11:34:46+00:00"
+    },
+    {
+      "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer  The budget retailer Poundstretcher has said it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK.  The directors of the high street retailer, which is owned by the US private equity firm Fortress, have filed a notice of intention to appoint administrators a",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T11:27:12+00:00"
+    },
+    {
+      "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "summary": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T11:23:03+00:00"
+    },
+    {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T11:22:35+00:00"
+    },
+    {
+      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+      "source": "NPR",
+      "published_at": "2026-12-29T11:20:54+00:00"
+    },
+    {
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T11:19:52+00:00"
+    },
+    {
+      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+      "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident  Good morning.  On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader,  struck a defiant tone  as he addressed a crowd wearing military uniform. “Nobody here surrenders, damn it!” he said, as thousands of people took to the streets of the c",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T11:09:31+00:00"
+    },
+    {
+      "title": "Stocks rise as markets shrug off US attack on Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+      "summary": "Stocks rise as markets shrug off US attack on Cuba    Reuters    Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap    Bloomberg    Markets shrug off U.S. strike on Cuba    CNBC    US strikes against Cuba, pushing stocks lower at market open    Yahoo Finance    World shares advance despite losses in US technology stocks after strikes on Cuba    AP News",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T11:02:48+00:00"
+    },
+    {
+      "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+      "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback  A new analysis finds that the Environmental Protection Agency (EPA)  plan to kill  Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than triple what Donald Trump’s administration estimates the move will save industry.  The Trump EPA has s",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T11:00:51+00:00"
+    },
+    {
+      "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+      "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+      "summary": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T10:59:24+00:00"
+    },
+    {
+      "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan? - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
+      "summary": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?    The New York Times    Did Trump Just Trade Cuba for Taiwan?    Rolling Stone    As U.S. Attacks Cuba, What About China and Taiwan?    WSJ    Cuba, China and Taiwan    Geopolitical Futures    Trump’s Cuba Strike Stirs Taiwan Invasion Fears    The Information",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T10:55:20+00:00"
+    },
+    {
+      "title": "The Cuba attack: A desperate attempt to distract",
+      "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+      "summary": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T10:53:42+00:00"
+    },
+    {
+      "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+      "summary": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates    CNBC    Stock Futures Are Falling Heading Into Close of 2026    Barron's    Stock Market Today: Dow, S&P 500 and Nasdaq eye soft open as Treasury yields jump: live updates    MarketWatch    US: S&P 500 E-mini futures fall 0.5%, Nasdaq 100 futures drop 1.1% and Dow futures lose 0.2%    marketscreener.co",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T10:48:07+00:00"
+    },
+    {
+      "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+      "summary": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches  The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield.  In the face of pressure to roll back net zero targets and approve drilling at Rosebank, Michael Shanks told the ",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:45:23+00:00"
+    },
+    {
+      "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+      "summary": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T10:41:31+00:00"
+    },
+    {
+      "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+      "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+      "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network  The government’s  crisis-hit grid operator  is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation.  Households are likely to foot a record £4.7bn bill this year to cover the cost of balancing the grid, which include",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:36:47+00:00"
+    },
+    {
+      "title": "Cubans describe shrapnel falling on homes during US attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+      "summary": "Cubans describe shrapnel falling on homes during US attack",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T10:18:34+00:00"
+    },
+    {
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years  Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said.   James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% dro",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:09:46+00:00"
+    },
+    {
+      "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
+      "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+      "summary": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T10:03:12+00:00"
+    },
+    {
+      "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+      "summary": "The president has unleashed three military campaigns this year despite popular rejection of ‘forever wars’  It doesn’t look like the foreign policy of a democracy renowned for checks and balances – and it surely is not what the US electorate voted for in last month’s midterms.  In launching military attacks this year against three different countries – all under the guise of “freedom” – Donald Trump has driven a tank",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:00:48+00:00"
+    },
+    {
+      "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+      "summary": "Intrigue deepens as Hegseth and Rubio appear by president’s side – while VP stays uncharacteristically silent   Donald Trump  understands television better than most and knows that every image tells a story.  Setting out his reasons for  striking Cuba  during a press conference at his Mar-a-Lago resort on Monday, the US president was flanked by his secretary of state, Marco Rubio, and defence secretary, Pete Hegseth.",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:00:48+00:00"
+    },
+    {
+      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+      "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+      "source": "NPR",
+      "published_at": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+      "source": "NPR",
+      "published_at": "2026-12-29T10:00:00+00:00"
+    },
+    {
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+      "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+      "source": "NPR",
+      "published_at": "2026-12-29T09:44:54+00:00"
+    },
+    {
+      "title": "U.S. strike on Cuba draws global criticism",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+      "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+      "source": "NPR",
+      "published_at": "2026-12-29T09:44:45+00:00"
+    },
+    {
+      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T09:43:25+00:00"
+    },
+    {
+      "title": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjhOcENwLVRERkRBY2xYY2V3QUdyMHE4SFZWeVkwNTM2RllRb3ROQ1pNVHZfY09DdnZ5dnlHYXZuZUNIUmVzTDlQYXBOZWg2MnUyclBqRC1UOXFHR2JkTEdNck53dHJhdG1SZzFqNGNXMnJTY2tDUUM4WWRTSHF5Sm02ZGEwWER2TWJvYlRxM3d5LV90bVE4a3JveElPSy0wbDIzNnFNTEpoRC1vSU5wbldR?oc=5",
+      "summary": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT    The Times of Israel    It Looked Like Disaster for Hezbollah. It Became a Lifeline.    The New York Times    Hezbollah rebuilt arsenal with Assad-era weapons, recruited former Syrian soldiers - report    The Jerusalem Post    Hezbollah recruited Assad's chemical weapons experts and built a covert network in Syria, report says    ",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T09:40:36+00:00"
+    },
+    {
+      "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+      "summary": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T09:38:12+00:00"
+    },
+    {
+      "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours     Follow our Australia politics live blog for latest updates     A cool change sweeping across southern Victoria has brought damaging winds of more than 100 km/h, toppling hundreds of trees and branches and cutting power to 37,000 homes and businesses across central and western parts of the state.  The",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T09:24:16+00:00"
+    },
+    {
+      "title": "Seven killed as ethnic violence flares in India’s Manipur",
+      "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T09:17:09+00:00"
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T09:13:04+00:00"
+    },
+    {
+      "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+      "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+      "summary": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T09:08:44+00:00"
+    },
+    {
+      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+      "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T09:05:38+00:00"
+    },
+    {
+      "title": "'Raising The Cannons' Star LaNisha Cole Got Divorced Years Before She Had Kid With Nick - TMZ",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkFzZnF5QjhEaGJ0cjJ6VnF6UHBxbTdmelFDOHc2ZzhaX2M3Yk1XTUpqRTlteEJsMURUcDJjRW5zSUg0eU1Bb1NPb1h6d0dieW9JV1NfRmJHbXVuT3lQeEFsTF9Tam1LRTFxQ25KUnQxTXZLb2lYMFg2dEZmY0VMOFVVRjEwRXdVVFFDRHU4cw?oc=5",
+      "summary": "'Raising The Cannons' Star LaNisha Cole Got Divorced Years Before She Had Kid With Nick    TMZ",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T09:00:44+00:00"
+    },
+    {
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday     Get our  breaking news email ,  free app  or  daily news podcast     Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone.  A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T08:56:50+00:00"
+    },
+    {
+      "title": "Australia does not support US strikes on Cuba, PM Albanese says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5",
+      "summary": "Australia does not support US strikes on Cuba, PM Albanese says    Reuters    Cuba Live Updates: World Leaders Denounce Attack as Trump Warns He’s ‘Not Finished’    The New York Times    Rubio Contacted Some in Congress, State Department Says    WSJ    In Miami, joy over Trump’s Cuba strikes mixed with fear for the unknown ahead    NBC News    \"He got a taste for blood\": Inside Trump's Cuba attack plans    Axios",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T08:45:24+00:00"
+    },
+    {
+      "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+      "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action    Get our  breaking news email ,  free app  or  daily news podcast     As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the Caribbean nation.  More than 200 people gathered outside Sydney town hall on Tuesday evening",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T08:19:45+00:00"
+    },
+    {
+      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+      "summary": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T07:52:57+00:00"
+    },
+    {
+      "title": "Children in Yemen’s Sanaa live in fear of going to school",
+      "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+      "summary": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T07:42:50+00:00"
+    },
+    {
+      "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+      "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T07:39:20+00:00"
+    },
+    {
+      "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+      "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+      "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T07:05:12+00:00"
+    },
+    {
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+      "source": "NPR",
+      "published_at": "2026-12-29T06:57:28+00:00"
+    },
+    {
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack  Good morning. Across the world, thousands of people have been out on the streets to protest against, once more, the military actions of the United States. Holding “Hands off Cuba” signs, or in some cases, burning American flags, ",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T06:40:41+00:00"
+    },
+    {
+      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+      "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T06:37:58+00:00"
+    },
+    {
+      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+      "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+      "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T06:31:25+00:00"
+    },
+    {
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+      "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+      "source": "NPR",
+      "published_at": "2026-12-29T06:29:50+00:00"
+    },
+    {
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+      "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T06:25:22+00:00"
+    },
+    {
+      "title": "Several dead as powerful storm hits East Coast with rain and snow - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pSmVmd1Z5YUpnMkNhN2psdXhCbndsNDR6VEJjM3p1M29TY0xPdlZGeTc5MEpJXzRnMnphdTVheUcyTW84dXMtam5SSlVId0FzRzRiMllXS1pYcVRNNldaV1B6RmoxdEtMZmdjb0FOUUJTeEV4U2QyYWdn?oc=5",
+      "summary": "Several dead as powerful storm hits East Coast with rain and snow    NPR   See more headlines & perspectives on Google News",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T06:16:19+00:00"
+    },
+    {
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes  Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures.  The war-torn country is expected to add enough new wind and solar projects to power the equivalent of almost 2m Ukrainian homes this year as",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T06:00:42+00:00"
+    },
+    {
+      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "summary": "Tributes flow for 31-year-old All-Australian defender     Warning:   This article contains references to an Indigenous Australian believed to have died     Sam Mitchell was close to tears as he paid tribute to Jarman Impey, saying he was in shock after the death of the popular AFL All-Australian player in a boating accident on the Murray River.  “You can’t replace Jarman Impey. I’m not talking about football – it’s i",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T05:53:47+00:00"
+    },
+    {
+      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+      "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T05:45:00+00:00"
+    },
+    {
+      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "summary": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks     US attack on Cuba – latest updates     Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government.  The UN security council was to hold an emergen",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T05:34:15+00:00"
+    },
+    {
+      "title": "Thousands march in Havana to condemn US military strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+      "summary": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T05:22:18+00:00"
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "source": "BBC News",
-      "published_at": "2026-12-28T12:28:29+00:00"
+      "published_at": "2026-12-29T05:18:53+00:00"
     },
     {
-      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-      "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-      "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+      "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA    Get our  breaking news email ,  free app  or  daily news podcast     A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian federal police (AFP), which has warned not to be fooled by its name.  The powdered, crystalline or liquid ",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T04:57:00+00:00"
+    },
+    {
+      "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say - CNN",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UQWJEUkJfY2l5dG9LT0FNZG9OZ1V6ZEswMHV2UlkxV3Z4NEFtTGlOZ1BtQlh2YU9uUXE3SVEyZ2lreUhMOEtRem5mTGY4X2JMUl9fMmRUX1VUcmx6bExBbmZCSkJOTHRYWUZQcm0tTlR1Vk0?oc=5",
+      "summary": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say    CNN    Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say    The New York Times    New details emerge after Oregon police officer shoots and kills woman on her way home to Utah for Christmas    CBS News    Katie Timmerman’s family willing to sue for answers as Oregon police confirm video evidence    FOX 13 Ne",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T04:42:00+00:00"
+    },
+    {
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+      "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-29T04:38:17+00:00"
+    },
+    {
+      "title": "Monday Night Football: Lions hold on to defeat Giants 17-10 - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2VOYXlPY2lkRmtxQ2NVbkZVczZhLWxJX250aVNvUndnOXZ4NVJvdEpzNklhMENwX1hVa1llU0s1dGRDeTYtTjJLcTJIYzVMMWpMSklLajBKbUUzUlZudi1tS0VrNmQ5S1NtYlJZbVl2S3IzaktsR1RYYXJrS01EVWRtaVk0YzNMWlMzNkJDckk1SzNPLVg4aW5jZXZKUFBSb01raDVBaGh1Y0stLU9CY1RkTUV3aXQ5MjZ1bA?oc=5",
+      "summary": "Monday Night Football: Lions hold on to defeat Giants 17-10    NBC Sports    Giants-Lions on 'Monday Night Football': What We Learned from Detroit's 17-10 win    NFL.com    Detroit’s incredible renaissance, plus USC star wants out    The New York Times    9 winners, 7 losers from Lions’ win over the Giants    Pride Of Detroit    Lions set up de facto NFC North title game vs. Bears: Winners and losers from MNF    USA ",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T04:34:21+00:00"
+    },
+    {
+      "title": "Nor'easter bringing heavy precipitation and high winds to Maine - WMTW",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0ZEaXFBMFFnSlVERjdJY1ZuRzE5V3VoYTJGV1FFeFQtZkNqWFZ4d28xR09nQk50WGFhQ3lLS1JLQjViQjBXclNtdVM0Q3VqMjAtQnFxNDZ5NFVYVGpBR0E1Uk5rNVZCVGlvRXhvcm1wNF9WV0pUS25INXdFWHA2VEZqRmw5VzNWOTdYaFp4SnJPYjZGQU5Fc0tXb2ZIaW5HdlE?oc=5",
+      "summary": "Nor'easter bringing heavy precipitation and high winds to Maine    WMTW    Thousands remain without power in Maine as another storm brings heavy rain, damaging winds    newscentermaine.com    Another winter rainstorm hits an already water-logged Maine    The Portland Press Herald    Tens Of Thousands Lose Power In The Granite State As Nor'easter Roars Through New Hampshire    Patch    Winter storm may dump up to anot",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T04:08:00+00:00"
+    },
+    {
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+      "summary": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test    CNBC    Trump’s Remarks on Taiwan Hint at Major Policy Change    The New York Times    Donald Trump Grants China’s Greatest Wish    Newsweek    Analysis: Do Trump’s Cuba strikes send a message to China on Taiwan?    CNN    Taiwan pushes back against Trump’s repeated suggestions the island is part of China    ABC News - Breaking News, Latest N",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T03:53:00+00:00"
+    },
+    {
+      "title": "At least three killed as powerful storm batters US east coast",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+      "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses  At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down trees and power lines and pummeling the region with heavy snow, rain and winds that disrupted travel after the Christmas holiday.  Two people were killed by a fa",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T03:38:53+00:00"
+    },
+    {
+      "title": "Putin 'apologizes' to Finland for Russian missile incursion - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK0gGUAUFVX3lxTFAzYkZvTXBIbWUtc2dFd0tZMDkxQmVsQVVIa3h0bVJfcGJzeUZGdWNoWDl4alJ2ZUExTGlmWjk5ZUhZakdWNUJTNHRrNEVwYkJuQW5icHBSc2FVVXVfdWtzYXZKcFpZZUszSjl4MlF5Z0c1eXNkVDVHZmdqUmRaNnpIbEMtbExkY1cwS1l3WFFUamxxRFo?oc=5",
+      "summary": "Putin 'apologizes' to Finland for Russian missile incursion    DW.com    Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure    CNN    As Russia gets desperate, the grey zone gets nastier    The Economist    Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’    The Guardian    Finland buys $85 million anti-drone radar system after ai",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T02:57:52+00:00"
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T02:49:28+00:00"
+    },
+    {
+      "title": "The six leaders running Cuba - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0F2bW5LYjUwWjNrZTFPRGwtZmktb3lHNklmbFFHM1BhdTZMV3kxaDVHVVBFNDg5LVc1d2xQMW0zbXpNXzRtakNmZzRtRElQS1ZEMGkwRk1FdVFGblhlVnZEWmpXTUJNdjlGRUtRZlpMQW9NU2d3NTRXSk9VaGlPLWtsN3I?oc=5",
+      "summary": "The six leaders running Cuba    Financial Times    What next for Cuba’s government and could Trump’s attack backfire? What you need to know    The Guardian    Who Is Actually Running Cuba? These Are the Key Figures to Know    WSJ    Unclear What Comes Next For Cuba’s Leaders    The New York Times    Trump has spent two years weakening Cuba’s government. Now what?    The Washington Post",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T02:23:53+00:00"
+    },
+    {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T01:41:10+00:00"
+    },
+    {
+      "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes - Politico",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX20xaHFlNVpDOGMzMmloTExBYTQtZVQzSHNlZ2pTNmd0c3dKTnVub05fWmJ2aEhOSnd4NGdxQ0VkMFFrUDB4RXc0M2JoVm9xMTIzcGdsYUM5M3hWSXJYVUxUb3lKMlBPU0YwV3RJWHlENnVmbTB4dHFBZUtGdjlva3E2U3hzZVBoTmFzMVU4dXl1elE?oc=5",
+      "summary": "Potential 2028 Democrats seize on Trump’s Cuba strikes    Politico    Hakeem Jeffries announces Cuba war powers action next week in the House    Politico    Democrats Reveal Stunning Plan to Humiliate Warmonger Trump    Yahoo    U.S. Notified ‘Gang of Eight’ Before Strikes, White House Official Says    WSJ    What potential 2028 contenders are saying about Trump’s Cuba strikes    The Hill",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T01:30:00+00:00"
+    },
+    {
+      "title": "No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago - Block Club Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnhaRDhHamVqS0FGQXppbjU4LWtTeVNFSkh1dmk5bzRLSzl4ZE5EeTZyT3h3RzlYcmJ3UFRuREstTEt3akwwb0NyNzF5d2ZmaFVZZnNNQ1RmM1RKNlF3WDNra2hVTWFIZDZxdDVTQW1fWTRycjZWTUs4aHE4UmFWOEU2b2I5OXVoejlDWXdENlNJM25vckJocFNYZ1NaUHBWRGtaRHMxalo0WS1MNXRVaDdHdDBST3VtYU9WLXp5NWtzQQ?oc=5",
+      "summary": "No Police Or Garbage Pickup: Here's What A Government Shutdown Could Mean For Chicago    Block Club Chicago    City shutdown could bring loss of city services, millions in costs, according to civics experts    Chicago Sun-Times    Chicago City Council meets Tuesday facing deadline to pass budget to avoid government shutdown    ABC7 Chicago    The Battle Over How To Close Chicago’s Budget Gap: Here’s What Mayor, Rival",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T01:24:38+00:00"
+    },
+    {
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T01:01:47+00:00"
+    },
+    {
+      "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History - The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEhqUDZkbjVBUU9MWDlOM29uZ3dKM1lFdjQ1aUlTZDR3a2tWaXdtRDBzRkZzR1dnUHR1TTB1ckhlNkh2TXE0dVA0czFjOWU2bUZGYmdTSjVyVjA2ZlFSNURRYVhZYktzbWtTdGpibTFFQTJrUzQtdmVabDFIVzhtcVpoOG0yS1UzQTZRWkxHMUtRN1ZGZnBQOXBsOXJvbHdhYzRXcXdZbVF5cVFqMkdjbXhrTQ?oc=5",
+      "summary": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History    The Hollywood Reporter    ‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts    The New York Times    'Harry Potter' TV series brings record audience to HBO    Reuters    HBO’s Harry Potter Surprised Me Completely    Slate    Who Is HBO’s “Harry Potter” Reboot For?    The New Yorker",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T00:46:20+00:00"
+    },
+    {
+      "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+      "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
       "source": "NPR",
-      "published_at": "2026-12-28T12:24:34+00:00"
+      "published_at": "2026-12-29T00:44:56+00:00"
     },
     {
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth    Get our  breaking news email ,  free app  or  daily news podcast     Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump  celebrated “precision strikes” on Havana  to “eliminate” the country’s drone and missile program.  Federal politicians warned about",
+      "title": "One person killed and others injured in California Sikh temple shooting",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+      "summary": "Police say one suspect arrested after  shooting at busy temple in French Camp on Sunday  A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said.  The shooting was reported at the temple, also known as a gurdwara, in French Camp, an incorporated community 25 miles north of Modesto, shortly after 5pm on Sunday, the San Joaquin county sheriff’s office sa",
       "source": "The Guardian",
-      "published_at": "2026-12-28T12:18:18+00:00"
+      "published_at": "2026-12-29T00:34:30+00:00"
     },
     {
-      "title": "Why has the US attacked Cuba, and what might happen next?",
-      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration     US attacks Cuba - live updates     Donald Trump has said the US military launched a  “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next.   Continue reading...",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T12:15:53+00:00"
+      "title": "Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027 - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5",
+      "summary": "Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027    New York Post   See more headlines & perspectives on Google News",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T00:20:00+00:00"
     },
     {
-      "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis    Get our  breaking news email ,  free app  or  daily news podcast     Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s premier hinted at a crackdown on the use of the powerful leisure vessels.  A group of people were swimmin",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T00:08:40+00:00"
+    },
+    {
+      "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test - Space",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NHcEdCdlBwU24zRkNLVzd6eVE1d2x5TmR2bFlOR0J3MTVyTWo4enEzdUgtQXg0blUxN0NOS1h5c2NsbVlld3djNTBDejVCQ0NpdGdxWTRFMndoWjJuNnZXaUJ1WHNtTXNtRmwwc0x1a2MzQ2I1bi1wQkxDdHdNMl9nMkRUS1lsQUNHUFJ6anY5R0xxcF9zRUJ5Y3o3SzM2LWZSSnlXdnNYYnNXbkZreVc0T1lxeWVVM3I0YlprQ2ZGMDhyeF9xWDFRR2Q1a3ZVcnc?oc=5",
+      "summary": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test    Space    Artemis III SLS Short Stack Arrives at Pad for Tanking Test    NASA (.gov)    NASA moon rocket rolled out for launch pad fueling test    CBS News    NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build    NASA (.gov)    'Short stack' of giant SLS rocket rolls out photo of the day for Dec. 28, 2026    Space",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T00:06:53+00:00"
+    },
+    {
+      "title": "‘Tripledemic’ expected in Tennessee after holiday gatherings, health experts say - WKRN News 2",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWnA2XzVEZ2dNcXM5Um1ibDNSdmtaVTBCZTRvRWRUQnh6dXprelRvYmJyMk9jZm80MFRvakM3clo4YkRlQmVfRlpHSUhaRi1tNXFOWmpaVU1STzVxemg3cjU4RXZ3d3pHQnRlRTIyZTl2NVBFd2h3b1g0Ym1WLVEzblNQYlIxQ1lmZERuYnRNONIBlAFBVV95cUxQbnd3R2VQTFRHODV1UFlic2IwMUlhM1JiV3FKV3NLTkplZzlTS0FFNWN6a0Rna3ktS19ra3RZeEZtakFLakFncVpxYUQ5V21Md0VUWnlXZFVaMzczM211YmhpeUQ3SFRDVzVoLWhRWW5zUks1NUxac3JiTXppc1gwbmh1TmtldW5hZmpGX1VyQjVONmlz?oc=5",
+      "summary": "‘Tripledemic’ expected in Tennessee after holiday gatherings, health experts say    WKRN News 2    Got sick over the holidays? Here’s what you should do    CNN    Feeling sick this holiday season? Three viruses are circulating in St. Louis    FOX 2    Respiratory illnesses rise ahead of New Year: See where    USA Today    Northern Michigan faces sharp spike in influenza cases this winter    9and10News.com",
+      "source": "Google News · World",
+      "published_at": "2026-12-29T00:04:54+00:00"
+    },
+    {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "source": "BBC News",
+      "published_at": "2026-12-29T00:02:30+00:00"
+    },
+    {
+      "title": "Flight disruptions ripple across the Americas after US attack on Cuba - AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
+      "summary": "Flight disruptions ripple across the Americas after US attack on Cuba    AP News    American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA    CNBC    Flight disruptions ripple across the Americas after US strikes on Cuba, severe weather    WRAL    Miami travelers caught in Cuba airspace shutdown. When will flights resume?    Miami Herald    FAA extends flight restrictions over C",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T23:52:00+00:00"
+    },
+    {
+      "title": "British couple imprisoned in Iran plead for international help - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGhuOThRSnlsQ3ZnX3VVbmdXSl9qZy1CR3Bkd2lteW9mbTdlYW1qN2MtOTN2SWUxUW9DODY0WHh6cTg3TGZRdHlWWmswR2N5TVV1NDlCUnhSSHpkWDNyNzdXSFN2UXZVY2FQMkRnQ1I3a0lXYTFkeXYtV0FBaUpqX0FneXZkQkN0V3E3SUgtZmpCZWlZZWJnX01mWUVvazhvcFpvd1pyNNIBrAFBVV95cUxPN1JqSTRyNl9UZE1EMUxaWEhIck5uakZyZkNCRkptekdfZGxEMXRwZzJZbkxXNGJMOHp0Tkgtc21IV3owclMtU3ZsVlBaSm0tSGdyZUZPeldpb3VwN24xeHNhUzZ2UWU1MTRnMlhHWkdwdjNPWU5Vc1FrRXNoRnM2VlVJQjl2dUhBamZHTnlLNFM2WUoyOTN0dHBBZnlGSWU2MGtBd09KRk9aZEc0?oc=5",
+      "summary": "British couple imprisoned in Iran plead for international help    Al Jazeera    Lindsay and Craig Foreman jailed in Iran write open letter    BBC    British couple jailed in Iran on 10-year sentence plead for release from \"insufferable situation\" in letter    CBS News    British couple jailed in Iran appeal for international help    The Times of Israel    Detention of Craig and Lindsay Foreman: What \"Arbitrary\" Means",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T23:40:46+00:00"
+    },
+    {
+      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
+      "summary": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US    ABC News - Breaking News, Latest News and Videos    Trump says Fed a bigger enemy to US than China, Russia    The Hill    Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.    Barron's    Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.    MarketWatch    The Federal ",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T23:40:29+00:00"
+    },
+    {
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+      "source": "NPR",
+      "published_at": "2026-12-28T23:12:47+00:00"
+    },
+    {
+      "title": "Fifth child diagnosed with measles in King County in the last two weeks - KOMO",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPam40YXg2X2t3ZS1zWnQ0SXZHRzlsQThWMVFZdU82R2VSUzMwNTBmb0ZIck9NS09iSmcxMElHeWNROWxpQkppX3hjc09rNS16VFVHX29FNDltT1o1d3dnM3cwZEwzZzNva2ZXX093MmhXc2ZVc2dqV01nY1pmbHhoWE1PM1k4cnJNSmo5UGt2S1hua0FOVjEtWWV2MVFlamozRkNSMTZheEU3U3ktQVFlelRhNmcxOVdaTU9mOGJiMGMtSlhWRi1vM2VRMFJyRk96X0lTOWp3cXp4Tk0xUjFkS1J4cXctRXpCMHV6cFA5c3pERUE?oc=5",
+      "summary": "Fifth child diagnosed with measles in King County in the last two weeks    KOMO    New confirmed measles case in King County child linked to previously announced case    Public Health Insider    Fifth King County child diagnosed with measles in 2 weeks. 'I’m definitely concerned,' doctor says    KING5.com    Deadly, ‘highly contagious’ virus is on the rise in WA. How to protect yourself    Tacoma News Tribune    The ",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T22:22:50+00:00"
+    },
+    {
+      "title": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’ - Variety",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbkhMQlNETlVPam4tMFpCNDJHRng1aTZ5X2R4U0RLUmNBU1BjaE5fVlZ3TzZlT3lORXlLaTBTNkpEalllWWYzTml6SVZHSjM1dldTRDAzdkZlUl9pUE1OZFNHMTdlZldoSi1TbzFXeHRnYlNrLTM4MXZqd1BGcXM3TEpYU2JxWTJhY0F2UVRZT0FTTHJWdGtr?oc=5",
+      "summary": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’    Variety    The Wire stars had a reunion in Harlem. A neighbour called the police    The Times    ‘The Wire’ Stars Confronted by Woman Threatening to Call the Police During Their 20th Anniversary Photoshoot    People.com    ‘The Wire’s’ Julito McCullum Says Woman Called Police on Cast During 20th",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T21:56:00+00:00"
+    },
+    {
+      "title": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding - Rolling Stone",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWENIQWdiRzdRQU8zdUVjN0tudGxpTjlvaEtuejR4Vld5YU1jcGgxa0RFQjJzWUpqUmN5bmpsMVZtdUFDdnN0N2NfN08zb1dmNlBHS2s2LXFfVE42OVgxbk9iVlIxRmRiTmtCZGdLay15WXNic3FQT0htamdtZEY4TkVZZ2VRNU1mWm9XdjN3STA2Z0NZcXlF?oc=5",
+      "summary": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding    Rolling Stone    Zac Brown and Kendra Scott Split, Months After Greece Ceremony    TMZ    Zac Brown’s Ex-Wife Kelly Yazdi Speaks Out After Kendra Scott Split News: ‘Karma Comes Back Around’    People.com    Exclusive | Inside Zac Brown and Kendra Scott’s shocking split after just 6 months of marriage    Page Six    Zac Brown’s ex-wife of 4 months rea",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T21:39:45+00:00"
+    },
+    {
+      "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space - PBS",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTNQVmtmQzdKbUJ0NWxOclFMSUg3MnFBamtIS2N5U1ZPSFZhYUVNOE5sU1lDZFFnNmM0ZUJTWEJrbFN1cXBTbzB0ZTdQeW9WYTlKRTh1OWtzX1NJOTM3S3ZHd1F1MDZGeV9fQ3p3aVlTeTlkRUlSNTBNdHZlLVd6dXBQTDF0WG9DNEctZWVLTmtCWVZ0cE54VUdTeWJCZlF2NlBtQzRkbnpiUkhibHpNYnJtem9QMm1vZm9RNDIzbjZQLUd1d1RveGs4dExlZw?oc=5",
+      "summary": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space    PBS    The moon and sun team up for another banner year of space spectaculars in 2027    AP News    In 2027, space agencies are preparing for space exploration that prioritizes people    The Conversation    Top Skywatching Events for 2027    Universe Today    Why 2027 Could Be An Extraordinary Year For Skywatchers   ",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T20:59:03+00:00"
+    },
+    {
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
+      "summary": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says    AP News    Palestinian death toll from the Israel-Hamas war has reached 75,000    NPR    10-year-old Palestinian girl killed by gunfire in Gaza, and other Mideast news    AP News    Death toll in Israel’s genocidal war on Gaza rises to 75,000    Al Jazeera    Israeli Strikes on Gaza Have Killed 84 Palestinians Since Ga",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T20:50:00+00:00"
+    },
+    {
+      "title": "Shara Bullet rocks Giga Chikadze at Hype press conference; brawl erupts - MMA Fighting",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYksxSDRFNmRxWTVURWtSVVJmMktUUGUtQXRuLXJPVldkenhPMm9kNU5mUjh6OWxVaWI1REtmYy1pWGxKSnFBajIxVjdpUHJIaGxUdVhZSGNlTTlfcTFoZ2l6YjJLamNZNEpUemNydFVyMW5VOXBfVGJrV3lka2RITXpQMTRKMUZKZ3ZjYWdwM2FfWldVQWJIU3cxbnpaQy1oempwZW5HeVZLb2VGcHc?oc=5",
+      "summary": "Shara Bullet rocks Giga Chikadze at Hype press conference; brawl erupts    MMA Fighting    ‘Emotional’ Shara Apologizes For Hype Armenia Brawl    MMA Mania    Video: Sharabutdin Magomedov, Giga Chikadze clash at Hype FC press conference    Sherdog    Midnight Mania! Batman Boots Bullet From Armenia    Yahoo Sports    Tsarukyan Faces Chikadze at Hype Armenia 2026    cwibc.co.id",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T20:31:14+00:00"
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "source": "BBC News",
+      "published_at": "2026-12-28T20:03:17+00:00"
+    },
+    {
+      "title": "Pat Forde: The 11 Dumbest Things That Happened in College Sports in 2026 - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmIzUVAwS3p2eXNkbVE4d0VOd1hkaGUxQnNEcWh0SG1CVFplUWtLVFh4Q0hPSEU3V3BBbWlkUUNrZDRiVUlaSG1iZXhFMTEyeG1RSnh6QkQxZGt0czBhT1Y1MGZEa3UzRXJYRHNjVnQ2cTFUUlFjd0VrWGx2dDVGUTd5VVJZS2NNVkFRSGpERS1SRDNYQV9zZTItTWM5NjQ?oc=5",
+      "summary": "Pat Forde: The 11 Dumbest Things That Happened in College Sports in 2026    Sports Illustrated    How will the Protect College Sports Act affect Alaska universities?    Anchorage Daily News    Couch: As college sports changes again, MSU AD Dan Bartholomae says the Spartans are ready    Lansing State Journal    US college athletes get a lesson in unequal economics    Financial Times    UW athletic director embraces Pr",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T19:48:53+00:00"
+    },
+    {
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "source": "BBC News",
+      "published_at": "2026-12-28T19:00:14+00:00"
+    },
+    {
+      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force     US attacks Cuba – live updates     The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian",
       "source": "The Guardian",
-      "published_at": "2026-12-28T12:07:33+00:00"
+      "published_at": "2026-12-28T17:16:46+00:00"
+    },
+    {
+      "title": "Everything rumored about the 20th anniversary iPhone 20 - AppleInsider",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNU9DNmdRVTNWRld5VUdYc0l2MUE1ekpnajB5elhwZWVxZm91VFM5SzliZFhENktCRXd2d1J0dG0tUGdwaExvaGNHcjBjQUNmQkxBWkVVaGl3Yk5STEpmTk5iUUlWN2w5MlBfOVlRZmdsYmhMcTRfZURPUTVEMzRBU0V5Wm9ZTXVFMENWSldrWTBRdlVXUk0xQXhKdlZSZlE?oc=5",
+      "summary": "Everything rumored about the 20th anniversary iPhone 20    AppleInsider    New leak suggests Apple wants to cure your battery anxiety with the iPhone 20 Pro Max    PhoneArena    iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries    MacRumors    ‘So that’s what the iPhone 20 looks like’ — leaker just tipped curved glass design for Apple’s 20th anniversary iPhone    Tom's Guide    Curvy Apple iPhone 20 Pro ",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T15:37:00+00:00"
+    },
+    {
+      "title": "AirPods Pro 3 firmware bug drains iPhone storage - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMVJOc3Y5eXl1RXdHazF0dzBmQ0FKdGtEYWVydk10VWdaTFJnRkpkc1hzZVQ3dHZZQUhtVzNoWGRwWG9LUHZjb1NtcC04UjZzVWpzQ2JFVWk3ZTZ4UUptWW9JeEpFVXZHcXNISA?oc=5",
+      "summary": "AirPods Pro 3 firmware bug drains iPhone storage    Cybernews    AirPods Pro 3 using up loads of your phone storage? You're not alone — users are reporting a nasty update bug    TechRadar    Your AirPods Pro 3 Might Be Eating Your iPhone's Storage    MacRumors    An AirPods Pro 3 bug is filling some iPhones with gigabytes of useless files    Martin Cid Magazine    Is your iPhone filling up on its own? Check your AirP",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T15:34:48+00:00"
+    },
+    {
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "source": "BBC News",
+      "published_at": "2026-12-28T14:47:15+00:00"
+    },
+    {
+      "title": "Why has the US launched an attack on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "source": "BBC News",
+      "published_at": "2026-12-28T14:19:07+00:00"
+    },
+    {
+      "title": "Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba – Kitco AM Report - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc21NUld1a3JvbEd3STgwa1Brb1FBVGVFRWhTeGlNcnNNYjNJT3BFMHYxZU1VYVRMWlFEM3VnNDR2Y1NqZVplb1J4RDg3R2Z2Skgwalp4Uk93N3RnLTdvZEFpYnZ6TG5PX3otYmY2OG5FalNMQ2tyYVRaYmZjY1pNTHNwQWVaeXc4V0h2cDV6b3M0YjFEanJfU1RfdlZjaDJfQThjQWRuT255d0pJM2hibUJUSDlycjJlTlZB?oc=5",
+      "summary": "Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba – Kitco AM Report    Kitco    Gold ticks higher with market focus on Fed minutes    Reuters    Gold slides over 1% as strong dollar, Fed hike bets weigh    CNBC    Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba    Bloomberg    Gold Price Today on December 28, 2026    USA Today",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T13:49:33+00:00"
+    },
+    {
+      "title": "Four Losers And Four Winners From the Miami Dolphins Week 16 Loss - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQk1HU21scjF6ZFZ4MkE5ZU96NUwxYlNRd1ZVMVBjUTR1dzBCUFhhVExnbUs3emxIa0lOOHZkLVVON0loa3JheDFaMHlyaFlJZHdTLUVUNUgzNDFEbE9kaFQ5MkNrNDkwTF9zeVRtODB0d1lWZEpIQWt4cThKX1QwWi1hUW81Q0F2V1ZfbTJ6RkJBSkFkMXJwSXNpbE5FenFrY2taR0UyYWZqdlRhNHZyejBTZ1BsUQ?oc=5",
+      "summary": "Four Losers And Four Winners From the Miami Dolphins Week 16 Loss    Sports Illustrated    Chargers 22-20 Dolphins (Dec 27, 2026) Game Recap    ESPN    2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers    Yahoo Sports    In Week 16, the NFL’s biggest loser came out a winner    NBC News    Why the Chargers-Dolphins ‘Tank Bowl’ became about more than draft position - The",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T13:47:57+00:00"
+    },
+    {
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh  Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an  attempt to return  after more than two years in exile.  A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had att",
+      "source": "The Guardian",
+      "published_at": "2026-12-28T13:06:30+00:00"
+    },
+    {
+      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+      "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions  A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain  detained without charges or trial  in harsh conditions.  The arrest last month of Tounsi, on suspicion of a connection to a terr",
+      "source": "The Guardian",
+      "published_at": "2026-12-28T13:02:52+00:00"
+    },
+    {
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues  Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.  In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between t",
+      "source": "The Guardian",
+      "published_at": "2026-12-28T13:00:20+00:00"
     },
     {
       "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
@@ -53,158 +760,11 @@
       "published_at": "2026-12-28T12:07:00+00:00"
     },
     {
-      "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
-      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-      "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force     US attacks Cuba – live updates     The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T12:06:48+00:00"
-    },
-    {
-      "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
-      "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI  When Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering from chronic fatigue syndrome, she was unable to complete her A-levels and was unsure how her life would pan out. “It was quite a difficult time,” says Stubbington, now 24.  Livi",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T12:00:20+00:00"
-    },
-    {
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations  From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era.  But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes.   Continue reading...",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T12:00:19+00:00"
-    },
-    {
-      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
-      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-      "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T11:53:44+00:00"
-    },
-    {
-      "title": "MPs urge Andy Burnham to condemn US strike on Cuba",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-      "summary": "Labour figures including Emily Thornberry and Lib Dem leader Ed Davey call on PM to speak out against Donald Trump’s attack      US attacks Cuba – latest updates     MPs have urged Andy Burnham to condemn the  US strike on Cuba , calling it a breach of international law.  The Labour chair of the foreign affairs select committee, Emily Thornberry, and the Liberal Democrat leader, Ed Davey, said the UK must not shirk f",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T11:45:15+00:00"
-    },
-    {
-      "title": "World reacts to US military attack on Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-      "summary": "Several officials condemn US strikes as a violation of international law and an attack on Cuba's sovereignty.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T11:43:04+00:00"
-    },
-    {
-      "title": "Who is Radomir Saicic, Serbia’s new president?",
-      "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-      "summary": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T11:40:55+00:00"
-    },
-    {
-      "title": "Bernie Sanders calls for urgent guardrails on AI",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-      "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T11:24:12+00:00"
-    },
-    {
-      "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
-      "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
-      "summary": "Crosby’s compilation Ultimate Christmas, packaging up 28 of his festive classics, takes him to the top  Bing Crosby has topped the US album chart for the first time since January 1958, thanks to the evergreen popularity of festive hits such as White Christmas.  Crosby, who died aged 74 in 1977, was last at the top with Merry Christmas, an oft-reissued compilation which was first released in 1945. He’s now back at No ",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T11:15:24+00:00"
-    },
-    {
-      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
-      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
-      "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention      US attacks Cuba – latest updates      Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961.  And despite",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T11:09:04+00:00"
-    },
-    {
-      "title": "Weight-loss drugs could slow ageing process, say scientists",
-      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
-      "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass  Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing.  Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are used in nearly one",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T11:00:18+00:00"
-    },
-    {
-      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-      "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T11:00:17+00:00"
-    },
-    {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "source": "BBC News",
-      "published_at": "2026-12-28T10:58:53+00:00"
-    },
-    {
-      "title": "US launches ‘precision strike’ against Cuba, Trump says",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-      "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services     US attacks Cuba – latest updates     Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme.  The president declared the attack a success and warned the Cuban government that any retaliation would be met with a far greater ",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T10:49:45+00:00"
-    },
-    {
-      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-      "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-      "summary": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T10:44:34+00:00"
-    },
-    {
-      "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
-      "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
-      "summary": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T10:29:51+00:00"
-    },
-    {
-      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-      "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T10:29:32+00:00"
-    },
-    {
-      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-      "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-      "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T10:15:52+00:00"
-    },
-    {
-      "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
-      "summary": "Exclusive: ‘We need to crack on,’ says Marie Tidball after Milburn report’s recommendation of tailored support into work for under-25s  One of Westminster’s most prominent disabled MPs is urging the government to roll out employment support schemes for young disabled people as quickly as possible, despite pushback from the chancellor over the potential cost of the proposals.  Marie Tidball, one of the only visibly ph",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T10:00:17+00:00"
-    },
-    {
       "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
       "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
       "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe  After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher.  As  scientists predict  2027 will be even hotter, the Guardian looks ba",
       "source": "The Guardian",
       "published_at": "2026-12-28T09:56:40+00:00"
-    },
-    {
-      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
-      "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
-      "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T09:50:18+00:00"
-    },
-    {
-      "title": "Basketball court set on fire by flares during Turkish women’s cup final",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
-      "summary": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T09:41:47+00:00"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -214,144 +774,11 @@
       "published_at": "2026-12-28T09:36:50+00:00"
     },
     {
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-      "source": "BBC News",
-      "published_at": "2026-12-28T09:35:35+00:00"
-    },
-    {
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve    Get our  breaking news email ,  free app  or  daily news podcast     Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T09:07:05+00:00"
-    },
-    {
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "summary": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T09:06:26+00:00"
-    },
-    {
-      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "summary": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T08:55:21+00:00"
-    },
-    {
-      "title": "Smoke rises and explosions heard above Cuba after US strikes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-      "summary": "Smoke rises and explosions heard above Cuba after US strikes",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T08:35:44+00:00"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "source": "BBC News",
-      "published_at": "2026-12-28T08:29:23+00:00"
-    },
-    {
-      "title": "Sikh temple shooting in northern California injures at least six",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-      "summary": "Police say one suspect arrested after  shooting at busy temple in French Camp on Sunday  A shooting at a Sikh temple in northern California has left six people in hospital, authorities said.  The shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said.   Guardian staff contributed reporting    Continue reading...",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T08:24:49+00:00"
-    },
-    {
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh  Bangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she  attempted to return from exile in India .  Hasina made her first public appearance since 2024, at the border with India ⁠on Monday as violence flared across Bangladesh, leaving at least one person d",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T08:24:07+00:00"
-    },
-    {
-      "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
-      "source": "NPR",
-      "published_at": "2026-12-28T08:20:42+00:00"
-    },
-    {
-      "title": "Political earthquake: Serbia elects student-backed professor as president",
-      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:51:47+00:00"
-    },
-    {
-      "title": "Why Netanyahu needs chaos",
-      "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-      "summary": "The goal is to bring down the new government but not hold new elections.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:21:08+00:00"
-    },
-    {
-      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-      "summary": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:20:59+00:00"
-    },
-    {
-      "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "summary": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:15:58+00:00"
-    },
-    {
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "source": "BBC News",
       "published_at": "2026-12-28T07:15:27+00:00"
-    },
-    {
-      "title": "US launches strike against Cuba, Trump says",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "summary": "Cuban President Miguel Diaz-Canel says assault wounds one person as gov't says 'aggression violates international law'.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:14:26+00:00"
-    },
-    {
-      "title": "Israeli air strike interrupts live report in eastern Lebanon",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-      "summary": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:12:14+00:00"
-    },
-    {
-      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
-      "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:11:29+00:00"
-    },
-    {
-      "title": "Glimmer of hope for Manchester United amid fan protests",
-      "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
-      "summary": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T07:10:07+00:00"
-    },
-    {
-      "title": "Popularity of Japanese anime and manga surges among British teenagers",
-      "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
-      "summary": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say  Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the UK – with more than a third of young Britons being fans of the Japanese entertainment forms.  Video platforms are reporti",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T07:00:14+00:00"
-    },
-    {
-      "title": "2026 was the year of protest; 2027 can be the year of solutions",
-      "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
-      "summary": "Governments can and must go beyond taxing the rich and investing in social services.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T06:52:20+00:00"
     },
     {
       "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
@@ -361,39 +788,11 @@
       "published_at": "2026-12-28T06:40:12+00:00"
     },
     {
-      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-      "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of  servers containing Nvidia chips.",
-      "source": "NPR",
-      "published_at": "2026-12-28T06:31:56+00:00"
-    },
-    {
-      "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
-      "summary": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-28T06:31:39+00:00"
-    },
-    {
       "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
       "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
       "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence  Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured.  The 79-year-old, w",
       "source": "The Guardian",
       "published_at": "2026-12-28T06:27:01+00:00"
-    },
-    {
-      "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
-      "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news  It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to  black-crowned night herons .  But the  heat  and  storms  of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged  drou",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T06:00:13+00:00"
-    },
-    {
-      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery    Get our  breaking news email ,  free app  or  daily news podcast     An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says.  Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queens",
-      "source": "The Guardian",
-      "published_at": "2026-12-28T05:03:56+00:00"
     },
     {
       "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
@@ -403,11 +802,11 @@
       "published_at": "2026-12-28T05:00:10+00:00"
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "source": "BBC News",
-      "published_at": "2026-12-28T03:37:58+00:00"
+      "title": "Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDlnWUk0RGhfN0pTd0JrUHMxUklCSHpZNFBDZTBVczZzbEtVelFpYnFUenRrYzZlSzd0RGxRS2VCYU9YZWhZQkZ5amliekR1a1J5RTJkaVhNOGNqQmpVdmJXQy15b05xNlotVThxc3lGY2lZSHZuTmpPY0tMRXBEbnZ1TVN3UnBjNWg1Z3R3?oc=5",
+      "summary": "Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event    Android Authority    Galaxy S27 Ultra's 3x zoom photos tipped to be worse than its predecessor's - GSMArena.com news    GSMArena.com    The Galaxy S27 Ultra could launch in these five stunning colors    PhoneArena    Galaxy S27, S27+, S27 Pro, and S27 Ultra surface in new regulatory filings    Gizmochina    Samsung Galaxy S27 Ultra wish",
+      "source": "Google News · World",
+      "published_at": "2026-12-28T04:41:00+00:00"
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
@@ -424,20 +823,6 @@
       "published_at": "2026-12-28T01:13:42+00:00"
     },
     {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T23:05:52+00:00"
-    },
-    {
-      "title": "US family killed in crash while driving wrongfully accused son home from jail",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-      "summary": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car  A community in Brooklyn,  New York , is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center.  Jordy Lopez, 26, had been arrested by US mar",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T22:50:23+00:00"
-    },
-    {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
@@ -452,277 +837,11 @@
       "published_at": "2026-12-27T22:33:48+00:00"
     },
     {
-      "title": "Indian nun who accused a bishop of rape launches a clothing brand",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-      "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
-      "source": "NPR",
-      "published_at": "2026-12-27T22:01:16+00:00"
-    },
-    {
-      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox   Donald Trump  reportedly cast  Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.”  Reporting from Tel Aviv, Trey Yingst, the Fox correspondent,  said  that th",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T21:47:29+00:00"
-    },
-    {
-      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-      "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
-      "source": "NPR",
-      "published_at": "2026-12-27T21:12:10+00:00"
-    },
-    {
-      "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-      "summary": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year  A ferocious  US  east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a month that spilled heavy rain on to many coastal communities in the nation’s eastern and western perimeters.  The nor’eas",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T20:55:45+00:00"
-    },
-    {
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-      "source": "NPR",
-      "published_at": "2026-12-27T19:07:38+00:00"
-    },
-    {
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T19:07:14+00:00"
-    },
-    {
-      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-      "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander  Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month.  Two airstrikes targeted a building in the village ⁠of Nabi Chit and fo",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T18:18:58+00:00"
-    },
-    {
-      "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-      "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-      "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga  Controversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after  its global premiere .  The makers of the much-anticipated action film  King  decided to remove a fight scene showing women dressed as the Hindu goddess Durga after protests from rightwing Hindu ",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T18:09:21+00:00"
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T17:51:10+00:00"
-    },
-    {
-      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls  Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu.  Netanyahu, who lost power after  an inconclusive electi",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T17:13:32+00:00"
-    },
-    {
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé  At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.  Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Satu",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T16:48:23+00:00"
-    },
-    {
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T16:40:24+00:00"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’  The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification.  Simon Harris, the tánaiste (deputy leader) who is to take over as ",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T15:25:24+00:00"
-    },
-    {
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-      "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-      "source": "NPR",
-      "published_at": "2026-12-27T14:56:47+00:00"
-    },
-    {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T13:34:38+00:00"
-    },
-    {
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’  Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas.  The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended,",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T12:44:01+00:00"
-    },
-    {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T12:01:12+00:00"
-    },
-    {
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration  On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty.  It was on",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T11:27:19+00:00"
-    },
-    {
-      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-      "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
-      "source": "NPR",
-      "published_at": "2026-12-27T10:00:00+00:00"
-    },
-    {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T09:13:58+00:00"
-    },
-    {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "source": "BBC News",
-      "published_at": "2026-12-27T08:33:11+00:00"
-    },
-    {
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-      "source": "NPR",
-      "published_at": "2026-12-27T07:31:29+00:00"
-    },
-    {
-      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024  Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming.  Hasina, who faces a death sentence for crimes against humanity, will attempt to ",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T07:15:17+00:00"
-    },
-    {
-      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-      "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks  The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages.  The European commissioner responsible for animal welfare, Olivér Várhelyi, confirmed ",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T07:00:46+00:00"
-    },
-    {
-      "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-      "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-      "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos   The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month.  Martin Rolfe, the chief executive of National Air Traffic Services (Nats) and  self-described “most disliked man”  in Britain, said there w",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T07:00:44+00:00"
-    },
-    {
-      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-      "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-      "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran   This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T06:00:43+00:00"
-    },
-    {
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-      "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-      "source": "NPR",
-      "published_at": "2026-12-27T04:25:20+00:00"
-    },
-    {
-      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "summary": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal  In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. ",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T04:00:40+00:00"
-    },
-    {
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-      "source": "BBC News",
-      "published_at": "2026-12-27T00:03:03+00:00"
-    },
-    {
-      "title": "Korean food is having a global moment - but is struggling at home",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "source": "BBC News",
-      "published_at": "2026-12-26T23:05:52+00:00"
-    },
-    {
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk  On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on.  The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of th",
-      "source": "The Guardian",
-      "published_at": "2026-12-26T10:00:18+00:00"
-    },
-    {
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area  An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.  The heavy toll comes amid a  resurgence of jihadist attacks  in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and ",
-      "source": "The Guardian",
-      "published_at": "2026-12-26T07:15:27+00:00"
-    },
-    {
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-      "source": "BBC News",
-      "published_at": "2026-12-26T02:46:24+00:00"
-    },
-    {
-      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019  In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur.  It was  first sighted in 20",
-      "source": "The Guardian",
-      "published_at": "2026-12-25T05:00:46+00:00"
-    },
-    {
-      "title": "The Nairobi roundabout home to 50 churches",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "source": "BBC News",
-      "published_at": "2026-12-25T00:09:13+00:00"
-    },
-    {
-      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-      "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety  Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities say.  The 40-year-old Indian national, who police said had a history of mental illness, died in hospital",
-      "source": "The Guardian",
-      "published_at": "2026-12-24T04:17:18+00:00"
-    },
-    {
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups  A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.  In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal cha",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T20:55:41+00:00"
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions  China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.  China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T17:14:53+00:00"
+      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair - Spaceflight Now",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkxKWnVTcHFLb2R1dzFvTmhjWGVDVVRlaWVSNWl4bDc4b0pqQkw5RUVod0VPS0tWQ2dWU3IzVWhUd3Z2TC1WaWhCQTBtRHNQRHM4VW9KclA2MWJjWWNHcFNnT040OGRYV3RMYnhNQ29xTmotVk44b3hQOHM4Z0VhVk1USU1fYVZSVERGQ2l6S1NFSVVBME1lelc4WktfSzVyWGtwaVg5MlJ0M1RNLW5lQ2x4TkNBeVhj?oc=5",
+      "summary": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair    Spaceflight Now    Watch live as 2 astronauts finish coolant pump fix on ISS spacewalk today    Space    NASA “Go” For US Spacewalk 103 to Replace Pump Module    NASA (.gov)    Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure    CNN    ISS astronauts partially repair cooling system during second",
+      "source": "Google News · World",
+      "published_at": "2026-12-27T21:16:14+00:00"
     }
   ],
   "sources": [
