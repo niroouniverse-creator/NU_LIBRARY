@@ -22,7 +22,7 @@ if OUTPUT.exists() and os.environ.get("NU_NEWS_FORCE")!="1":
   pass
 def clean(s):
  s=html.unescape(re.sub(r"<[^>]+>"," ",s or ""))
- return re.sub(r"\\s+"," ",s).strip()
+ return re.sub(r"\s+"," ",s).strip()
 def date_of(s):
  if not s:return NOW
  try:
