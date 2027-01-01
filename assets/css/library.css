@@ -88,3 +88,11 @@ button.network-atlas{width:100%;font:inherit;text-align:start;color:inherit;curs
 #dialog-continue[hidden],#dialog-source[hidden]{display:none}
 @media(max-width:820px){.book-row{gap:15px 12px}}
 @media(max-width:540px){.book-grid{gap:27px;padding:20px 5px 18px}.book-row{gap:12px 8px;padding-top:12px}.book-row .book-object{padding-inline-start:6px}}
+
+
+/* Keep the hero's physical position stable when the interface switches to RTL. */
+.hero{direction:ltr}
+.hero-copy{direction:ltr;text-align:left;justify-self:start;align-self:center;min-width:0}
+.hero h1{max-width:100%;overflow-wrap:normal;word-break:normal}
+html[dir="rtl"] .hero-copy{direction:rtl;text-align:right}
+html[dir="rtl"] .hero h1{ text-align:right }
