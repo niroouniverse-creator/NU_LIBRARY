@@ -69,5 +69,13 @@
   "atlas_title": "N.U 探索地图集",
   "atlas_description": "沿着路径探索尼鲁宇宙。",
   "close_dialog": "关闭对话框",
-  "continue_reading": "继续阅读"
+  "continue_reading": "继续阅读",
+  "reader_finish": "完成阅读",
+  "reader_thanks_title": "感谢您与我们一同阅读这部作品。",
+  "reader_thanks_message": "感谢您为我们付出的宝贵时间。我们由衷感谢您的支持。",
+  "reader_support_message": "内容的延续离不开您的关注、点赞和评论。期待共同创造明天，欢迎参与其中。",
+  "reader_like_author": "为作者点赞",
+  "reader_like_publisher": "为出版方点赞",
+  "reader_comment_source": "在原始来源发表评论",
+  "reader_source_hint": "前往原始来源支持创作者和出版方，并参与交流。"
 }
