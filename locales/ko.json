@@ -69,5 +69,13 @@
   "atlas_title": "N.U 디스커버리 아틀라스",
   "atlas_description": "니루 유니버스의 길을 따라가 보세요.",
   "close_dialog": "대화상자 닫기",
-  "continue_reading": "계속 읽기"
+  "continue_reading": "계속 읽기",
+  "reader_finish": "읽기 완료",
+  "reader_thanks_title": "이 작품을 함께 읽어 주셔서 감사합니다.",
+  "reader_thanks_message": "소중한 시간을 내어 주셔서 감사합니다. 보내 주신 성원에 진심으로 감사드립니다.",
+  "reader_support_message": "우리 콘텐츠의 지속은 여러분의 관심과 좋아요, 댓글에 달려 있습니다. 함께 만들어 갈 내일에 동참해 주세요.",
+  "reader_like_author": "작가에게 좋아요",
+  "reader_like_publisher": "출판사에 좋아요",
+  "reader_comment_source": "원문 출처에 댓글 남기기",
+  "reader_source_hint": "창작자와 출판사를 응원하고 대화에 참여하려면 원문 출처를 방문해 주세요."
 }
