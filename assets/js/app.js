@@ -92,14 +92,14 @@ ja:["読書と雰囲気","読書スペースをカスタマイズ。設定はこ
 };
 const navLabels={en:["Previous page","Next page"],fa:["صفحهٔ قبل","صفحهٔ بعد"],ar:["الصفحة السابقة","الصفحة التالية"],zh:["上一页","下一页"],hi:["पिछला पृष्ठ","अगला पृष्ठ"],es:["Página anterior","Página siguiente"],ru:["Предыдущая страница","Следующая страница"],pt:["Página anterior","Próxima página"],ko:["이전 페이지","다음 페이지"],fr:["Page précédente","Page suivante"],ja:["前のページ","次のページ"]};
 const lang=()=>document.documentElement.lang||"en",t=()=>words[lang()]||words.en,key="nu-reading-preferences-v2";
-const defaults={mode:"night",accent:"#b98a5d",surface:"#191714",ink:"#f2eadf",font:100,contrast:100,brightness:100,saturation:90,line:1.8,focus:false,immersion:true,speed:1,pitch:1,volume:.85};
+const defaults={mode:"night",accent:"#b98a5d",surface:"#191714",ink:"#f2eadf",font:100,contrast:100,brightness:100,saturation:90,line:1.8,focus:false,immersion:true,speed:1,pitch:1,volume:.85,profile:"standard",speechRate:1,voiceURI:""};
 let p={...defaults},activeBookKey="",bookPrefs={};try{p={...p,...JSON.parse(localStorage.getItem(key)||"{}")}}catch{}try{bookPrefs=JSON.parse(localStorage.getItem("nu-reading-book-prefs-v1")||"{}")}catch{}
 const panel=document.createElement("aside");panel.id="nu-panel";panel.setAttribute("aria-label",t()[0]);
 const labels=[9,10,11,12,13,15,16,17],limits=[[75,180,5],[70,160,5],[60,140,5],[0,150,5],[1.2,2.6,.1],[.6,1.8,.1],[.7,1.4,.1],[0,1,.05]],names=["font","contrast","brightness","saturation","line","speed","pitch","volume"];
-panel.innerHTML='<button id="nu-close" type="button"></button><h2></h2><p></p><label><span data-label="mode"></span><select id="nu-mode"><option value="night"></option><option value="day"></option><option value="custom"></option></select></label><div class="nu-colours"><label><span data-label="accent"></span><input id="nu-accent" type="color"></label><label><span data-label="surface"></span><input id="nu-surface" type="color"></label></div><label class="nu-check"><span data-label="immersion"></span><input id="nu-immersion" type="checkbox"></label>'+names.map((n,i)=>'<label><span data-label="'+n+'"></span><output data-out="'+n+'"></output><input type="range" data-pref="'+n+'" min="'+limits[i][0]+'" max="'+limits[i][1]+'" step="'+limits[i][2]+'"></label>').join("")+'<label class="nu-check"><span data-label="focus"></span><input id="nu-focus" type="checkbox"></label><div class="nu-actions"><button id="nu-reset" type="button"></button><button id="nu-close-bottom" type="button"></button></div><p id="nu-status" aria-live="polite"></p>';
+panel.innerHTML='<button id="nu-close" type="button"></button><h2></h2><p></p><label><span data-label="mode"></span><select id="nu-mode"><option value="night"></option><option value="day"></option><option value="custom"></option></select></label><div class="nu-colours"><label><span data-label="accent"></span><input id="nu-accent" type="color"></label><label><span data-label="surface"></span><input id="nu-surface" type="color"></label></div><label class="nu-check"><span data-label="immersion"></span><input id="nu-immersion" type="checkbox"></label>'+names.map((n,i)=>'<label><span data-label="'+n+'"></span><output data-out="'+n+'"></output><input type="range" data-pref="'+n+'" min="'+limits[i][0]+'" max="'+limits[i][1]+'" step="'+limits[i][2]+'"></label>').join("")+'<label class="nu-check"><span data-label="focus"></span><input id="nu-focus" type="checkbox"></label><section class="nu-a11y-settings" aria-labelledby="nu-a11y-title"><h3 id="nu-a11y-title">Accessibility and speech</h3><label>Reading profile<select id="nu-a11y-profile"><option value="standard">Standard</option><option value="low-vision">Low vision</option><option value="screen-reader">Screen reader support</option></select></label><label>Speech voice<select id="nu-a11y-voice"><option value="">Browser default voice</option></select></label><label>Speech speed<input id="nu-a11y-rate" type="range" min="0.6" max="1.8" step="0.1"><output id="nu-a11y-rate-value"></output></label><div class="nu-a11y-actions"><button type="button" id="nu-a11y-read">Read visible page</button><button type="button" id="nu-a11y-pause">Pause / resume</button><button type="button" id="nu-a11y-stop">Stop speech</button></div><p id="nu-a11y-status" role="status" aria-live="polite"></p></section><div class="nu-actions"><button id="nu-reset" type="button"></button><button id="nu-close-bottom" type="button"></button></div><p id="nu-status" aria-live="polite"></p>';
 document.body.append(panel);const btn=document.createElement("button");btn.id="nu-settings";btn.type="button";btn.textContent=t()[22];btn.setAttribute("aria-haspopup","dialog");(document.querySelector(".top-actions")||document.querySelector(".topbar nav"))?.append(btn);
 function apply(){const root=document.documentElement;root.dataset.nuTheme=p.mode;root.dataset.nuFocus=p.focus?"yes":"no";root.dataset.nuImmersion=p.immersion?"on":"off";window.NU_IMMERSION_ENABLED=p.immersion!==false;const palette=p.mode==="day"?{surface:"#f1e6d4",ink:"#2b2119",accent:"#99633f"}:p.mode==="night"?{surface:"#191714",ink:"#f4e9d8",accent:"#b98a5d"}:{surface:p.surface,ink:"#f4e9d8",accent:p.accent};root.style.setProperty("--nu-surface",palette.surface);root.style.setProperty("--nu-ink",palette.ink);root.style.setProperty("--nu-accent",palette.accent);root.style.setProperty("--nu-font",p.font/100);root.style.setProperty("--nu-contrast",p.contrast/100);root.style.setProperty("--nu-brightness",p.brightness/100);root.style.setProperty("--nu-saturation",p.saturation/100);root.style.setProperty("--nu-line",p.line);const audio=document.getElementById("reader-soundscape");if(audio&&audio.src){audio.hidden=!window.NU_IMMERSION_ENABLED;if(!window.NU_IMMERSION_ENABLED)audio.pause()}NU_SPEECH_SETTINGS={speed:p.speed,pitch:p.pitch,volume:p.volume}}
-function save(){try{if(activeBookKey){bookPrefs[activeBookKey]=p;localStorage.setItem("nu-reading-book-prefs-v1",JSON.stringify(bookPrefs))}else localStorage.setItem(key,JSON.stringify(p))}catch{}apply();renderControls()}
+function save(){try{if(activeBookKey){bookPrefs[activeBookKey]=p;localStorage.setItem("nu-reading-book-prefs-v1",JSON.stringify(bookPrefs))}else localStorage.setItem(key,JSON.stringify(p))}catch{}apply();renderControls()}window.NU_READING_PREFERENCES={get:()=>({...p}),update:patch=>{p={...p,...patch};save()},updateGlobal:patch=>{let global={...defaults};try{global={...global,...JSON.parse(localStorage.getItem(key)||"{}")}}catch{}global={...global,...patch};try{localStorage.setItem(key,JSON.stringify(global))}catch{}if(!activeBookKey){p=global;apply();renderControls()}return global}};
 function renderControls(){const x=t();panel.setAttribute("aria-label",x[0]);panel.querySelector("h2").textContent=x[0];panel.querySelector("p").textContent=x[1];panel.querySelector("#nu-close").textContent=x[21];panel.querySelector("#nu-close-bottom").textContent=x[21];panel.querySelector("#nu-reset").textContent=x[20];$("#reader-speak").textContent=x[18];$("#reader-stop").textContent=x[19];$("#reader-prev").setAttribute("aria-label",(navLabels[lang()]||navLabels.en)[0]);$("#reader-next").setAttribute("aria-label",(navLabels[lang()]||navLabels.en)[1]);panel.querySelector("#nu-mode").options[0].textContent=x[3];panel.querySelector("#nu-mode").options[1].textContent=x[4];panel.querySelector("#nu-mode").options[2].textContent=x[5];panel.querySelector('[data-label="mode"]').textContent=x[2];["accent","surface"].forEach((n,i)=>panel.querySelector('[data-label="'+n+'"]').textContent=x[6+i]);names.forEach((n,i)=>{panel.querySelector('[data-label="'+n+'"]').textContent=x[labels[i]];const input=panel.querySelector('[data-pref="'+n+'"]');input.value=p[n];panel.querySelector('[data-out="'+n+'"]').value=p[n]});panel.querySelector('[data-label="focus"]').textContent=x[14];panel.querySelector('[data-label="immersion"]').textContent=x[24]||"Book atmosphere and ambience";panel.querySelector("#nu-immersion").checked=p.immersion!==false;panel.querySelector("#nu-mode").value=p.mode;panel.querySelector("#nu-accent").value=p.accent;panel.querySelector("#nu-surface").value=p.surface;panel.querySelector("#nu-focus").checked=p.focus;btn.textContent=x[22]}
 btn.addEventListener("click",()=>{panel.setAttribute("open","");panel.querySelector("#nu-close").focus()});function close(){panel.removeAttribute("open");btn.focus()}panel.querySelector("#nu-close").addEventListener("click",close);panel.querySelector("#nu-close-bottom").addEventListener("click",close);
 panel.querySelector("#nu-mode").addEventListener("change",e=>{p.mode=e.target.value;save()});
@@ -112,33 +112,67 @@ async function nuLoadNews(){const list=$("#news-list"),updated=$("#news-updated"
 
 })();
 
-/* Accessible reading layer: one control surface, browser-native speech, saved locally. */
-(()=>{"use strict";
-const KEY="nu-library-accessibility-v1";
-const supported=["en","fa","ar","zh","hi","es","ru","pt","ko","fr","ja"];
+/* Unified accessibility controls: part of the single reading-preferences panel. */
+(()=>{
+"use strict";
+const panel=document.getElementById("nu-panel");
+const toggle=document.getElementById("nu-a11y-toggle");
+if(!panel)return;
+const $p=s=>panel.querySelector(s);
 const defaults={profile:"standard",speechRate:1,voiceURI:""};
-let pref={...defaults};try{pref={...pref,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{}
-const panel=document.createElement("section");panel.id="nu-a11y-panel";panel.className="nu-a11y-panel";panel.hidden=true;panel.setAttribute("aria-labelledby","nu-a11y-title");
-panel.innerHTML='<h2 id="nu-a11y-title">Accessibility and audio</h2><p>Choose how this library should present and read its content. Nothing is spoken automatically.</p><label>Experience <select id="nu-a11y-profile"><option value="standard">Standard</option><option value="low-vision">Low vision</option><option value="screen-reader">Screen reader support</option></select></label><label>Speech voice <select id="nu-a11y-voice"><option value="">Browser default voice</option></select></label><label>Speech speed <input id="nu-a11y-rate" type="range" min="0.6" max="1.8" step="0.1"><output id="nu-a11y-rate-value"></output></label><div class="nu-a11y-actions"><button type="button" id="nu-a11y-read">Read visible page</button><button type="button" id="nu-a11y-pause">Pause</button><button type="button" id="nu-a11y-stop">Stop</button></div><p id="nu-a11y-status" role="status" aria-live="polite"></p>';
-document.body.append(panel);
-const toggle=document.getElementById("nu-a11y-toggle");if(toggle){toggle.addEventListener("click",()=>{panel.hidden=!panel.hidden;toggle.setAttribute("aria-expanded",String(!panel.hidden));if(!panel.hidden)panel.querySelector("select").focus()})}
-const $p=s=>panel.querySelector(s),save=()=>{try{localStorage.setItem(KEY,JSON.stringify(pref));document.cookie=KEY+"="+encodeURIComponent(JSON.stringify(pref))+"; path=/; max-age=31536000; SameSite=Lax"}catch{}};
-function applyProfile(){document.documentElement.dataset.a11yProfile=pref.profile;const settings=document.getElementById("nu-panel");if(pref.profile==="low-vision"&&settings){const vals=[["[data-pref=font]",145],["[data-pref=contrast]",145],["[data-pref=line]",2.2]];for(const [sel,val] of vals){const el=settings.querySelector(sel);if(el){el.value=String(val);el.dispatchEvent(new Event("input",{bubbles:true}))}}}save()}
-function refreshVoices(){const select=$p("#nu-a11y-voice");if(!select)return;const voices=window.speechSynthesis?.getVoices?.()||[];const wanted=document.documentElement.lang||"en";select.innerHTML='<option value="">Browser default voice</option>'+voices.map(v=>'<option value="'+String(v.voiceURI).replace(/&/g,"&amp;").replace(/"/g,"&quot;")+'">'+String(v.name+" — "+v.lang).replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</option>').join("");select.value=pref.voiceURI||"";if(!voices.length)$p("#nu-a11y-status").textContent="Voice availability depends on your browser and operating system. The screen reader can also read the page."}
+let pref={...defaults,...(window.NU_READING_PREFERENCES?.get?.()||{})};
+try{
+ const legacy=JSON.parse(localStorage.getItem("nu-library-accessibility-v1")||"{}");
+ pref={...pref,...legacy};
+ window.NU_READING_PREFERENCES?.updateGlobal?.(legacy);
+ localStorage.removeItem("nu-library-accessibility-v1");
+}catch{}
+const profile=$p("#nu-a11y-profile"),voiceSelect=$p("#nu-a11y-voice"),rate=$p("#nu-a11y-rate");
+function save(){window.NU_READING_PREFERENCES?.updateGlobal?.({profile:pref.profile,speechRate:pref.speechRate,voiceURI:pref.voiceURI})}
+function openSettings(){panel.setAttribute("open","");toggle?.setAttribute("aria-expanded","true");profile?.focus()}
+toggle?.addEventListener("click",openSettings);
+function applyProfile(){
+ document.documentElement.dataset.a11yProfile=pref.profile;
+ const vals=pref.profile==="low-vision"?{font:145,contrast:145,line:2.2}:null;
+ if(vals)window.NU_READING_PREFERENCES?.update?.(vals);
+ save();
+}
+function refreshVoices(){
+ if(!voiceSelect)return;
+ const voices=window.speechSynthesis?.getVoices?.()||[];
+ voiceSelect.innerHTML='<option value="">Browser default voice</option>'+voices.map(v=>'<option value="'+String(v.voiceURI).replace(/&/g,"&amp;").replace(/"/g,"&quot;")+'">'+String(v.name+" — "+v.lang).replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</option>').join("");
+ voiceSelect.value=pref.voiceURI||"";
+ if(!voices.length)$p("#nu-a11y-status").textContent="Voice availability depends on your browser and operating system. A system screen reader can also read the page.";
+}
 let speechRun=0;
 function stop(){speechRun++;window.speechSynthesis?.cancel();$p("#nu-a11y-status").textContent="Speech stopped."}
-function speak(){if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){$p("#nu-a11y-status").textContent="Speech synthesis is not available. Use your operating system or browser screen reader.";return}
-const reader=document.querySelector("#network-reader[open] #network-reader-content");const main=document.querySelector("main");const text=(reader?.innerText||main?.innerText||"").replace(/\n{3,}/g,"\n\n").trim();if(!text){$p("#nu-a11y-status").textContent="There is no page text to read.";return}
-stop();const run=++speechRun;const lang=(reader?.lang||document.documentElement.lang||"en");const paragraphs=text.split(/\n+/).map(x=>x.trim()).filter(Boolean);const queue=[];for(const paragraph of paragraphs){let part="";for(const word of paragraph.split(/\s+/)){const next=part?part+" "+word:word;if(next.length>180&&part){queue.push(part);part=word}else part=next}if(part)queue.push(part)}
-let index=0;const voices=window.speechSynthesis.getVoices();const voice=voices.find(v=>v.voiceURI===pref.voiceURI)||voices.find(v=>v.lang.toLowerCase()===lang.toLowerCase())||voices.find(v=>v.lang.toLowerCase().startsWith(lang.toLowerCase()+"-"));
-function next(){if(run!==speechRun)return;if(index>=queue.length){$p("#nu-a11y-status").textContent="Finished reading.";return}const utterance=new SpeechSynthesisUtterance(queue[index++]);utterance.lang=lang;utterance.rate=Number(pref.speechRate)||1;if(voice)utterance.voice=voice;utterance.onstart=()=>{$p("#nu-a11y-status").textContent="Reading page text, part "+index+" of "+queue.length+"."};utterance.onend=next;utterance.onerror=()=>{$p("#nu-a11y-status").textContent="Speech paused after an error. Try another installed voice.";};window.speechSynthesis.speak(utterance)}next()}
-$p("#nu-a11y-profile").value=pref.profile;$p("#nu-a11y-rate").value=pref.speechRate;$p("#nu-a11y-rate-value").value=pref.speechRate;
-$p("#nu-a11y-profile").addEventListener("change",e=>{pref.profile=e.target.value;applyProfile();$p("#nu-a11y-status").textContent="Accessibility profile saved on this device."});
-$p("#nu-a11y-voice").addEventListener("change",e=>{pref.voiceURI=e.target.value;save()});
-$p("#nu-a11y-rate").addEventListener("input",e=>{pref.speechRate=Number(e.target.value);$p("#nu-a11y-rate-value").value=e.target.value;save()});
-$p("#nu-a11y-read").addEventListener("click",speak);$p("#nu-a11y-pause").addEventListener("click",()=>{if(window.speechSynthesis?.speaking){window.speechSynthesis.paused?window.speechSynthesis.resume():window.speechSynthesis.pause();$p("#nu-a11y-status").textContent=window.speechSynthesis.paused?"Speech paused.":"Speech resumed."}});
-$p("#nu-a11y-stop").addEventListener("click",stop);window.speechSynthesis?.addEventListener?.("voiceschanged",refreshVoices);
+function speak(){
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){$p("#nu-a11y-status").textContent="Speech synthesis is unavailable. Use your operating system or browser screen reader.";return}
+ const reader=document.querySelector("#network-reader[open] #network-reader-content");
+ const main=document.querySelector("main");
+ const text=(reader?.innerText||main?.innerText||"").replace(/\n{3,}/g,"\n\n").trim();
+ if(!text){$p("#nu-a11y-status").textContent="There is no page text to read.";return}
+ stop();const run=++speechRun;const lang=(reader?.lang||document.documentElement.lang||"en");
+ const paragraphs=text.split(/\n+/).map(x=>x.trim()).filter(Boolean),queue=[];
+ for(const paragraph of paragraphs){let part="";for(const word of paragraph.split(/\s+/)){const next=part?part+" "+word:word;if(next.length>180&&part){queue.push(part);part=word}else part=next}if(part)queue.push(part)}
+ let index=0;const voices=window.speechSynthesis.getVoices();
+ const voice=voices.find(v=>v.voiceURI===pref.voiceURI)||voices.find(v=>v.lang.toLowerCase()===lang.toLowerCase())||voices.find(v=>v.lang.toLowerCase().startsWith(lang.toLowerCase()+"-"));
+ function next(){if(run!==speechRun)return;if(index>=queue.length){$p("#nu-a11y-status").textContent="Finished reading.";return}
+ const utterance=new SpeechSynthesisUtterance(queue[index++]);utterance.lang=lang;utterance.rate=Number(pref.speechRate)||1;if(voice)utterance.voice=voice;
+ utterance.onstart=()=>$p("#nu-a11y-status").textContent="Reading page text, part "+index+" of "+queue.length+".";
+ utterance.onend=next;utterance.onerror=()=>$p("#nu-a11y-status").textContent="Speech stopped after an error. Try another installed voice.";
+ window.speechSynthesis.speak(utterance)}
+ next();
+}
+profile.value=pref.profile;rate.value=pref.speechRate;$p("#nu-a11y-rate-value").value=pref.speechRate;
+profile.addEventListener("change",e=>{pref.profile=e.target.value;applyProfile();$p("#nu-a11y-status").textContent="Accessibility profile saved on this device."});
+voiceSelect.addEventListener("change",e=>{pref.voiceURI=e.target.value;save()});
+rate.addEventListener("input",e=>{pref.speechRate=Number(e.target.value);$p("#nu-a11y-rate-value").value=e.target.value;save()});
+$p("#nu-a11y-read").addEventListener("click",speak);
+$p("#nu-a11y-pause").addEventListener("click",()=>{if(window.speechSynthesis?.speaking){window.speechSynthesis.paused?window.speechSynthesis.resume():window.speechSynthesis.pause();$p("#nu-a11y-status").textContent=window.speechSynthesis.paused?"Speech paused.":"Speech resumed."}});
+$p("#nu-a11y-stop").addEventListener("click",stop);
+window.speechSynthesis?.addEventListener?.("voiceschanged",refreshVoices);
 window.addEventListener("nu:locale-changed",()=>{stop();refreshVoices()});
-document.addEventListener("click",e=>{if(e.target.closest("[data-open],#reader-next,#reader-prev"))window.speechSynthesis?.cancel()});
+document.addEventListener("click",e=>{if(e.target.closest("[data-open],#reader-next,#reader-prev"))stop()});
 refreshVoices();applyProfile();
 })();
