@@ -69,5 +69,13 @@
   "atlas_title": "أطلس اكتشاف N.U",
   "atlas_description": "اتبع المسارات عبر عالم نيرو.",
   "close_dialog": "إغلاق النافذة",
-  "continue_reading": "متابعة القراءة"
+  "continue_reading": "متابعة القراءة",
+  "reader_finish": "إنهاء القراءة",
+  "reader_thanks_title": "شكرًا لمشاركتنا قراءة هذا العمل.",
+  "reader_thanks_message": "شكرًا لكم على الوقت الثمين الذي منحتمونا إياه. نحن نقدّر دعمكم بصدق وامتنان.",
+  "reader_support_message": "يعتمد بقاء محتوياتنا على اهتمامكم وإعجاباتكم وتعليقاتكم. نأمل أن نبني الغد معًا؛ كونوا جزءًا منه.",
+  "reader_like_author": "أعجبني المؤلف",
+  "reader_like_publisher": "أعجبني الناشر",
+  "reader_comment_source": "التعليق في المصدر الأصلي",
+  "reader_source_hint": "انتقلوا إلى المصدر الأصلي لدعم المبدع والناشر ومواصلة الحوار."
 }
