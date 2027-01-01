@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: "3.x"
       - name: Fetch and curate public RSS headlines
+        env:
+          NU_NEWS_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: python scripts/build_news_digest.py
       - name: Commit changed digest
         run: |
