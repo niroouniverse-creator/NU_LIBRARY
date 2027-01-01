@@ -69,5 +69,13 @@
   "atlas_title": "Atlas de descoberta N.U",
   "atlas_description": "Siga os caminhos pelo Universo Niroo.",
   "close_dialog": "Fechar janela",
-  "continue_reading": "Continuar lendo"
+  "continue_reading": "Continuar lendo",
+  "reader_finish": "Concluir leitura",
+  "reader_thanks_title": "Obrigado por partilhar esta obra connosco.",
+  "reader_thanks_message": "Agradecemos o tempo valioso que nos dedicou. Estamos sinceramente gratos pelo seu apoio.",
+  "reader_support_message": "A continuidade do nosso conteúdo depende da sua atenção, dos seus gostos e comentários. Vamos construir o amanhã juntos — participe.",
+  "reader_like_author": "Gostar do autor",
+  "reader_like_publisher": "Gostar da editora",
+  "reader_comment_source": "Comentar na fonte original",
+  "reader_source_hint": "Visite a fonte original para apoiar o criador e a editora e participar na conversa."
 }
