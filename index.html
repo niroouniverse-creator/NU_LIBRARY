@@ -94,18 +94,19 @@
  <div class="network-reader-inner">
   <p class="eyebrow">N.U READING ROOM</p>
   <div class="reader-topline"><button id="network-reader-back" class="outline-button" type="button" hidden>← Back</button><span id="reader-page-counter" aria-live="polite"></span></div>
-  <h2 id="network-reader-title"></h2><p id="network-reader-source" class="dialog-hint"></p>
+  <h2 id="network-reader-title"></h2><a id="reader-source-link" class="dialog-hint reader-source-link" href="#" target="_blank" rel="noopener noreferrer">Open original source ↗</a>
   <div class="reader-controls" role="group" aria-label="Reading controls"><label class="reader-edition-label" for="reader-edition-select">Text edition</label><select id="reader-edition-select" hidden><option value="original">Original edition</option></select>
    <button id="reader-prev" class="outline-button" type="button" disabled aria-label="Previous page">←</button>
    <button id="reader-next" class="outline-button" type="button" aria-label="Next page">→</button>
    <button id="reader-speak" class="outline-button" type="button">Read this page</button><button id="reader-pause" class="outline-button" type="button">Pause</button>
    <button id="reader-stop" class="outline-button" type="button">Stop</button>
-   <button id="reader-save" class="outline-button" type="button" hidden>Save to my shelf</button><button id="reader-offline" class="outline-button" type="button" hidden>Keep offline</button>
+   <button id="reader-save" class="outline-button" type="button" hidden>Save to my shelf</button><button id="reader-offline" class="outline-button" type="button" hidden>Keep offline</button><button id="reader-finish" class="outline-button" type="button" hidden>Finish reading</button>
   </div>
   <audio id="reader-soundscape" class="reader-soundscape" controls preload="none" hidden aria-label="Work soundscape"></audio><article id="network-reader-content" class="reader-page" aria-live="polite"></article>
   <p id="reader-status" class="dialog-hint" aria-live="polite"></p><p id="reader-offline-status" class="dialog-hint" aria-live="polite"></p>
  </div>
 </dialog>
+<dialog id="reader-thanks-dialog" class="detail-dialog reader-thanks-dialog" aria-labelledby="reader-thanks-title"><button id="reader-thanks-close" class="dialog-close" type="button" aria-label="Close">×</button><div class="reader-thanks-copy"><p class="eyebrow">N·U / THANK YOU</p><h2 id="reader-thanks-title"></h2><p id="reader-thanks-message"></p><p id="reader-support-message" class="reader-support-message"></p><p id="reader-source-hint" class="dialog-hint"></p><div class="reader-thanks-actions"><a id="thanks-like-author" class="outline-button" href="#" target="_blank" rel="noopener noreferrer"></a><a id="thanks-like-publisher" class="outline-button" href="#" target="_blank" rel="noopener noreferrer"></a><a id="thanks-comment-source" class="primary-link" href="#" target="_blank" rel="noopener noreferrer"></a></div></div></dialog>
 <script src="assets/js/app.js" defer></script>
 <script src="assets/js/nu-adaptive-profiles.js" defer></script>
 </body></html>
