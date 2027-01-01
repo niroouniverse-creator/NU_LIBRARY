@@ -69,5 +69,13 @@
   "atlas_title": "N.Uディスカバリー・アトラス",
   "atlas_description": "ニルー・ユニバースの道をたどりましょう。",
   "close_dialog": "ダイアログを閉じる",
-  "continue_reading": "続きを読む"
+  "continue_reading": "続きを読む",
+  "reader_finish": "読書を完了する",
+  "reader_thanks_title": "この作品を一緒に読んでくださり、ありがとうございます。",
+  "reader_thanks_message": "貴重なお時間を割いてくださり、ありがとうございます。皆さまのご支援に心より感謝いたします。",
+  "reader_support_message": "コンテンツを存続させるには、皆さまの関心、いいね、コメントが欠かせません。一緒に未来を築きましょう。ぜひご参加ください。",
+  "reader_like_author": "作者にいいね",
+  "reader_like_publisher": "出版社にいいね",
+  "reader_comment_source": "元の掲載先にコメントする",
+  "reader_source_hint": "作者と出版社を応援し、交流に参加するには元の掲載先をご覧ください。"
 }
