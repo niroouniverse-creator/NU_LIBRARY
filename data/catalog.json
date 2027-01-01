@@ -6,9 +6,27 @@
   "note": "Empty until approved editions, metadata and rights are verified.",
   "edition_contract": {
     "content_url": "HTTPS raw.githubusercontent.com URL for an approved Markdown full-text edition",
-    "rights_status": "Set to approved only after documented permission for the original full-text edition",
+    "rights_status": "Set to approved only after provenance, ownership/authority, authorship, contributors, permissions/licence, limitations, third-party rights and publication status have been checked and recorded. Unknown or disputed rights remain LEGAL REVIEW REQUIRED.",
     "translation_rights_status": "Set to approved only after documented permission for translated editions; alternatively set rights_status=approved on an individual translation entry",
     "translations": "Object keyed by locale; each value is either full Markdown text or an object containing content_url, content, and rights_status",
-    "provenance": "Keep original publication URL, creator, edition language, attribution, and permission reference with every entry"
+    "provenance": "Retain original publication URL, creator, publisher, author, contributors, ownership/authority, edition language, attribution, permission evidence, third-party rights, limitations and publication approval reference."
+  },
+  "publication_workflow": {
+    "stages": [
+      "RECEIVED",
+      "PROVENANCE_CHECK",
+      "RIGHTS_AND_PERMISSION_REVIEW",
+      "EDITORIAL_REVIEW",
+      "PUBLISHER_APPROVAL",
+      "APPROVED_FOR_INTERNAL_READING",
+      "PUBLISHED"
+    ],
+    "default_on_missing_evidence": "LEGAL REVIEW REQUIRED",
+    "internal_books": "Approved full-text editions may be hosted and read inside the N.U reader; do not redirect readers away from authorized internal editions.",
+    "external_news": "Do not republish full news articles. Publish headline, concise introduction/summary, keywords/tags, publisher and an explicit original-source link."
+  },
+  "source_engagement": {
+    "reader_source_link": "Keep a visible original-source link available while an internally hosted work is being read.",
+    "completion_prompt": "After the final page is completed or speech finishes on the final page, invite the reader to like the author and publisher and leave a comment at the original source. Do not simulate likes/comments inside N.U."
   }
 }
