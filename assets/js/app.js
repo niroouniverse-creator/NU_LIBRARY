@@ -116,7 +116,6 @@ async function nuLoadNews(){const list=$("#news-list"),updated=$("#news-updated"
 (()=>{
 "use strict";
 const panel=document.getElementById("nu-panel");
-const toggle=null;
 if(!panel)return;
 const $p=s=>panel.querySelector(s);
 const defaults={profile:"standard",speechRate:1,voiceURI:""};
@@ -143,8 +142,7 @@ ja:["アクセシビリティと音声","読書プロファイル","標準","弱
 };
 function renderA11yLabels(){const x=a11yLabels[document.documentElement.lang]||a11yLabels.en;$p("#nu-a11y-title").textContent=x[0];$p("#nu-a11y-profile-label").textContent=x[1];const opts=profile.options;for(let i=0;i<3;i++)opts[i].textContent=x[i+2];$p("#nu-a11y-voice-label").textContent=x[5];voiceSelect.options[0].textContent=x[6];$p("#nu-a11y-rate-label").textContent=x[7];$p("#nu-a11y-read").textContent=x[8];$p("#nu-a11y-pause").textContent=x[9];$p("#nu-a11y-stop").textContent=x[10]}
 function save(){window.NU_READING_PREFERENCES?.updateGlobal?.({profile:pref.profile,speechRate:pref.speechRate,voiceURI:pref.voiceURI})}
-function openSettings(){panel.setAttribute("open","");toggle?.setAttribute("aria-expanded","true");profile?.focus()}
-toggle?.addEventListener("click",openSettings);
+function openSettings(){panel.setAttribute("open","");profile?.focus()}
 function applyProfile(){
  document.documentElement.dataset.a11yProfile=pref.profile;
  const vals=pref.profile==="low-vision"?{font:145,contrast:145,line:2.2}:null;
