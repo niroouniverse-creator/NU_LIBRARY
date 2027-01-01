@@ -94,3 +94,12 @@
 - Verify accessibility, keyboard/screen-reader, reduced motion, forced colours, audio gesture/mute, Chrome 109 fallback, offline/cache and rollback.
 - A documentation task is not implementation. A code commit is not deployment. A deployment is not validation. Mark a requirement complete only with evidence from code, tests and live behavior.
 - **Documentation cleanup rule:** keep this contract and the consolidated master specification until every applicable requirement has been implemented and validated. Do not delete, archive or remove a requirement document merely because it has been read or handed to NUGS. After all gates pass, retain this one canonical contract and remove only superseded duplicate working notes/handoffs, with links and history preserved where required.
+
+
+## 12. Single settings surface and translation-stable layout
+- The only settings entry point is the existing Reading Preferences panel (#nu-panel / #nu-settings). Reading appearance, immersion, sound, accessibility profiles, speech voice, speech rate, and read-aloud actions must live inside that same panel.
+- Do not create or retain a separate accessibility/settings drawer, second settings button, duplicate preference store, or second speech queue. The accessibility shortcut, if ever retained, must open the same panel and never render another surface.
+- Persist global preferences in the existing reading-preferences store. Per-work overrides may remain in the existing per-work preference map; global accessibility choices must not be silently written as per-work settings.
+- Interface-language changes may replace text and update direction, but must not change the physical anchor, grid track, alignment container, or position of the hero slogan. RTL text direction is applied inside the stable hero-copy region; the outer hero grid remains direction-stable.
+- The leather-bound cover and typeset title in the existing book-opening presentation are part of the required book identity. Preserve this interaction and the shelf's physical-book presentation; do not replace it with generic cards.
+- Chrome 109 compatibility is a release gate: avoid newer CSS features without fallbacks, and test language switching, the unified panel, reader opening, keyboard focus, and responsive layouts.
