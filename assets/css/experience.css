@@ -62,7 +62,7 @@ html[dir=rtl] .book-title,html[dir=rtl] .book-author{writing-mode:vertical-lr}
 #nu-panel{inset-inline-end:0;inset-inline-start:auto}
 html[dir="rtl"] #nu-panel{inset-inline-start:0;inset-inline-end:auto;transform:translateX(-110%);border-inline-start:0;border-inline-end:1px solid var(--nu-accent);box-shadow:20px 0 60px #0005}
 html[dir="rtl"] #nu-panel[open]{transform:none}
-#nu-panel .nu-a11y-settings{margin:24px 0 18px;padding:16px 0;border-block:1px solid color-mix(in srgb,var(--nu-accent) 45%,transparent)}
+#nu-panel .nu-a11y-settings{margin:24px 0 18px;padding:16px 0;border-block:1px solid rgba(185,138,93,.35)}
 #nu-panel .nu-a11y-settings h3{font:600 16px/1.4 var(--sans);margin:0 0 12px;color:var(--nu-accent)}
 #nu-panel .nu-a11y-settings label{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;margin:12px 0}
 #nu-panel .nu-a11y-settings select{max-width:190px;min-width:0}
