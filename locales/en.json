@@ -69,5 +69,13 @@
   "atlas_title": "N.U Discovery Atlas",
   "atlas_description": "Follow the paths through Niroo Universe.",
   "close_dialog": "Close dialog",
-  "continue_reading": "Continue reading"
+  "continue_reading": "Continue reading",
+  "reader_finish": "Finish reading",
+  "reader_thanks_title": "Thank you for sharing this work with us.",
+  "reader_thanks_message": "Thank you for the valuable time you have given us. We sincerely appreciate your support.",
+  "reader_support_message": "The survival of our content depends on your attention, likes and comments. We hope to build tomorrow together—be part of it.",
+  "reader_like_author": "Like the author",
+  "reader_like_publisher": "Like the publisher",
+  "reader_comment_source": "Comment at the original source",
+  "reader_source_hint": "Continue to the original source to support the creator and publisher and join the conversation."
 }
